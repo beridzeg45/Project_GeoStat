@@ -98,8 +98,8 @@
  {
   "file": "17_regional_output_vs_employment.json",
   "section": "Labour market",
-  "title": "Regional output vs employment",
-  "note": "Opens on the latest year; press play or drag the slider to go through the years. Each dot is a region. Darker red = higher unemployment. Axes and colors stay fixed, so years are comparable. Tbilisi produces far more than any other region, so the output axis is logarithmic. Output growth is nominal (not adjusted for inflation); the first year has no growth value. With about 10 regions the trend line is only indicative."
+  "title": "Regional output vs population and employment",
+  "note": "Each dot is a region; darker red means higher unemployment. Use the dropdown to change the axes and the slider to change the year. Output growth is nominal. With few regions the trend line is only indicative."
  },
  {
   "file": "18_education_students_and_new_admissions.json",
