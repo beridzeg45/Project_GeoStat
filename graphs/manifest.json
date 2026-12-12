@@ -3,43 +3,43 @@
   "file": "01_total_population.json",
   "section": "Demographics",
   "title": "Total population",
-  "note": "A long decline since the 1990s, followed by a partial recovery in recent years. The y axis does not start at zero, so changes look larger than they are."
+  "note": ""
  },
  {
   "file": "02_gender.json",
   "section": "Demographics",
   "title": "Gender",
-  "note": "The label shows by how much the larger group exceeds the smaller one. The y axis is cut to make the gap visible."
+  "note": ""
  },
  {
   "file": "03_population_pyramid.json",
   "section": "Demographics",
   "title": "Population pyramid",
-  "note": "Press play to watch the age groups move upwards as people get older."
+  "note": ""
  },
  {
   "file": "04_age_structure.json",
   "section": "Demographics",
   "title": "Age structure",
-  "note": "The right pie zooms into the 65+ slice of the left pie; its labels are shares of the whole population. Hover over a slice to also see its share within the 65+ group."
+  "note": ""
  },
  {
   "file": "05_population_and_density_by_region.json",
   "section": "Demographics",
   "title": "Population and density by region",
-  "note": "Use the dropdown to switch between population and population density (people per km²). Both color scales are logarithmic, otherwise Tbilisi would hide differences between other regions. Density uses region areas from the boundary file, so it is approximate. Abkhazia is not shaded when there is no data for it."
+  "note": ""
  },
  {
   "file": "06_population_and_density_by_municipality.json",
   "section": "Demographics",
   "title": "Population and density by municipality",
-  "note": "Use the dropdown to switch between population and population density (people per km²). Both color scales are logarithmic, otherwise the big cities would hide differences between the rest. Rustavi, Poti and Khelvachauri have no separate polygon and are added to their neighbours, so their density is the combined population divided by the combined area. Density uses municipality areas from the boundary file, so it is approximate."
+  "note": ""
  },
  {
   "file": "07_average_age_by_region_2014_census.json",
   "section": "Demographics",
   "title": "Average age by region (2014 census)",
-  "note": "Estimated from age groups using their midpoints, so values are approximate."
+  "note": ""
  },
  {
   "file": "08_births_and_deaths.json",
@@ -51,97 +51,97 @@
   "file": "09_migration.json",
   "section": "Demographics",
   "title": "Migration",
-  "note": "Net migration is immigrants minus emigrants."
+  "note": ""
  },
  {
   "file": "10_natural_increase_and_net_migration_year_over_year.json",
   "section": "Demographics",
   "title": "Natural increase and net migration, year over year",
-  "note": "Natural increase = births minus deaths. Net migration = immigrants minus emigrants. Bar color follows the change: darker blue = bigger increase, lighter = smaller increase or a decline. Bars below the dashed zero line are years that were lower than the year before. The % in the hover is relative to the absolute value of the previous year."
+  "note": ""
  },
  {
   "file": "11_migration_by_age_group.json",
   "section": "Demographics",
   "title": "Migration by age group",
-  "note": "Opens on the latest year; press play to go through all years. Most migrants are young working-age adults, roughly 20 to 39. The % in the hover is the age group's share of all immigrants (or all emigrants) that year."
+  "note": ""
  },
  {
   "file": "12_migration_by_citizenship.json",
   "section": "Demographics",
   "title": "Migration by citizenship",
-  "note": "Countries are ordered by their total flow over all years; \"Other\", \"Stateless\" and \"Not stated\" are kept last. The hover shows net migration (immigrants minus emigrants) for that citizenship and year."
+  "note": ""
  },
  {
   "file": "13_marriage_rate_by_age_and_sex.json",
   "section": "Demographics",
   "title": "Marriage rate by age and sex",
-  "note": "Women marry younger: in the youngest groups their rate is far above men's, while men catch up after 25. The population table has 15-19 instead of 16-19, so the youngest rate is slightly understated."
+  "note": ""
  },
  {
   "file": "14_employment_by_economic_activity.json",
   "section": "Labour market",
   "title": "Employment by economic activity",
-  "note": "Opens on the latest year. Activities are sorted by total employment, largest at the top. Pie slices use the same Blues order: darker = bigger sector. Hover shows the full activity name. Values are in thousands of people."
+  "note": ""
  },
  {
   "file": "15_employment_and_unemployment_rates.json",
   "section": "Labour market",
   "title": "Employment and unemployment rates",
-  "note": "Use the menu to switch between employment rate (Blues) and unemployment rate (Reds). Regions are sorted by their latest employment rate. Empty cells mean no data for that year."
+  "note": ""
  },
  {
   "file": "16_wages_by_region.json",
   "section": "Labour market",
   "title": "Wages by region",
-  "note": "Regions are sorted by their latest salary, highest on top. Salaries are nominal (not adjusted for inflation). The latest year may be incomplete."
+  "note": ""
  },
  {
   "file": "17_regional_output_vs_employment.json",
   "section": "Labour market",
   "title": "Regional output vs population and employment",
-  "note": "Each dot is a region; darker red means higher unemployment. Use the dropdown to change the axes and the slider to change the year. Output growth is nominal. With few regions the trend line is only indicative."
+  "note": ""
  },
  {
   "file": "18_education_students_and_new_admissions.json",
   "section": "Education",
   "title": "Education: students and new admissions",
-  "note": "Each panel has its own y scale fitted to its data, so changes are visible; compare levels by trend, not by height. Left column: students enrolled; right column: newly admitted. Pupils are in the top panel. Years are the start of the school / academic year. Gaps mean that year is missing in the source. The number in brackets is the change from the previous year."
+  "note": ""
  },
  {
   "file": "19_absolute_poverty.json",
   "section": "Living conditions",
   "title": "Absolute poverty",
-  "note": "Use the menu to compare urban/rural, men/women or age groups; the dashed gray line is the national rate. Poverty fell from close to 39% in 2007 to about 7% in 2025. Children (0-17) and rural residents stay above the national rate in most years."
+  "note": ""
  },
  {
   "file": "20_household_expenditure_by_purpose.json",
   "section": "Living conditions",
   "title": "Household expenditure by purpose",
-  "note": "Food, beverages and tobacco is by far the largest item; housing/utilities and healthcare come next. Labels show the share of the month's spending (only for items of 5% or more). Amounts are nominal, not adjusted for inflation."
+  "note": ""
  },
  {
   "file": "21_gdp_per_capita_growth_and_prices.json",
   "section": "Economy",
   "title": "GDP per capita, growth and prices",
-  "note": "Growth and deflator are published as indices (previous year = 100), so 100 is subtracted to show % change. Bar color follows growth: darker blue = faster growth. The only recession year in the period is 2020 (COVID-19), followed by a strong rebound in 2021-2022."
+  "note": ""
  },
  {
   "file": "22_growth_unemployment_and_inflation.json",
   "section": "Economy",
   "title": "Growth, unemployment and inflation",
-  "note": "Left: Okun's law. In years of faster growth unemployment should fall, so the trend line should slope down. Hover also shows the unemployment rate itself. Right: each dot is one year; inflation is the average of the 12 monthly year-on-year CPI rates. A rising trend line means fast-growth years also tend to be high-inflation years. The slope and R² of both lines are in the legend. Darker dots are more recent years in both panels."
+  "note": ""
  },
  {
   "file": "22b_gdp_structure.json",
   "section": "Economy",
   "title": "GDP Structure",
-  "note": "Opens on the latest year; press play or drag the slider to go through the years. Components are sorted by size in the latest year and keep the same color in the pie and the bars (darker = bigger). Totals (total / GDP) are left out so they do not dominate the pie. Hover shows the full component name."
+  "note": ""
  },
  {
   "file": "23_inflation_by_product_group.json",
   "section": "Prices",
   "title": "Inflation by product group",
-  "note": "Red = prices rose, blue = prices fell, white = no change. Groups are sorted by their latest value. Cells show inflation with one decimal; hover also gives the full group name and months averaged. Each cell is the average of the monthly year-on-year rates; the latest year may cover only a few months (see hover)."
+  "note": ""
  },
  {
   "file": "23b_food_cpi.json",
@@ -153,48 +153,48 @@
   "file": "24_inflation_by_product_group_average_vs_volatility.json",
   "section": "Prices",
   "title": "Inflation by product group: average vs volatility",
-  "note": "Each dot is a product group. Right = prices rose faster on average; up = prices jumped around more. Groups above the trend line are more volatile than their average inflation would suggest. Darker red = a higher peak year. Only full calendar years are used; hover shows the full group name."
+  "note": ""
  },
  {
   "file": "25_residential_property_prices.json",
   "section": "Prices",
   "title": "Residential property prices",
-  "note": "One point per quarter. Use the dropdown to switch between the index level and its yearly or quarterly change. The dashed line marks the 2020 average (= 100) and is hidden in the % views so it does not stretch the axis. Changes are calculated from the index, so the first 4 quarters have no yearly change."
+  "note": ""
  },
  {
   "file": "26_foreign_trade_and_the_role_of_food.json",
   "section": "Trade",
   "title": "Foreign trade and the role of food",
-  "note": "Imports are well above exports, so the gap between the two lines is the trade deficit. The lower panel shows how much of each flow is food; the hover in the top panel gives the food value behind each total. Only complete years (all 4 quarters) are shown."
+  "note": ""
  },
  {
   "file": "26b_crops_production.json",
   "section": "Trade",
   "title": "Crops Production",
-  "note": "Blue = yearly average yield, red dashed = linear trend. Each panel has its own y scale. The subtitle gives the trend slope (change in yield per year) and R² (how well a straight line fits). Only crops with a value in every year are shown."
+  "note": ""
  },
  {
   "file": "27_prison_population.json",
   "section": "Crime and justice",
   "title": "Prison population",
-  "note": "Stacked bars show the total prison population and how much of it is men and women. Women are a small minority, so their share is shown separately in the lower panel. The % change on the previous year is in the hover of the lower panel."
+  "note": ""
  },
  {
   "file": "28_convicts_by_age_group.json",
   "section": "Crime and justice",
   "title": "Convicts by age group",
-  "note": "Use the dropdown to switch between the number of convicts and each age group's share of the year's total. Age groups are in age order. Empty cells mean no data for that year."
+  "note": ""
  },
  {
   "file": "29_convicts_by_type_of_crime.json",
   "section": "Crime and justice",
   "title": "Convicts by type of crime",
-  "note": "Crime types are sorted by the number of convicts in the latest year. Long names are shortened; hover shows the full one. Use the dropdown to see each crime type's share of all convictions in the year."
+  "note": ""
  },
  {
   "file": "30_recorded_crimes.json",
   "section": "Crime and justice",
   "title": "Recorded crimes",
-  "note": "Categories are sorted by the number of recorded crimes in the latest year. Long names are shortened; hover shows the full one. Use the dropdown to switch between counts and each category's share of all recorded crimes in the year."
+  "note": ""
  }
 ]
