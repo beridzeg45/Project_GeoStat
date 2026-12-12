@@ -1,0 +1,1513 @@
+age,year,sex,value
+Total,2002,Both sexes,70746
+Total,2002,Males,41230
+Total,2002,Females,29516
+Total,2003,Both sexes,74714
+Total,2003,Males,43544
+Total,2003,Females,31170
+Total,2004,Both sexes,78114
+Total,2004,Males,45586
+Total,2004,Females,32528
+Total,2005,Both sexes,83034
+Total,2005,Males,48344
+Total,2005,Females,34690
+Total,2006,Both sexes,87004
+Total,2006,Males,50660
+Total,2006,Females,36344
+Total,2007,Both sexes,90958
+Total,2007,Males,52958
+Total,2007,Females,38000
+Total,2008,Both sexes,94914
+Total,2008,Males,55262
+Total,2008,Females,39652
+Total,2009,Both sexes,98580
+Total,2009,Males,57438
+Total,2009,Females,41142
+Total,2010,Both sexes,103214
+Total,2010,Males,60058
+Total,2010,Females,43156
+Total,2011,Both sexes,107202
+Total,2011,Males,62376
+Total,2011,Females,44826
+Total,2012,Both sexes,90584
+Total,2012,Males,52084
+Total,2012,Females,38500
+Total,2013,Both sexes,95064
+Total,2013,Males,55582
+Total,2013,Females,39482
+Total,2014,Both sexes,88704
+Total,2014,Males,51858
+Total,2014,Females,36846
+Total,2015,Both sexes,90832
+Total,2015,Males,52249
+Total,2015,Females,38583
+Total,2016,Both sexes,75695
+Total,2016,Males,43216
+Total,2016,Females,32479
+Total,2017,Both sexes,85539
+Total,2017,Males,49446
+Total,2017,Females,36093
+Total,2018,Both sexes,90624
+Total,2018,Males,51669
+Total,2018,Females,38955
+Total,2019,Both sexes,88037
+Total,2019,Males,50295
+Total,2019,Females,37742
+Total,2020,Both sexes,57976
+Total,2020,Males,35413
+Total,2020,Females,22563
+Total,2021,Both sexes,98245
+Total,2021,Males,61287
+Total,2021,Females,36958
+Total,2022,Both sexes,111216
+Total,2022,Males,68456
+Total,2022,Females,42760
+Total,2023,Both sexes,108215
+Total,2023,Males,65875
+Total,2023,Females,42340
+Total,2024,Both sexes,106106
+Total,2024,Males,64854
+Total,2024,Females,41252
+Total,2025,Both sexes,114374
+Total,2025,Males,68152
+Total,2025,Females,46222
+0,2002,Both sexes,448
+0,2002,Males,236
+0,2002,Females,212
+0,2003,Both sexes,470
+0,2003,Males,248
+0,2003,Females,222
+0,2004,Both sexes,500
+0,2004,Males,262
+0,2004,Females,238
+0,2005,Both sexes,524
+0,2005,Males,276
+0,2005,Females,248
+0,2006,Both sexes,552
+0,2006,Males,292
+0,2006,Females,260
+0,2007,Both sexes,574
+0,2007,Males,300
+0,2007,Females,274
+0,2008,Both sexes,600
+0,2008,Males,316
+0,2008,Females,284
+0,2009,Both sexes,624
+0,2009,Males,328
+0,2009,Females,296
+0,2010,Both sexes,648
+0,2010,Males,340
+0,2010,Females,308
+0,2011,Both sexes,672
+0,2011,Males,352
+0,2011,Females,320
+0,2012,Both sexes,542
+0,2012,Males,282
+0,2012,Females,260
+0,2013,Both sexes,492
+0,2013,Males,258
+0,2013,Females,234
+0,2014,Both sexes,680
+0,2014,Males,361
+0,2014,Females,319
+0,2015,Both sexes,1243
+0,2015,Males,675
+0,2015,Females,568
+0,2016,Both sexes,1182
+0,2016,Males,600
+0,2016,Females,582
+0,2017,Both sexes,1334
+0,2017,Males,703
+0,2017,Females,631
+0,2018,Both sexes,1031
+0,2018,Males,535
+0,2018,Females,496
+0,2019,Both sexes,901
+0,2019,Males,454
+0,2019,Females,447
+0,2020,Both sexes,810
+0,2020,Males,416
+0,2020,Females,394
+0,2021,Both sexes,494
+0,2021,Males,253
+0,2021,Females,241
+0,2022,Both sexes,1019
+0,2022,Males,529
+0,2022,Females,490
+0,2023,Both sexes,1435
+0,2023,Males,794
+0,2023,Females,641
+0,2024,Both sexes,521
+0,2024,Males,413
+0,2024,Females,108
+0,2025,Both sexes,2872
+0,2025,Males,1618
+0,2025,Females,1254
+1-4,2002,Both sexes,2224
+1-4,2002,Males,1174
+1-4,2002,Females,1050
+1-4,2003,Both sexes,2354
+1-4,2003,Males,1244
+1-4,2003,Females,1110
+1-4,2004,Both sexes,2476
+1-4,2004,Males,1308
+1-4,2004,Females,1168
+1-4,2005,Both sexes,2592
+1-4,2005,Males,1370
+1-4,2005,Females,1222
+1-4,2006,Both sexes,2726
+1-4,2006,Males,1440
+1-4,2006,Females,1286
+1-4,2007,Both sexes,2846
+1-4,2007,Males,1504
+1-4,2007,Females,1342
+1-4,2008,Both sexes,2968
+1-4,2008,Males,1570
+1-4,2008,Females,1398
+1-4,2009,Both sexes,3092
+1-4,2009,Males,1632
+1-4,2009,Females,1460
+1-4,2010,Both sexes,3216
+1-4,2010,Males,1698
+1-4,2010,Females,1518
+1-4,2011,Both sexes,3342
+1-4,2011,Males,1766
+1-4,2011,Females,1576
+1-4,2012,Both sexes,2408
+1-4,2012,Males,1286
+1-4,2012,Females,1122
+1-4,2013,Both sexes,3096
+1-4,2013,Males,1622
+1-4,2013,Females,1474
+1-4,2014,Both sexes,3017
+1-4,2014,Males,1594
+1-4,2014,Females,1423
+1-4,2015,Both sexes,1986
+1-4,2015,Males,1040
+1-4,2015,Females,946
+1-4,2016,Both sexes,1993
+1-4,2016,Males,1026
+1-4,2016,Females,967
+1-4,2017,Both sexes,2715
+1-4,2017,Males,1382
+1-4,2017,Females,1333
+1-4,2018,Both sexes,3712
+1-4,2018,Males,1965
+1-4,2018,Females,1747
+1-4,2019,Both sexes,3321
+1-4,2019,Males,1720
+1-4,2019,Females,1601
+1-4,2020,Both sexes,1968
+1-4,2020,Males,1073
+1-4,2020,Females,895
+1-4,2021,Both sexes,2828
+1-4,2021,Males,1502
+1-4,2021,Females,1326
+1-4,2022,Both sexes,3887
+1-4,2022,Males,2037
+1-4,2022,Females,1850
+1-4,2023,Both sexes,4226
+1-4,2023,Males,2222
+1-4,2023,Females,2004
+1-4,2024,Both sexes,3756
+1-4,2024,Males,1989
+1-4,2024,Females,1767
+1-4,2025,Both sexes,2709
+1-4,2025,Males,1432
+1-4,2025,Females,1277
+5-9,2002,Both sexes,1760
+5-9,2002,Males,944
+5-9,2002,Females,816
+5-9,2003,Both sexes,1856
+5-9,2003,Males,994
+5-9,2003,Females,862
+5-9,2004,Both sexes,1952
+5-9,2004,Males,1048
+5-9,2004,Females,904
+5-9,2005,Both sexes,2048
+5-9,2005,Males,1098
+5-9,2005,Females,950
+5-9,2006,Both sexes,2142
+5-9,2006,Males,1150
+5-9,2006,Females,992
+5-9,2007,Both sexes,2240
+5-9,2007,Males,1202
+5-9,2007,Females,1038
+5-9,2008,Both sexes,2342
+5-9,2008,Males,1256
+5-9,2008,Females,1086
+5-9,2009,Both sexes,2436
+5-9,2009,Males,1308
+5-9,2009,Females,1128
+5-9,2010,Both sexes,2534
+5-9,2010,Males,1360
+5-9,2010,Females,1174
+5-9,2011,Both sexes,2640
+5-9,2011,Males,1414
+5-9,2011,Females,1226
+5-9,2012,Both sexes,2184
+5-9,2012,Males,1184
+5-9,2012,Females,1000
+5-9,2013,Both sexes,2748
+5-9,2013,Males,1422
+5-9,2013,Females,1326
+5-9,2014,Both sexes,2410
+5-9,2014,Males,1263
+5-9,2014,Females,1147
+5-9,2015,Both sexes,1617
+5-9,2015,Males,921
+5-9,2015,Females,696
+5-9,2016,Both sexes,1039
+5-9,2016,Males,592
+5-9,2016,Females,447
+5-9,2017,Both sexes,1162
+5-9,2017,Males,650
+5-9,2017,Females,512
+5-9,2018,Both sexes,1541
+5-9,2018,Males,829
+5-9,2018,Females,712
+5-9,2019,Both sexes,1893
+5-9,2019,Males,1000
+5-9,2019,Females,893
+5-9,2020,Both sexes,1183
+5-9,2020,Males,633
+5-9,2020,Females,550
+5-9,2021,Both sexes,2505
+5-9,2021,Males,1330
+5-9,2021,Females,1175
+5-9,2022,Both sexes,3825
+5-9,2022,Males,2016
+5-9,2022,Females,1809
+5-9,2023,Both sexes,4277
+5-9,2023,Males,2237
+5-9,2023,Females,2040
+5-9,2024,Both sexes,3552
+5-9,2024,Males,1886
+5-9,2024,Females,1666
+5-9,2025,Both sexes,2894
+5-9,2025,Males,1521
+5-9,2025,Females,1373
+10-14,2002,Both sexes,2556
+10-14,2002,Males,1454
+10-14,2002,Females,1102
+10-14,2003,Both sexes,2708
+10-14,2003,Males,1544
+10-14,2003,Females,1164
+10-14,2004,Both sexes,2852
+10-14,2004,Males,1626
+10-14,2004,Females,1226
+10-14,2005,Both sexes,3000
+10-14,2005,Males,1710
+10-14,2005,Females,1290
+10-14,2006,Both sexes,3146
+10-14,2006,Males,1792
+10-14,2006,Females,1354
+10-14,2007,Both sexes,3284
+10-14,2007,Males,1870
+10-14,2007,Females,1414
+10-14,2008,Both sexes,3430
+10-14,2008,Males,1954
+10-14,2008,Females,1476
+10-14,2009,Both sexes,3574
+10-14,2009,Males,2034
+10-14,2009,Females,1540
+10-14,2010,Both sexes,3710
+10-14,2010,Males,2114
+10-14,2010,Females,1596
+10-14,2011,Both sexes,3856
+10-14,2011,Males,2198
+10-14,2011,Females,1658
+10-14,2012,Both sexes,2150
+10-14,2012,Males,1214
+10-14,2012,Females,936
+10-14,2013,Both sexes,2202
+10-14,2013,Males,1198
+10-14,2013,Females,1004
+10-14,2014,Both sexes,1795
+10-14,2014,Males,1009
+10-14,2014,Females,786
+10-14,2015,Both sexes,2473
+10-14,2015,Males,1417
+10-14,2015,Females,1056
+10-14,2016,Both sexes,1637
+10-14,2016,Males,983
+10-14,2016,Females,654
+10-14,2017,Both sexes,1903
+10-14,2017,Males,1149
+10-14,2017,Females,754
+10-14,2018,Both sexes,2174
+10-14,2018,Males,1251
+10-14,2018,Females,923
+10-14,2019,Both sexes,1755
+10-14,2019,Males,1045
+10-14,2019,Females,710
+10-14,2020,Both sexes,741
+10-14,2020,Males,443
+10-14,2020,Females,298
+10-14,2021,Both sexes,1231
+10-14,2021,Males,691
+10-14,2021,Females,540
+10-14,2022,Both sexes,1528
+10-14,2022,Males,872
+10-14,2022,Females,656
+10-14,2023,Both sexes,1397
+10-14,2023,Males,762
+10-14,2023,Females,635
+10-14,2024,Both sexes,1614
+10-14,2024,Males,895
+10-14,2024,Females,719
+10-14,2025,Both sexes,2683
+10-14,2025,Males,1534
+10-14,2025,Females,1149
+15-19,2002,Both sexes,6732
+15-19,2002,Males,4156
+15-19,2002,Females,2576
+15-19,2003,Both sexes,7102
+15-19,2003,Males,4382
+15-19,2003,Females,2720
+15-19,2004,Both sexes,7474
+15-19,2004,Males,4612
+15-19,2004,Females,2862
+15-19,2005,Both sexes,7842
+15-19,2005,Males,4838
+15-19,2005,Females,3004
+15-19,2006,Both sexes,8214
+15-19,2006,Males,5072
+15-19,2006,Females,3142
+15-19,2007,Both sexes,8594
+15-19,2007,Males,5306
+15-19,2007,Females,3288
+15-19,2008,Both sexes,8960
+15-19,2008,Males,5532
+15-19,2008,Females,3428
+15-19,2009,Both sexes,9342
+15-19,2009,Males,5768
+15-19,2009,Females,3574
+15-19,2010,Both sexes,9720
+15-19,2010,Males,6000
+15-19,2010,Females,3720
+15-19,2011,Both sexes,10086
+15-19,2011,Males,6224
+15-19,2011,Females,3862
+15-19,2012,Both sexes,7412
+15-19,2012,Males,4504
+15-19,2012,Females,2908
+15-19,2013,Both sexes,5656
+15-19,2013,Males,3282
+15-19,2013,Females,2374
+15-19,2014,Both sexes,5474
+15-19,2014,Males,3183
+15-19,2014,Females,2291
+15-19,2015,Both sexes,6582
+15-19,2015,Males,3800
+15-19,2015,Females,2782
+15-19,2016,Both sexes,5642
+15-19,2016,Males,3309
+15-19,2016,Females,2333
+15-19,2017,Both sexes,5898
+15-19,2017,Males,3444
+15-19,2017,Females,2454
+15-19,2018,Both sexes,5090
+15-19,2018,Males,2875
+15-19,2018,Females,2215
+15-19,2019,Both sexes,4682
+15-19,2019,Males,2676
+15-19,2019,Females,2006
+15-19,2020,Both sexes,2347
+15-19,2020,Males,1301
+15-19,2020,Females,1046
+15-19,2021,Both sexes,4426
+15-19,2021,Males,2667
+15-19,2021,Females,1759
+15-19,2022,Both sexes,4964
+15-19,2022,Males,3148
+15-19,2022,Females,1816
+15-19,2023,Both sexes,4681
+15-19,2023,Males,2972
+15-19,2023,Females,1709
+15-19,2024,Both sexes,4268
+15-19,2024,Males,2707
+15-19,2024,Females,1561
+15-19,2025,Both sexes,6535
+15-19,2025,Males,3739
+15-19,2025,Females,2796
+20-24,2002,Both sexes,10186
+20-24,2002,Males,6562
+20-24,2002,Females,3624
+20-24,2003,Both sexes,10758
+20-24,2003,Males,6932
+20-24,2003,Females,3826
+20-24,2004,Both sexes,11328
+20-24,2004,Males,7296
+20-24,2004,Females,4032
+20-24,2005,Both sexes,11896
+20-24,2005,Males,7666
+20-24,2005,Females,4230
+20-24,2006,Both sexes,12468
+20-24,2006,Males,8028
+20-24,2006,Females,4440
+20-24,2007,Both sexes,13028
+20-24,2007,Males,8390
+20-24,2007,Females,4638
+20-24,2008,Both sexes,13596
+20-24,2008,Males,8758
+20-24,2008,Females,4838
+20-24,2009,Both sexes,14160
+20-24,2009,Males,9122
+20-24,2009,Females,5038
+20-24,2010,Both sexes,14726
+20-24,2010,Males,9486
+20-24,2010,Females,5240
+20-24,2011,Both sexes,15300
+20-24,2011,Males,9852
+20-24,2011,Females,5448
+20-24,2012,Both sexes,12988
+20-24,2012,Males,8326
+20-24,2012,Females,4662
+20-24,2013,Both sexes,13090
+20-24,2013,Males,8210
+20-24,2013,Females,4880
+20-24,2014,Both sexes,12680
+20-24,2014,Males,8112
+20-24,2014,Females,4568
+20-24,2015,Both sexes,11977
+20-24,2015,Males,7615
+20-24,2015,Females,4362
+20-24,2016,Both sexes,10221
+20-24,2016,Males,6424
+20-24,2016,Females,3797
+20-24,2017,Both sexes,10816
+20-24,2017,Males,6762
+20-24,2017,Females,4054
+20-24,2018,Both sexes,10134
+20-24,2018,Males,6241
+20-24,2018,Females,3893
+20-24,2019,Both sexes,10366
+20-24,2019,Males,6381
+20-24,2019,Females,3985
+20-24,2020,Both sexes,8363
+20-24,2020,Males,5103
+20-24,2020,Females,3260
+20-24,2021,Both sexes,12317
+20-24,2021,Males,8227
+20-24,2021,Females,4090
+20-24,2022,Both sexes,13574
+20-24,2022,Males,8864
+20-24,2022,Females,4710
+20-24,2023,Both sexes,13087
+20-24,2023,Males,8251
+20-24,2023,Females,4836
+20-24,2024,Both sexes,12933
+20-24,2024,Males,8311
+20-24,2024,Females,4622
+20-24,2025,Both sexes,14723
+20-24,2025,Males,8976
+20-24,2025,Females,5747
+25-29,2002,Both sexes,9570
+25-29,2002,Males,6248
+25-29,2002,Females,3322
+25-29,2003,Both sexes,10102
+25-29,2003,Males,6602
+25-29,2003,Females,3500
+25-29,2004,Both sexes,10632
+25-29,2004,Males,6948
+25-29,2004,Females,3684
+25-29,2005,Both sexes,11168
+25-29,2005,Males,7294
+25-29,2005,Females,3874
+25-29,2006,Both sexes,11690
+25-29,2006,Males,7640
+25-29,2006,Females,4050
+25-29,2007,Both sexes,12238
+25-29,2007,Males,7998
+25-29,2007,Females,4240
+25-29,2008,Both sexes,12772
+25-29,2008,Males,8346
+25-29,2008,Females,4426
+25-29,2009,Both sexes,13308
+25-29,2009,Males,8692
+25-29,2009,Females,4616
+25-29,2010,Both sexes,13834
+25-29,2010,Males,9040
+25-29,2010,Females,4794
+25-29,2011,Both sexes,14364
+25-29,2011,Males,9390
+25-29,2011,Females,4974
+25-29,2012,Both sexes,12568
+25-29,2012,Males,8210
+25-29,2012,Females,4358
+25-29,2013,Both sexes,13428
+25-29,2013,Males,8700
+25-29,2013,Females,4728
+25-29,2014,Both sexes,12954
+25-29,2014,Males,8604
+25-29,2014,Females,4350
+25-29,2015,Both sexes,13829
+25-29,2015,Males,8956
+25-29,2015,Females,4873
+25-29,2016,Both sexes,10906
+25-29,2016,Males,7041
+25-29,2016,Females,3865
+25-29,2017,Both sexes,12329
+25-29,2017,Males,8097
+25-29,2017,Females,4232
+25-29,2018,Both sexes,12598
+25-29,2018,Males,8101
+25-29,2018,Females,4497
+25-29,2019,Both sexes,11684
+25-29,2019,Males,7606
+25-29,2019,Females,4078
+25-29,2020,Both sexes,7463
+25-29,2020,Males,5087
+25-29,2020,Females,2376
+25-29,2021,Both sexes,13367
+25-29,2021,Males,9425
+25-29,2021,Females,3942
+25-29,2022,Both sexes,15784
+25-29,2022,Males,10482
+25-29,2022,Females,5302
+25-29,2023,Both sexes,18152
+25-29,2023,Males,11510
+25-29,2023,Females,6642
+25-29,2024,Both sexes,18704
+25-29,2024,Males,11785
+25-29,2024,Females,6919
+25-29,2025,Both sexes,17105
+25-29,2025,Males,10606
+25-29,2025,Females,6499
+30-34,2002,Both sexes,7970
+30-34,2002,Males,5112
+30-34,2002,Females,2858
+30-34,2003,Both sexes,8424
+30-34,2003,Males,5398
+30-34,2003,Females,3026
+30-34,2004,Both sexes,8868
+30-34,2004,Males,5682
+30-34,2004,Females,3186
+30-34,2005,Both sexes,9312
+30-34,2005,Males,5970
+30-34,2005,Females,3342
+30-34,2006,Both sexes,9768
+30-34,2006,Males,6260
+30-34,2006,Females,3508
+30-34,2007,Both sexes,10198
+30-34,2007,Males,6536
+30-34,2007,Females,3662
+30-34,2008,Both sexes,10640
+30-34,2008,Males,6820
+30-34,2008,Females,3820
+30-34,2009,Both sexes,11082
+30-34,2009,Males,7104
+30-34,2009,Females,3978
+30-34,2010,Both sexes,11536
+30-34,2010,Males,7390
+30-34,2010,Females,4146
+30-34,2011,Both sexes,11974
+30-34,2011,Males,7676
+30-34,2011,Females,4298
+30-34,2012,Both sexes,10286
+30-34,2012,Males,6692
+30-34,2012,Females,3594
+30-34,2013,Both sexes,11418
+30-34,2013,Males,7406
+30-34,2013,Females,4012
+30-34,2014,Both sexes,10669
+30-34,2014,Males,7043
+30-34,2014,Females,3626
+30-34,2015,Both sexes,11243
+30-34,2015,Males,7128
+30-34,2015,Females,4115
+30-34,2016,Both sexes,9367
+30-34,2016,Males,6041
+30-34,2016,Females,3326
+30-34,2017,Both sexes,10629
+30-34,2017,Males,6949
+30-34,2017,Females,3680
+30-34,2018,Both sexes,11593
+30-34,2018,Males,7549
+30-34,2018,Females,4044
+30-34,2019,Both sexes,10924
+30-34,2019,Males,7171
+30-34,2019,Females,3753
+30-34,2020,Both sexes,7153
+30-34,2020,Males,4945
+30-34,2020,Females,2208
+30-34,2021,Both sexes,13460
+30-34,2021,Males,9601
+30-34,2021,Females,3859
+30-34,2022,Both sexes,15256
+30-34,2022,Males,10644
+30-34,2022,Females,4612
+30-34,2023,Both sexes,14794
+30-34,2023,Males,10014
+30-34,2023,Females,4780
+30-34,2024,Both sexes,14079
+30-34,2024,Males,9468
+30-34,2024,Females,4611
+30-34,2025,Both sexes,14562
+30-34,2025,Males,9543
+30-34,2025,Females,5019
+35-39,2002,Both sexes,6756
+35-39,2002,Males,4072
+35-39,2002,Females,2684
+35-39,2003,Both sexes,7122
+35-39,2003,Males,4296
+35-39,2003,Females,2826
+35-39,2004,Both sexes,7502
+35-39,2004,Males,4524
+35-39,2004,Females,2978
+35-39,2005,Both sexes,7876
+35-39,2005,Males,4748
+35-39,2005,Females,3128
+35-39,2006,Both sexes,8244
+35-39,2006,Males,4974
+35-39,2006,Females,3270
+35-39,2007,Both sexes,8630
+35-39,2007,Males,5204
+35-39,2007,Females,3426
+35-39,2008,Both sexes,9006
+35-39,2008,Males,5426
+35-39,2008,Females,3580
+35-39,2009,Both sexes,9374
+35-39,2009,Males,5656
+35-39,2009,Females,3718
+35-39,2010,Both sexes,9756
+35-39,2010,Males,5884
+35-39,2010,Females,3872
+35-39,2011,Both sexes,10130
+35-39,2011,Males,6106
+35-39,2011,Females,4024
+35-39,2012,Both sexes,8794
+35-39,2012,Males,5322
+35-39,2012,Females,3472
+35-39,2013,Both sexes,9638
+35-39,2013,Males,5974
+35-39,2013,Females,3664
+35-39,2014,Both sexes,8845
+35-39,2014,Males,5485
+35-39,2014,Females,3360
+35-39,2015,Both sexes,9746
+35-39,2015,Males,5778
+35-39,2015,Females,3968
+35-39,2016,Both sexes,8258
+35-39,2016,Males,4899
+35-39,2016,Females,3359
+35-39,2017,Both sexes,9293
+35-39,2017,Males,5713
+35-39,2017,Females,3580
+35-39,2018,Both sexes,10241
+35-39,2018,Males,6233
+35-39,2018,Females,4008
+35-39,2019,Both sexes,9815
+35-39,2019,Males,6168
+35-39,2019,Females,3647
+35-39,2020,Both sexes,6248
+35-39,2020,Males,4108
+35-39,2020,Females,2140
+35-39,2021,Both sexes,11905
+35-39,2021,Males,8156
+35-39,2021,Females,3749
+35-39,2022,Both sexes,12855
+35-39,2022,Males,8765
+35-39,2022,Females,4090
+35-39,2023,Both sexes,11999
+35-39,2023,Males,8094
+35-39,2023,Females,3905
+35-39,2024,Both sexes,11834
+35-39,2024,Males,8048
+35-39,2024,Females,3786
+35-39,2025,Both sexes,12510
+35-39,2025,Males,8209
+35-39,2025,Females,4301
+40-44,2002,Both sexes,6040
+40-44,2002,Males,3394
+40-44,2002,Females,2646
+40-44,2003,Both sexes,6386
+40-44,2003,Males,3586
+40-44,2003,Females,2800
+40-44,2004,Both sexes,6718
+40-44,2004,Males,3778
+40-44,2004,Females,2940
+40-44,2005,Both sexes,7064
+40-44,2005,Males,3972
+40-44,2005,Females,3092
+40-44,2006,Both sexes,7396
+40-44,2006,Males,4154
+40-44,2006,Females,3242
+40-44,2007,Both sexes,7730
+40-44,2007,Males,4342
+40-44,2007,Females,3388
+40-44,2008,Both sexes,8064
+40-44,2008,Males,4532
+40-44,2008,Females,3532
+40-44,2009,Both sexes,8408
+40-44,2009,Males,4722
+40-44,2009,Females,3686
+40-44,2010,Both sexes,8740
+40-44,2010,Males,4912
+40-44,2010,Females,3828
+40-44,2011,Both sexes,9074
+40-44,2011,Males,5100
+40-44,2011,Females,3974
+40-44,2012,Both sexes,8152
+40-44,2012,Males,4500
+40-44,2012,Females,3652
+40-44,2013,Both sexes,8288
+40-44,2013,Males,4878
+40-44,2013,Females,3410
+40-44,2014,Both sexes,7436
+40-44,2014,Males,4304
+40-44,2014,Females,3132
+40-44,2015,Both sexes,8922
+40-44,2015,Males,4755
+40-44,2015,Females,4167
+40-44,2016,Both sexes,7620
+40-44,2016,Males,4067
+40-44,2016,Females,3553
+40-44,2017,Both sexes,8715
+40-44,2017,Males,4742
+40-44,2017,Females,3973
+40-44,2018,Both sexes,9536
+40-44,2018,Males,5397
+40-44,2018,Females,4139
+40-44,2019,Both sexes,9035
+40-44,2019,Males,5144
+40-44,2019,Females,3891
+40-44,2020,Both sexes,5666
+40-44,2020,Males,3552
+40-44,2020,Females,2114
+40-44,2021,Both sexes,10154
+40-44,2021,Males,6364
+40-44,2021,Females,3790
+40-44,2022,Both sexes,11023
+40-44,2022,Males,7046
+40-44,2022,Females,3977
+40-44,2023,Both sexes,9271
+40-44,2023,Males,5987
+40-44,2023,Females,3284
+40-44,2024,Both sexes,8968
+40-44,2024,Males,5806
+40-44,2024,Females,3162
+40-44,2025,Both sexes,9676
+40-44,2025,Males,6221
+40-44,2025,Females,3455
+45-49,2002,Both sexes,4106
+45-49,2002,Males,2086
+45-49,2002,Females,2020
+45-49,2003,Both sexes,4338
+45-49,2003,Males,2204
+45-49,2003,Females,2134
+45-49,2004,Both sexes,4566
+45-49,2004,Males,2316
+45-49,2004,Females,2250
+45-49,2005,Both sexes,4788
+45-49,2005,Males,2430
+45-49,2005,Females,2358
+45-49,2006,Both sexes,5030
+45-49,2006,Males,2556
+45-49,2006,Females,2474
+45-49,2007,Both sexes,5252
+45-49,2007,Males,2668
+45-49,2007,Females,2584
+45-49,2008,Both sexes,5480
+45-49,2008,Males,2782
+45-49,2008,Females,2698
+45-49,2009,Both sexes,5710
+45-49,2009,Males,2900
+45-49,2009,Females,2810
+45-49,2010,Both sexes,5936
+45-49,2010,Males,3014
+45-49,2010,Females,2922
+45-49,2011,Both sexes,6170
+45-49,2011,Males,3134
+45-49,2011,Females,3036
+45-49,2012,Both sexes,5788
+45-49,2012,Males,2502
+45-49,2012,Females,3286
+45-49,2013,Both sexes,7536
+45-49,2013,Males,4226
+45-49,2013,Females,3310
+45-49,2014,Both sexes,6718
+45-49,2014,Males,3636
+45-49,2014,Females,3082
+45-49,2015,Both sexes,8092
+45-49,2015,Males,4075
+45-49,2015,Females,4017
+45-49,2016,Both sexes,6933
+45-49,2016,Males,3370
+45-49,2016,Females,3563
+45-49,2017,Both sexes,7880
+45-49,2017,Males,3953
+45-49,2017,Females,3927
+45-49,2018,Both sexes,8459
+45-49,2018,Males,4214
+45-49,2018,Females,4245
+45-49,2019,Both sexes,8214
+45-49,2019,Males,4147
+45-49,2019,Females,4067
+45-49,2020,Both sexes,5322
+45-49,2020,Males,3084
+45-49,2020,Females,2238
+45-49,2021,Both sexes,9086
+45-49,2021,Males,5082
+45-49,2021,Females,4004
+45-49,2022,Both sexes,9554
+45-49,2022,Males,5466
+45-49,2022,Females,4088
+45-49,2023,Both sexes,7761
+45-49,2023,Males,4649
+45-49,2023,Females,3112
+45-49,2024,Both sexes,7730
+45-49,2024,Males,4651
+45-49,2024,Females,3079
+45-49,2025,Both sexes,8004
+45-49,2025,Males,4955
+45-49,2025,Females,3049
+50-54,2002,Both sexes,5270
+50-54,2002,Males,2664
+50-54,2002,Females,2606
+50-54,2003,Both sexes,5562
+50-54,2003,Males,2810
+50-54,2003,Females,2752
+50-54,2004,Both sexes,5860
+50-54,2004,Males,2964
+50-54,2004,Females,2896
+50-54,2005,Both sexes,6152
+50-54,2005,Males,3110
+50-54,2005,Females,3042
+50-54,2006,Both sexes,6434
+50-54,2006,Males,3250
+50-54,2006,Females,3184
+50-54,2007,Both sexes,6736
+50-54,2007,Males,3404
+50-54,2007,Females,3332
+50-54,2008,Both sexes,7034
+50-54,2008,Males,3560
+50-54,2008,Females,3474
+50-54,2009,Both sexes,7322
+50-54,2009,Males,3700
+50-54,2009,Females,3622
+50-54,2010,Both sexes,7618
+50-54,2010,Males,3848
+50-54,2010,Females,3770
+50-54,2011,Both sexes,7908
+50-54,2011,Males,3994
+50-54,2011,Females,3914
+50-54,2012,Both sexes,7158
+50-54,2012,Males,3532
+50-54,2012,Females,3626
+50-54,2013,Both sexes,6870
+50-54,2013,Males,3596
+50-54,2013,Females,3274
+50-54,2014,Both sexes,6151
+50-54,2014,Males,3068
+50-54,2014,Females,3083
+50-54,2015,Both sexes,6756
+50-54,2015,Males,3628
+50-54,2015,Females,3128
+50-54,2016,Both sexes,5588
+50-54,2016,Males,2784
+50-54,2016,Females,2804
+50-54,2017,Both sexes,6372
+50-54,2017,Males,3242
+50-54,2017,Females,3130
+50-54,2018,Both sexes,6726
+50-54,2018,Males,3220
+50-54,2018,Females,3506
+50-54,2019,Both sexes,6766
+50-54,2019,Males,3180
+50-54,2019,Females,3586
+50-54,2020,Both sexes,4629
+50-54,2020,Males,2580
+50-54,2020,Females,2049
+50-54,2021,Both sexes,7502
+50-54,2021,Males,3828
+50-54,2021,Females,3674
+50-54,2022,Both sexes,7749
+50-54,2022,Males,3996
+50-54,2022,Females,3753
+50-54,2023,Both sexes,6502
+50-54,2023,Males,3448
+50-54,2023,Females,3054
+50-54,2024,Both sexes,6549
+50-54,2024,Males,3508
+50-54,2024,Females,3041
+50-54,2025,Both sexes,6471
+50-54,2025,Males,3673
+50-54,2025,Females,2798
+55-59,2002,Both sexes,2598
+55-59,2002,Males,1222
+55-59,2002,Females,1376
+55-59,2003,Both sexes,2746
+55-59,2003,Males,1294
+55-59,2003,Females,1452
+55-59,2004,Both sexes,2890
+55-59,2004,Males,1360
+55-59,2004,Females,1530
+55-59,2005,Both sexes,4046
+55-59,2005,Males,1906
+55-59,2005,Females,2140
+55-59,2006,Both sexes,4238
+55-59,2006,Males,1996
+55-59,2006,Females,2242
+55-59,2007,Both sexes,4430
+55-59,2007,Males,2090
+55-59,2007,Females,2340
+55-59,2008,Both sexes,4622
+55-59,2008,Males,2172
+55-59,2008,Females,2450
+55-59,2009,Both sexes,4814
+55-59,2009,Males,2264
+55-59,2009,Females,2550
+55-59,2010,Both sexes,5006
+55-59,2010,Males,2360
+55-59,2010,Females,2646
+55-59,2011,Both sexes,5202
+55-59,2011,Males,2452
+55-59,2011,Females,2750
+55-59,2012,Both sexes,4586
+55-59,2012,Males,2134
+55-59,2012,Females,2452
+55-59,2013,Both sexes,4310
+55-59,2013,Males,2118
+55-59,2013,Females,2192
+55-59,2014,Both sexes,4384
+55-59,2014,Males,2002
+55-59,2014,Females,2382
+55-59,2015,Both sexes,3751
+55-59,2015,Males,1452
+55-59,2015,Females,2299
+55-59,2016,Both sexes,3285
+55-59,2016,Males,1388
+55-59,2016,Females,1897
+55-59,2017,Both sexes,4007
+55-59,2017,Males,1810
+55-59,2017,Females,2197
+55-59,2018,Both sexes,4696
+55-59,2018,Males,2228
+55-59,2018,Females,2468
+55-59,2019,Both sexes,4981
+55-59,2019,Males,2412
+55-59,2019,Females,2569
+55-59,2020,Both sexes,3375
+55-59,2020,Males,1975
+55-59,2020,Females,1400
+55-59,2021,Both sexes,5018
+55-59,2021,Males,2615
+55-59,2021,Females,2403
+55-59,2022,Both sexes,5382
+55-59,2022,Males,2694
+55-59,2022,Females,2688
+55-59,2023,Both sexes,5005
+55-59,2023,Males,2592
+55-59,2023,Females,2413
+55-59,2024,Both sexes,5257
+55-59,2024,Males,2622
+55-59,2024,Females,2635
+55-59,2025,Both sexes,4820
+55-59,2025,Males,2547
+55-59,2025,Females,2273
+60-64,2002,Both sexes,1926
+60-64,2002,Males,900
+60-64,2002,Females,1026
+60-64,2003,Both sexes,2034
+60-64,2003,Males,946
+60-64,2003,Females,1088
+60-64,2004,Both sexes,1600
+60-64,2004,Males,746
+60-64,2004,Females,854
+60-64,2005,Both sexes,1686
+60-64,2005,Males,784
+60-64,2005,Females,902
+60-64,2006,Both sexes,1770
+60-64,2006,Males,824
+60-64,2006,Females,946
+60-64,2007,Both sexes,1840
+60-64,2007,Males,854
+60-64,2007,Females,986
+60-64,2008,Both sexes,1922
+60-64,2008,Males,896
+60-64,2008,Females,1026
+60-64,2009,Both sexes,2012
+60-64,2009,Males,942
+60-64,2009,Females,1070
+60-64,2010,Both sexes,2784
+60-64,2010,Males,1296
+60-64,2010,Females,1488
+60-64,2011,Both sexes,2890
+60-64,2011,Males,1350
+60-64,2011,Females,1540
+60-64,2012,Both sexes,2404
+60-64,2012,Males,1152
+60-64,2012,Females,1252
+60-64,2013,Both sexes,2634
+60-64,2013,Males,1240
+60-64,2013,Females,1394
+60-64,2014,Both sexes,2321
+60-64,2014,Males,1035
+60-64,2014,Females,1286
+60-64,2015,Both sexes,1471
+60-64,2015,Males,592
+60-64,2015,Females,879
+60-64,2016,Both sexes,1200
+60-64,2016,Males,425
+60-64,2016,Females,775
+60-64,2017,Both sexes,1587
+60-64,2017,Males,552
+60-64,2017,Females,1035
+60-64,2018,Both sexes,1929
+60-64,2018,Males,651
+60-64,2018,Females,1278
+60-64,2019,Both sexes,2274
+60-64,2019,Males,728
+60-64,2019,Females,1546
+60-64,2020,Both sexes,1641
+60-64,2020,Males,703
+60-64,2020,Females,938
+60-64,2021,Both sexes,2584
+60-64,2021,Males,1133
+60-64,2021,Females,1451
+60-64,2022,Both sexes,3041
+60-64,2022,Males,1375
+60-64,2022,Females,1666
+60-64,2023,Both sexes,3302
+60-64,2023,Males,1625
+60-64,2023,Females,1677
+60-64,2024,Both sexes,3600
+60-64,2024,Males,1905
+60-64,2024,Females,1695
+60-64,2025,Both sexes,3821
+60-64,2025,Males,1726
+60-64,2025,Females,2095
+65-69,2002,Both sexes,860
+65-69,2002,Males,376
+65-69,2002,Females,484
+65-69,2003,Both sexes,912
+65-69,2003,Males,402
+65-69,2003,Females,510
+65-69,2004,Both sexes,960
+65-69,2004,Males,418
+65-69,2004,Females,542
+65-69,2005,Both sexes,1002
+65-69,2005,Males,440
+65-69,2005,Females,562
+65-69,2006,Both sexes,1054
+65-69,2006,Males,462
+65-69,2006,Females,592
+65-69,2007,Both sexes,1106
+65-69,2007,Males,488
+65-69,2007,Females,618
+65-69,2008,Both sexes,1154
+65-69,2008,Males,506
+65-69,2008,Females,648
+65-69,2009,Both sexes,894
+65-69,2009,Males,390
+65-69,2009,Females,504
+65-69,2010,Both sexes,934
+65-69,2010,Males,410
+65-69,2010,Females,524
+65-69,2011,Both sexes,976
+65-69,2011,Males,424
+65-69,2011,Females,552
+65-69,2012,Both sexes,1064
+65-69,2012,Males,480
+65-69,2012,Females,584
+65-69,2013,Both sexes,1152
+65-69,2013,Males,524
+65-69,2013,Females,628
+65-69,2014,Both sexes,1091
+65-69,2014,Males,448
+65-69,2014,Females,643
+65-69,2015,Both sexes,669
+65-69,2015,Males,298
+65-69,2015,Females,371
+65-69,2016,Both sexes,452
+65-69,2016,Males,185
+65-69,2016,Females,267
+65-69,2017,Both sexes,500
+65-69,2017,Males,199
+65-69,2017,Females,301
+65-69,2018,Both sexes,649
+65-69,2018,Males,248
+65-69,2018,Females,401
+65-69,2019,Both sexes,733
+65-69,2019,Males,283
+65-69,2019,Females,450
+65-69,2020,Both sexes,636
+65-69,2020,Males,277
+65-69,2020,Females,359
+65-69,2021,Both sexes,832
+65-69,2021,Males,257
+65-69,2021,Females,575
+65-69,2022,Both sexes,1167
+65-69,2022,Males,346
+65-69,2022,Females,821
+65-69,2023,Both sexes,1470
+65-69,2023,Males,449
+65-69,2023,Females,1021
+65-69,2024,Both sexes,1733
+65-69,2024,Males,529
+65-69,2024,Females,1204
+65-69,2025,Both sexes,2497
+65-69,2025,Males,982
+65-69,2025,Females,1515
+70-74,2002,Both sexes,770
+70-74,2002,Males,296
+70-74,2002,Females,474
+70-74,2003,Both sexes,810
+70-74,2003,Males,312
+70-74,2003,Females,498
+70-74,2004,Both sexes,856
+70-74,2004,Males,332
+70-74,2004,Females,524
+70-74,2005,Both sexes,898
+70-74,2005,Males,344
+70-74,2005,Females,554
+70-74,2006,Both sexes,934
+70-74,2006,Males,358
+70-74,2006,Females,576
+70-74,2007,Both sexes,982
+70-74,2007,Males,376
+70-74,2007,Females,606
+70-74,2008,Both sexes,1024
+70-74,2008,Males,394
+70-74,2008,Females,630
+70-74,2009,Both sexes,1066
+70-74,2009,Males,410
+70-74,2009,Females,656
+70-74,2010,Both sexes,1106
+70-74,2010,Males,428
+70-74,2010,Females,678
+70-74,2011,Both sexes,1148
+70-74,2011,Males,442
+70-74,2011,Females,706
+70-74,2012,Both sexes,1028
+70-74,2012,Males,412
+70-74,2012,Females,616
+70-74,2013,Both sexes,1100
+70-74,2013,Males,422
+70-74,2013,Females,678
+70-74,2014,Both sexes,809
+70-74,2014,Males,295
+70-74,2014,Females,514
+70-74,2015,Both sexes,362
+70-74,2015,Males,91
+70-74,2015,Females,271
+70-74,2016,Both sexes,248
+70-74,2016,Males,66
+70-74,2016,Females,182
+70-74,2017,Both sexes,216
+70-74,2017,Males,79
+70-74,2017,Females,137
+70-74,2018,Both sexes,312
+70-74,2018,Males,115
+70-74,2018,Females,197
+70-74,2019,Both sexes,415
+70-74,2019,Males,150
+70-74,2019,Females,265
+70-74,2020,Both sexes,245
+70-74,2020,Males,100
+70-74,2020,Females,145
+70-74,2021,Both sexes,291
+70-74,2021,Males,111
+70-74,2021,Females,180
+70-74,2022,Both sexes,331
+70-74,2022,Males,111
+70-74,2022,Females,220
+70-74,2023,Both sexes,474
+70-74,2023,Males,176
+70-74,2023,Females,298
+70-74,2024,Both sexes,550
+70-74,2024,Males,217
+70-74,2024,Females,333
+70-74,2025,Both sexes,1370
+70-74,2025,Males,522
+70-74,2025,Females,848
+75-79,2002,Both sexes,540
+75-79,2002,Males,190
+75-79,2002,Females,350
+75-79,2003,Both sexes,572
+75-79,2003,Males,202
+75-79,2003,Females,370
+75-79,2004,Both sexes,598
+75-79,2004,Males,208
+75-79,2004,Females,390
+75-79,2005,Both sexes,636
+75-79,2005,Males,226
+75-79,2005,Females,410
+75-79,2006,Both sexes,662
+75-79,2006,Males,234
+75-79,2006,Females,428
+75-79,2007,Both sexes,698
+75-79,2007,Males,246
+75-79,2007,Females,452
+75-79,2008,Both sexes,726
+75-79,2008,Males,258
+75-79,2008,Females,468
+75-79,2009,Both sexes,758
+75-79,2009,Males,268
+75-79,2009,Females,490
+75-79,2010,Both sexes,790
+75-79,2010,Males,274
+75-79,2010,Females,516
+75-79,2011,Both sexes,818
+75-79,2011,Males,290
+75-79,2011,Females,528
+75-79,2012,Both sexes,602
+75-79,2012,Males,208
+75-79,2012,Females,394
+75-79,2013,Both sexes,762
+75-79,2013,Males,296
+75-79,2013,Females,466
+75-79,2014,Both sexes,715
+75-79,2014,Males,232
+75-79,2014,Females,483
+75-79,2015,Both sexes,113
+75-79,2015,Males,28
+75-79,2015,Females,85
+75-79,2016,Both sexes,124
+75-79,2016,Males,16
+75-79,2016,Females,108
+75-79,2017,Both sexes,183
+75-79,2017,Males,20
+75-79,2017,Females,163
+75-79,2018,Both sexes,203
+75-79,2018,Males,17
+75-79,2018,Females,186
+75-79,2019,Both sexes,278
+75-79,2019,Males,30
+75-79,2019,Females,248
+75-79,2020,Both sexes,133
+75-79,2020,Males,24
+75-79,2020,Females,109
+75-79,2021,Both sexes,155
+75-79,2021,Males,37
+75-79,2021,Females,118
+75-79,2022,Both sexes,167
+75-79,2022,Males,57
+75-79,2022,Females,110
+75-79,2023,Both sexes,240
+75-79,2023,Males,84
+75-79,2023,Females,156
+75-79,2024,Both sexes,289
+75-79,2024,Males,99
+75-79,2024,Females,190
+75-79,2025,Both sexes,638
+75-79,2025,Males,210
+75-79,2025,Females,428
+80-84,2002,Both sexes,314
+80-84,2002,Males,108
+80-84,2002,Females,206
+80-84,2003,Both sexes,334
+80-84,2003,Males,112
+80-84,2003,Females,222
+80-84,2004,Both sexes,358
+80-84,2004,Males,122
+80-84,2004,Females,236
+80-84,2005,Both sexes,366
+80-84,2005,Males,122
+80-84,2005,Females,244
+80-84,2006,Both sexes,392
+80-84,2006,Males,134
+80-84,2006,Females,258
+80-84,2007,Both sexes,398
+80-84,2007,Males,134
+80-84,2007,Females,264
+80-84,2008,Both sexes,422
+80-84,2008,Males,142
+80-84,2008,Females,280
+80-84,2009,Both sexes,432
+80-84,2009,Males,148
+80-84,2009,Females,284
+80-84,2010,Both sexes,452
+80-84,2010,Males,158
+80-84,2010,Females,294
+80-84,2011,Both sexes,470
+80-84,2011,Males,158
+80-84,2011,Females,312
+80-84,2012,Both sexes,360
+80-84,2012,Males,118
+80-84,2012,Females,242
+80-84,2013,Both sexes,474
+80-84,2013,Males,164
+80-84,2013,Females,310
+80-84,2014,Both sexes,384
+80-84,2014,Males,133
+80-84,2014,Females,251
+80-84,2015,Both sexes,0
+80-84,2015,Males,0
+80-84,2015,Females,0
+80-84,2016,Both sexes,0
+80-84,2016,Males,0
+80-84,2016,Females,0
+80-84,2017,Both sexes,0
+80-84,2017,Males,0
+80-84,2017,Females,0
+80-84,2018,Both sexes,0
+80-84,2018,Males,0
+80-84,2018,Females,0
+80-84,2019,Both sexes,0
+80-84,2019,Males,0
+80-84,2019,Females,0
+80-84,2020,Both sexes,53
+80-84,2020,Males,9
+80-84,2020,Females,44
+80-84,2021,Both sexes,90
+80-84,2021,Males,8
+80-84,2021,Females,82
+80-84,2022,Both sexes,110
+80-84,2022,Males,8
+80-84,2022,Females,102
+80-84,2023,Both sexes,142
+80-84,2023,Males,9
+80-84,2023,Females,133
+80-84,2024,Both sexes,169
+80-84,2024,Males,15
+80-84,2024,Females,154
+80-84,2025,Both sexes,265
+80-84,2025,Males,81
+80-84,2025,Females,184
+85+,2002,Both sexes,120
+85+,2002,Males,36
+85+,2002,Females,84
+85+,2003,Both sexes,124
+85+,2003,Males,36
+85+,2003,Females,88
+85+,2004,Both sexes,124
+85+,2004,Males,36
+85+,2004,Females,88
+85+,2005,Both sexes,138
+85+,2005,Males,40
+85+,2005,Females,98
+85+,2006,Both sexes,144
+85+,2006,Males,44
+85+,2006,Females,100
+85+,2007,Both sexes,154
+85+,2007,Males,46
+85+,2007,Females,108
+85+,2008,Both sexes,152
+85+,2008,Males,42
+85+,2008,Females,110
+85+,2009,Both sexes,172
+85+,2009,Males,50
+85+,2009,Females,122
+85+,2010,Both sexes,168
+85+,2010,Males,46
+85+,2010,Females,122
+85+,2011,Both sexes,182
+85+,2011,Males,54
+85+,2011,Females,128
+85+,2012,Both sexes,110
+85+,2012,Males,26
+85+,2012,Females,84
+85+,2013,Both sexes,170
+85+,2013,Males,46
+85+,2013,Females,124
+85+,2014,Both sexes,171
+85+,2014,Males,51
+85+,2014,Females,120
+85+,2015,Both sexes,0
+85+,2015,Males,0
+85+,2015,Females,0
+85+,2016,Both sexes,0
+85+,2016,Males,0
+85+,2016,Females,0
+85+,2017,Both sexes,0
+85+,2017,Males,0
+85+,2017,Females,0
+85+,2018,Both sexes,0
+85+,2018,Males,0
+85+,2018,Females,0
+85+,2019,Both sexes,0
+85+,2019,Males,0
+85+,2019,Females,0
+85+,2020,Both sexes,0
+85+,2020,Males,0
+85+,2020,Females,0
+85+,2021,Both sexes,0
+85+,2021,Males,0
+85+,2021,Females,0
+85+,2022,Both sexes,0
+85+,2022,Males,0
+85+,2022,Females,0
+85+,2023,Both sexes,0
+85+,2023,Males,0
+85+,2023,Females,0
+85+,2024,Both sexes,0
+85+,2024,Males,0
+85+,2024,Females,0
+85+,2025,Both sexes,219
+85+,2025,Males,57
+85+,2025,Females,162
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2002,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2002,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2002,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2003,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2003,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2003,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2004,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2004,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2004,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2005,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2005,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2005,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2006,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2006,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2006,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2007,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2007,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2007,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2008,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2008,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2008,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2009,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2009,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2009,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2010,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2010,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2010,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2011,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2011,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2011,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2012,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2012,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2012,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2013,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2013,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2013,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2014,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2014,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2014,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2015,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2015,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2015,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2016,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2016,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2016,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2017,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2017,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2017,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2018,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2018,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2018,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2019,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2019,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2019,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2020,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2020,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2020,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2021,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2021,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2021,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2022,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2022,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2022,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2023,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2023,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2023,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2024,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2024,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2024,Females,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2025,Both sexes,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2025,Males,..
+Note: 2002-2011 based on the retro-projection; starting from 2012 based on the MIA Border Police data,2025,Females,..

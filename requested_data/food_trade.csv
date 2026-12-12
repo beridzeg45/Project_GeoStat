@@ -1,0 +1,625 @@
+Components,Type,Year,Quarter,value
+Imports,Total,2000,I,158.00
+Imports,Total,2000,II,161.60
+Imports,Total,2000,III,184.30
+Imports,Total,2000,IV,205.50
+Imports,Total,2001,I,177.50
+Imports,Total,2001,II,206.00
+Imports,Total,2001,III,198.50
+Imports,Total,2001,IV,170.00
+Imports,Total,2002,I,184.00
+Imports,Total,2002,II,203.70
+Imports,Total,2002,III,191.90
+Imports,Total,2002,IV,215.00
+Imports,Total,2003,I,228.60
+Imports,Total,2003,II,259.20
+Imports,Total,2003,III,320.20
+Imports,Total,2003,IV,331.00
+Imports,Total,2004,I,328.40
+Imports,Total,2004,II,438.80
+Imports,Total,2004,III,487.80
+Imports,Total,2004,IV,589.40
+Imports,Total,2005,I,453.70
+Imports,Total,2005,II,526.90
+Imports,Total,2005,III,687.30
+Imports,Total,2005,IV,819.60
+Imports,Total,2006,I,681.80
+Imports,Total,2006,II,885.80
+Imports,Total,2006,III,1022.70
+Imports,Total,2006,IV,1084.40
+Imports,Total,2007,I,1044.10
+Imports,Total,2007,II,1178.70
+Imports,Total,2007,III,1317.50
+Imports,Total,2007,IV,1671.90
+Imports,Total,2008,I,1404.10
+Imports,Total,2008,II,1791.00
+Imports,Total,2008,III,1610.90
+Imports,Total,2008,IV,1495.50
+Imports,Total,2009,I,1019.20
+Imports,Total,2009,II,1033.00
+Imports,Total,2009,III,1146.10
+Imports,Total,2009,IV,1277.40
+Imports,Total,2010,I,1057.40
+Imports,Total,2010,II,1242.30
+Imports,Total,2010,III,1331.70
+Imports,Total,2010,IV,1604.50
+Imports,Total,2011,I,1452.60
+Imports,Total,2011,II,1660.20
+Imports,Total,2011,III,1886.30
+Imports,Total,2011,IV,2073.20
+Imports,Total,2012,I,1754.50
+Imports,Total,2012,II,2046.70
+Imports,Total,2012,III,2179.40
+Imports,Total,2012,IV,2075.80
+Imports,Total,2013,I,1622.10
+Imports,Total,2013,II,1922.20
+Imports,Total,2013,III,2136.50
+Imports,Total,2013,IV,2341.70
+Imports,Total,2014,I,1836.70
+Imports,Total,2014,II,2196.10
+Imports,Total,2014,III,2197.00
+Imports,Total,2014,IV,2372.00
+Imports,Total,2015,I,1796.40
+Imports,Total,2015,II,1726.20
+Imports,Total,2015,III,1851.20
+Imports,Total,2015,IV,1930.40
+Imports,Total,2016,I,1496.90
+Imports,Total,2016,II,1823.00
+Imports,Total,2016,III,1955.30
+Imports,Total,2016,IV,2066.70
+Imports,Total,2017,I,1719.80
+Imports,Total,2017,II,1900.80
+Imports,Total,2017,III,2068.40
+Imports,Total,2017,IV,2367.60
+Imports,Total,2018,I,2127.40
+Imports,Total,2018,II,2385.60
+Imports,Total,2018,III,2344.30
+Imports,Total,2018,IV,2504.20
+Imports,Total,2019,I,2078.20
+Imports,Total,2019,II,2311.20
+Imports,Total,2019,III,2412.70
+Imports,Total,2019,IV,2714.70
+Imports,Total,2020,I,2020.20
+Imports,Total,2020,II,1616.50
+Imports,Total,2020,III,2142.30
+Imports,Total,2020,IV,2269.70
+Imports,Total,2021,I,1985.60
+Imports,Total,2021,II,2390.20
+Imports,Total,2021,III,2703.20
+Imports,Total,2021,IV,3019.70
+Imports,Total,2022*,I,2720.50
+Imports,Total,2022*,II,3272.10
+Imports,Total,2022*,III,3562.00
+Imports,Total,2022*,IV,3985.10
+Imports,Total,2023,I,3562.10
+Imports,Total,2023,II,3898.90
+Imports,Total,2023,III,4119.70
+Imports,Total,2023,IV,4030.40
+Imports,Total,2024,I,3511.50
+Imports,Total,2024,II,4228.00
+Imports,Total,2024,III,4468.70
+Imports,Total,2024,IV,4680.60
+Imports,Total,2025,I,4457.50
+Imports,Total,2025,II,4521.50
+Imports,Total,2025,III,4667.30
+Imports,Total,2025,IV,4883.40
+Imports,Food,2000,I,24.90
+Imports,Food,2000,II,28.40
+Imports,Food,2000,III,35.50
+Imports,Food,2000,IV,41.80
+Imports,Food,2001,I,29.50
+Imports,Food,2001,II,34.40
+Imports,Food,2001,III,35.00
+Imports,Food,2001,IV,28.70
+Imports,Food,2002,I,28.30
+Imports,Food,2002,II,35.90
+Imports,Food,2002,III,30.90
+Imports,Food,2002,IV,34.60
+Imports,Food,2003,I,27.20
+Imports,Food,2003,II,44.70
+Imports,Food,2003,III,43.50
+Imports,Food,2003,IV,57.20
+Imports,Food,2004,I,43.50
+Imports,Food,2004,II,84.80
+Imports,Food,2004,III,101.80
+Imports,Food,2004,IV,105.60
+Imports,Food,2005,I,79.40
+Imports,Food,2005,II,87.50
+Imports,Food,2005,III,92.10
+Imports,Food,2005,IV,128.80
+Imports,Food,2006,I,95.30
+Imports,Food,2006,II,118.80
+Imports,Food,2006,III,128.80
+Imports,Food,2006,IV,170.40
+Imports,Food,2007,I,144.70
+Imports,Food,2007,II,159.80
+Imports,Food,2007,III,158.10
+Imports,Food,2007,IV,252.00
+Imports,Food,2008,I,174.50
+Imports,Food,2008,II,199.90
+Imports,Food,2008,III,176.20
+Imports,Food,2008,IV,233.50
+Imports,Food,2009,I,140.20
+Imports,Food,2009,II,155.20
+Imports,Food,2009,III,153.80
+Imports,Food,2009,IV,188.60
+Imports,Food,2010,I,162.30
+Imports,Food,2010,II,162.00
+Imports,Food,2010,III,186.00
+Imports,Food,2010,IV,267.40
+Imports,Food,2011,I,232.30
+Imports,Food,2011,II,236.80
+Imports,Food,2011,III,240.50
+Imports,Food,2011,IV,269.20
+Imports,Food,2012,I,235.20
+Imports,Food,2012,II,236.70
+Imports,Food,2012,III,282.00
+Imports,Food,2012,IV,285.70
+Imports,Food,2013,I,216.00
+Imports,Food,2013,II,241.00
+Imports,Food,2013,III,255.20
+Imports,Food,2013,IV,325.30
+Imports,Food,2014,I,224.00
+Imports,Food,2014,II,243.30
+Imports,Food,2014,III,244.30
+Imports,Food,2014,IV,301.10
+Imports,Food,2015,I,230.00
+Imports,Food,2015,II,202.40
+Imports,Food,2015,III,189.40
+Imports,Food,2015,IV,241.50
+Imports,Food,2016,I,177.60
+Imports,Food,2016,II,216.40
+Imports,Food,2016,III,203.20
+Imports,Food,2016,IV,238.70
+Imports,Food,2017,I,191.50
+Imports,Food,2017,II,239.30
+Imports,Food,2017,III,221.80
+Imports,Food,2017,IV,270.80
+Imports,Food,2018,I,231.00
+Imports,Food,2018,II,255.20
+Imports,Food,2018,III,228.00
+Imports,Food,2018,IV,266.20
+Imports,Food,2019,I,214.70
+Imports,Food,2019,II,228.60
+Imports,Food,2019,III,237.90
+Imports,Food,2019,IV,299.70
+Imports,Food,2020,I,234.50
+Imports,Food,2020,II,238.10
+Imports,Food,2020,III,221.70
+Imports,Food,2020,IV,263.40
+Imports,Food,2021,I,206.40
+Imports,Food,2021,II,260.90
+Imports,Food,2021,III,247.60
+Imports,Food,2021,IV,334.00
+Imports,Food,2022*,I,262.60
+Imports,Food,2022*,II,365.60
+Imports,Food,2022*,III,376.80
+Imports,Food,2022*,IV,464.30
+Imports,Food,2023,I,359.90
+Imports,Food,2023,II,397.90
+Imports,Food,2023,III,358.70
+Imports,Food,2023,IV,432.00
+Imports,Food,2024,I,357.00
+Imports,Food,2024,II,425.50
+Imports,Food,2024,III,416.50
+Imports,Food,2024,IV,495.50
+Imports,Food,2025,I,426.30
+Imports,Food,2025,II,503.70
+Imports,Food,2025,III,506.20
+Imports,Food,2025,IV,616.20
+Imports,Share of Food In Total (%),2000,I,15.80
+Imports,Share of Food In Total (%),2000,II,17.60
+Imports,Share of Food In Total (%),2000,III,19.30
+Imports,Share of Food In Total (%),2000,IV,20.30
+Imports,Share of Food In Total (%),2001,I,16.60
+Imports,Share of Food In Total (%),2001,II,16.70
+Imports,Share of Food In Total (%),2001,III,17.60
+Imports,Share of Food In Total (%),2001,IV,16.90
+Imports,Share of Food In Total (%),2002,I,15.40
+Imports,Share of Food In Total (%),2002,II,17.60
+Imports,Share of Food In Total (%),2002,III,16.10
+Imports,Share of Food In Total (%),2002,IV,16.10
+Imports,Share of Food In Total (%),2003,I,11.90
+Imports,Share of Food In Total (%),2003,II,17.20
+Imports,Share of Food In Total (%),2003,III,13.60
+Imports,Share of Food In Total (%),2003,IV,17.30
+Imports,Share of Food In Total (%),2004,I,13.20
+Imports,Share of Food In Total (%),2004,II,19.30
+Imports,Share of Food In Total (%),2004,III,20.90
+Imports,Share of Food In Total (%),2004,IV,17.90
+Imports,Share of Food In Total (%),2005,I,17.50
+Imports,Share of Food In Total (%),2005,II,16.60
+Imports,Share of Food In Total (%),2005,III,13.40
+Imports,Share of Food In Total (%),2005,IV,15.70
+Imports,Share of Food In Total (%),2006,I,14.00
+Imports,Share of Food In Total (%),2006,II,13.40
+Imports,Share of Food In Total (%),2006,III,12.60
+Imports,Share of Food In Total (%),2006,IV,15.70
+Imports,Share of Food In Total (%),2007,I,13.90
+Imports,Share of Food In Total (%),2007,II,13.60
+Imports,Share of Food In Total (%),2007,III,12.00
+Imports,Share of Food In Total (%),2007,IV,15.10
+Imports,Share of Food In Total (%),2008,I,12.40
+Imports,Share of Food In Total (%),2008,II,11.20
+Imports,Share of Food In Total (%),2008,III,10.90
+Imports,Share of Food In Total (%),2008,IV,15.60
+Imports,Share of Food In Total (%),2009,I,13.80
+Imports,Share of Food In Total (%),2009,II,15.00
+Imports,Share of Food In Total (%),2009,III,13.40
+Imports,Share of Food In Total (%),2009,IV,14.80
+Imports,Share of Food In Total (%),2010,I,15.30
+Imports,Share of Food In Total (%),2010,II,13.00
+Imports,Share of Food In Total (%),2010,III,14.00
+Imports,Share of Food In Total (%),2010,IV,16.70
+Imports,Share of Food In Total (%),2011,I,16.00
+Imports,Share of Food In Total (%),2011,II,14.30
+Imports,Share of Food In Total (%),2011,III,12.70
+Imports,Share of Food In Total (%),2011,IV,13.00
+Imports,Share of Food In Total (%),2012,I,13.40
+Imports,Share of Food In Total (%),2012,II,11.60
+Imports,Share of Food In Total (%),2012,III,12.90
+Imports,Share of Food In Total (%),2012,IV,13.80
+Imports,Share of Food In Total (%),2013,I,13.30
+Imports,Share of Food In Total (%),2013,II,12.50
+Imports,Share of Food In Total (%),2013,III,11.90
+Imports,Share of Food In Total (%),2013,IV,13.90
+Imports,Share of Food In Total (%),2014,I,12.20
+Imports,Share of Food In Total (%),2014,II,11.10
+Imports,Share of Food In Total (%),2014,III,11.10
+Imports,Share of Food In Total (%),2014,IV,12.70
+Imports,Share of Food In Total (%),2015,I,12.80
+Imports,Share of Food In Total (%),2015,II,11.70
+Imports,Share of Food In Total (%),2015,III,10.20
+Imports,Share of Food In Total (%),2015,IV,12.50
+Imports,Share of Food In Total (%),2016,I,11.90
+Imports,Share of Food In Total (%),2016,II,11.90
+Imports,Share of Food In Total (%),2016,III,10.40
+Imports,Share of Food In Total (%),2016,IV,11.60
+Imports,Share of Food In Total (%),2017,I,11.10
+Imports,Share of Food In Total (%),2017,II,12.60
+Imports,Share of Food In Total (%),2017,III,10.70
+Imports,Share of Food In Total (%),2017,IV,11.40
+Imports,Share of Food In Total (%),2018,I,10.90
+Imports,Share of Food In Total (%),2018,II,10.70
+Imports,Share of Food In Total (%),2018,III,9.70
+Imports,Share of Food In Total (%),2018,IV,10.60
+Imports,Share of Food In Total (%),2019,I,10.30
+Imports,Share of Food In Total (%),2019,II,9.90
+Imports,Share of Food In Total (%),2019,III,9.90
+Imports,Share of Food In Total (%),2019,IV,11.00
+Imports,Share of Food In Total (%),2020,I,11.60
+Imports,Share of Food In Total (%),2020,II,14.70
+Imports,Share of Food In Total (%),2020,III,10.30
+Imports,Share of Food In Total (%),2020,IV,11.60
+Imports,Share of Food In Total (%),2021,I,10.40
+Imports,Share of Food In Total (%),2021,II,10.90
+Imports,Share of Food In Total (%),2021,III,9.20
+Imports,Share of Food In Total (%),2021,IV,11.10
+Imports,Share of Food In Total (%),2022*,I,9.70
+Imports,Share of Food In Total (%),2022*,II,11.20
+Imports,Share of Food In Total (%),2022*,III,10.60
+Imports,Share of Food In Total (%),2022*,IV,11.70
+Imports,Share of Food In Total (%),2023,I,10.10
+Imports,Share of Food In Total (%),2023,II,10.20
+Imports,Share of Food In Total (%),2023,III,8.70
+Imports,Share of Food In Total (%),2023,IV,10.70
+Imports,Share of Food In Total (%),2024,I,10.20
+Imports,Share of Food In Total (%),2024,II,10.10
+Imports,Share of Food In Total (%),2024,III,9.30
+Imports,Share of Food In Total (%),2024,IV,10.60
+Imports,Share of Food In Total (%),2025,I,9.60
+Imports,Share of Food In Total (%),2025,II,11.10
+Imports,Share of Food In Total (%),2025,III,10.80
+Imports,Share of Food In Total (%),2025,IV,12.60
+Exports,Total,2000,I,64.10
+Exports,Total,2000,II,85.20
+Exports,Total,2000,III,95.40
+Exports,Total,2000,IV,79.10
+Exports,Total,2001,I,71.00
+Exports,Total,2001,II,90.70
+Exports,Total,2001,III,90.00
+Exports,Total,2001,IV,65.50
+Exports,Total,2002,I,57.90
+Exports,Total,2002,II,90.80
+Exports,Total,2002,III,96.50
+Exports,Total,2002,IV,100.60
+Exports,Total,2003,I,72.10
+Exports,Total,2003,II,104.00
+Exports,Total,2003,III,146.50
+Exports,Total,2003,IV,138.70
+Exports,Total,2004,I,95.50
+Exports,Total,2004,II,199.80
+Exports,Total,2004,III,157.90
+Exports,Total,2004,IV,193.70
+Exports,Total,2005,I,170.00
+Exports,Total,2005,II,202.70
+Exports,Total,2005,III,224.70
+Exports,Total,2005,IV,268.10
+Exports,Total,2006,I,214.10
+Exports,Total,2006,II,229.90
+Exports,Total,2006,III,232.90
+Exports,Total,2006,IV,259.50
+Exports,Total,2007,I,223.40
+Exports,Total,2007,II,320.10
+Exports,Total,2007,III,322.80
+Exports,Total,2007,IV,365.80
+Exports,Total,2008,I,328.80
+Exports,Total,2008,II,466.80
+Exports,Total,2008,III,443.30
+Exports,Total,2008,IV,256.50
+Exports,Total,2009,I,217.80
+Exports,Total,2009,II,295.50
+Exports,Total,2009,III,306.90
+Exports,Total,2009,IV,313.40
+Exports,Total,2010,I,340.10
+Exports,Total,2010,II,394.30
+Exports,Total,2010,III,427.90
+Exports,Total,2010,IV,515.00
+Exports,Total,2011,I,465.10
+Exports,Total,2011,II,570.70
+Exports,Total,2011,III,514.30
+Exports,Total,2011,IV,636.40
+Exports,Total,2012,I,537.00
+Exports,Total,2012,II,603.30
+Exports,Total,2012,III,628.20
+Exports,Total,2012,IV,608.10
+Exports,Total,2013,I,565.30
+Exports,Total,2013,II,670.00
+Exports,Total,2013,III,782.50
+Exports,Total,2013,IV,892.50
+Exports,Total,2014,I,695.80
+Exports,Total,2014,II,723.70
+Exports,Total,2014,III,733.70
+Exports,Total,2014,IV,707.90
+Exports,Total,2015,I,501.40
+Exports,Total,2015,II,579.70
+Exports,Total,2015,III,563.50
+Exports,Total,2015,IV,559.60
+Exports,Total,2016,I,443.20
+Exports,Total,2016,II,507.00
+Exports,Total,2016,III,565.20
+Exports,Total,2016,IV,601.70
+Exports,Total,2017,I,579.20
+Exports,Total,2017,II,664.60
+Exports,Total,2017,III,709.50
+Exports,Total,2017,IV,792.50
+Exports,Total,2018,I,739.80
+Exports,Total,2018,II,865.10
+Exports,Total,2018,III,861.00
+Exports,Total,2018,IV,913.80
+Exports,Total,2019,I,827.40
+Exports,Total,2019,II,962.10
+Exports,Total,2019,III,945.90
+Exports,Total,2019,IV,1063.10
+Exports,Total,2020,I,780.00
+Exports,Total,2020,II,725.40
+Exports,Total,2020,III,898.60
+Exports,Total,2020,IV,936.70
+Exports,Total,2021,I,818.20
+Exports,Total,2021,II,1068.30
+Exports,Total,2021,III,1095.20
+Exports,Total,2021,IV,1260.80
+Exports,Total,2022*,I,1172.30
+Exports,Total,2022*,II,1385.20
+Exports,Total,2022*,III,1529.80
+Exports,Total,2022*,IV,1495.20
+Exports,Total,2023,I,1461.40
+Exports,Total,2023,II,1592.10
+Exports,Total,2023,III,1546.10
+Exports,Total,2023,IV,1486.70
+Exports,Total,2024,I,1326.10
+Exports,Total,2024,II,1518.50
+Exports,Total,2024,III,1940.50
+Exports,Total,2024,IV,1773.60
+Exports,Total,2025,I,1397.40
+Exports,Total,2025,II,1837.10
+Exports,Total,2025,III,1916.70
+Exports,Total,2025,IV,2139.90
+Exports,Food,2000,I,12.60
+Exports,Food,2000,II,7.60
+Exports,Food,2000,III,6.20
+Exports,Food,2000,IV,13.20
+Exports,Food,2001,I,9.00
+Exports,Food,2001,II,4.50
+Exports,Food,2001,III,6.90
+Exports,Food,2001,IV,7.90
+Exports,Food,2002,I,5.70
+Exports,Food,2002,II,6.10
+Exports,Food,2002,III,14.60
+Exports,Food,2002,IV,16.10
+Exports,Food,2003,I,8.10
+Exports,Food,2003,II,19.20
+Exports,Food,2003,III,19.60
+Exports,Food,2003,IV,27.50
+Exports,Food,2004,I,11.90
+Exports,Food,2004,II,32.10
+Exports,Food,2004,III,22.80
+Exports,Food,2004,IV,32.90
+Exports,Food,2005,I,23.80
+Exports,Food,2005,II,20.30
+Exports,Food,2005,III,31.10
+Exports,Food,2005,IV,62.20
+Exports,Food,2006,I,33.30
+Exports,Food,2006,II,23.00
+Exports,Food,2006,III,16.90
+Exports,Food,2006,IV,38.40
+Exports,Food,2007,I,25.80
+Exports,Food,2007,II,21.80
+Exports,Food,2007,III,36.10
+Exports,Food,2007,IV,64.90
+Exports,Food,2008,I,31.90
+Exports,Food,2008,II,25.60
+Exports,Food,2008,III,16.40
+Exports,Food,2008,IV,29.50
+Exports,Food,2009,I,26.40
+Exports,Food,2009,II,33.60
+Exports,Food,2009,III,27.40
+Exports,Food,2009,IV,59.90
+Exports,Food,2010,I,39.70
+Exports,Food,2010,II,18.10
+Exports,Food,2010,III,35.50
+Exports,Food,2010,IV,59.70
+Exports,Food,2011,I,31.90
+Exports,Food,2011,II,24.20
+Exports,Food,2011,III,40.00
+Exports,Food,2011,IV,98.60
+Exports,Food,2012,I,67.20
+Exports,Food,2012,II,41.20
+Exports,Food,2012,III,39.40
+Exports,Food,2012,IV,61.60
+Exports,Food,2013,I,53.30
+Exports,Food,2013,II,38.60
+Exports,Food,2013,III,88.80
+Exports,Food,2013,IV,146.60
+Exports,Food,2014,I,53.30
+Exports,Food,2014,II,31.80
+Exports,Food,2014,III,97.60
+Exports,Food,2014,IV,116.70
+Exports,Food,2015,I,79.70
+Exports,Food,2015,II,41.10
+Exports,Food,2015,III,57.50
+Exports,Food,2015,IV,101.80
+Exports,Food,2016,I,57.60
+Exports,Food,2016,II,60.20
+Exports,Food,2016,III,77.50
+Exports,Food,2016,IV,110.50
+Exports,Food,2017,I,51.10
+Exports,Food,2017,II,51.60
+Exports,Food,2017,III,59.90
+Exports,Food,2017,IV,84.20
+Exports,Food,2018,I,59.00
+Exports,Food,2018,II,55.00
+Exports,Food,2018,III,63.00
+Exports,Food,2018,IV,86.90
+Exports,Food,2019,I,48.60
+Exports,Food,2019,II,41.60
+Exports,Food,2019,III,59.60
+Exports,Food,2019,IV,94.80
+Exports,Food,2020,I,56.30
+Exports,Food,2020,II,55.90
+Exports,Food,2020,III,88.00
+Exports,Food,2020,IV,116.60
+Exports,Food,2021,I,72.50
+Exports,Food,2021,II,73.60
+Exports,Food,2021,III,99.40
+Exports,Food,2021,IV,139.60
+Exports,Food,2022*,I,75.20
+Exports,Food,2022*,II,95.20
+Exports,Food,2022*,III,111.70
+Exports,Food,2022*,IV,137.40
+Exports,Food,2023,I,101.90
+Exports,Food,2023,II,85.50
+Exports,Food,2023,III,98.40
+Exports,Food,2023,IV,142.60
+Exports,Food,2024,I,124.30
+Exports,Food,2024,II,113.20
+Exports,Food,2024,III,121.50
+Exports,Food,2024,IV,174.20
+Exports,Food,2025,I,129.10
+Exports,Food,2025,II,150.90
+Exports,Food,2025,III,169.90
+Exports,Food,2025,IV,254.80
+Exports,Share of Food In Total (%),2000,I,19.70
+Exports,Share of Food In Total (%),2000,II,8.90
+Exports,Share of Food In Total (%),2000,III,6.50
+Exports,Share of Food In Total (%),2000,IV,16.70
+Exports,Share of Food In Total (%),2001,I,12.70
+Exports,Share of Food In Total (%),2001,II,5.00
+Exports,Share of Food In Total (%),2001,III,7.70
+Exports,Share of Food In Total (%),2001,IV,12.10
+Exports,Share of Food In Total (%),2002,I,9.80
+Exports,Share of Food In Total (%),2002,II,6.70
+Exports,Share of Food In Total (%),2002,III,15.20
+Exports,Share of Food In Total (%),2002,IV,16.00
+Exports,Share of Food In Total (%),2003,I,11.20
+Exports,Share of Food In Total (%),2003,II,18.40
+Exports,Share of Food In Total (%),2003,III,13.40
+Exports,Share of Food In Total (%),2003,IV,19.80
+Exports,Share of Food In Total (%),2004,I,12.40
+Exports,Share of Food In Total (%),2004,II,16.10
+Exports,Share of Food In Total (%),2004,III,14.50
+Exports,Share of Food In Total (%),2004,IV,17.00
+Exports,Share of Food In Total (%),2005,I,14.00
+Exports,Share of Food In Total (%),2005,II,10.00
+Exports,Share of Food In Total (%),2005,III,13.80
+Exports,Share of Food In Total (%),2005,IV,23.20
+Exports,Share of Food In Total (%),2006,I,15.60
+Exports,Share of Food In Total (%),2006,II,10.00
+Exports,Share of Food In Total (%),2006,III,7.30
+Exports,Share of Food In Total (%),2006,IV,14.80
+Exports,Share of Food In Total (%),2007,I,11.50
+Exports,Share of Food In Total (%),2007,II,6.80
+Exports,Share of Food In Total (%),2007,III,11.20
+Exports,Share of Food In Total (%),2007,IV,17.70
+Exports,Share of Food In Total (%),2008,I,9.70
+Exports,Share of Food In Total (%),2008,II,5.50
+Exports,Share of Food In Total (%),2008,III,3.70
+Exports,Share of Food In Total (%),2008,IV,11.50
+Exports,Share of Food In Total (%),2009,I,12.10
+Exports,Share of Food In Total (%),2009,II,11.40
+Exports,Share of Food In Total (%),2009,III,8.90
+Exports,Share of Food In Total (%),2009,IV,19.10
+Exports,Share of Food In Total (%),2010,I,11.70
+Exports,Share of Food In Total (%),2010,II,4.60
+Exports,Share of Food In Total (%),2010,III,8.30
+Exports,Share of Food In Total (%),2010,IV,11.60
+Exports,Share of Food In Total (%),2011,I,6.90
+Exports,Share of Food In Total (%),2011,II,4.20
+Exports,Share of Food In Total (%),2011,III,7.80
+Exports,Share of Food In Total (%),2011,IV,15.50
+Exports,Share of Food In Total (%),2012,I,12.50
+Exports,Share of Food In Total (%),2012,II,6.80
+Exports,Share of Food In Total (%),2012,III,6.30
+Exports,Share of Food In Total (%),2012,IV,10.10
+Exports,Share of Food In Total (%),2013,I,9.40
+Exports,Share of Food In Total (%),2013,II,5.80
+Exports,Share of Food In Total (%),2013,III,11.30
+Exports,Share of Food In Total (%),2013,IV,16.40
+Exports,Share of Food In Total (%),2014,I,7.70
+Exports,Share of Food In Total (%),2014,II,4.40
+Exports,Share of Food In Total (%),2014,III,13.30
+Exports,Share of Food In Total (%),2014,IV,16.50
+Exports,Share of Food In Total (%),2015,I,15.90
+Exports,Share of Food In Total (%),2015,II,7.10
+Exports,Share of Food In Total (%),2015,III,10.20
+Exports,Share of Food In Total (%),2015,IV,18.20
+Exports,Share of Food In Total (%),2016,I,13.00
+Exports,Share of Food In Total (%),2016,II,11.90
+Exports,Share of Food In Total (%),2016,III,13.70
+Exports,Share of Food In Total (%),2016,IV,18.40
+Exports,Share of Food In Total (%),2017,I,8.80
+Exports,Share of Food In Total (%),2017,II,7.80
+Exports,Share of Food In Total (%),2017,III,8.40
+Exports,Share of Food In Total (%),2017,IV,10.60
+Exports,Share of Food In Total (%),2018,I,8.00
+Exports,Share of Food In Total (%),2018,II,6.40
+Exports,Share of Food In Total (%),2018,III,7.30
+Exports,Share of Food In Total (%),2018,IV,9.50
+Exports,Share of Food In Total (%),2019,I,5.90
+Exports,Share of Food In Total (%),2019,II,4.30
+Exports,Share of Food In Total (%),2019,III,6.30
+Exports,Share of Food In Total (%),2019,IV,8.90
+Exports,Share of Food In Total (%),2020,I,7.20
+Exports,Share of Food In Total (%),2020,II,7.70
+Exports,Share of Food In Total (%),2020,III,9.80
+Exports,Share of Food In Total (%),2020,IV,12.40
+Exports,Share of Food In Total (%),2021,I,8.90
+Exports,Share of Food In Total (%),2021,II,6.90
+Exports,Share of Food In Total (%),2021,III,9.10
+Exports,Share of Food In Total (%),2021,IV,11.10
+Exports,Share of Food In Total (%),2022*,I,6.40
+Exports,Share of Food In Total (%),2022*,II,6.90
+Exports,Share of Food In Total (%),2022*,III,7.30
+Exports,Share of Food In Total (%),2022*,IV,9.20
+Exports,Share of Food In Total (%),2023,I,7.00
+Exports,Share of Food In Total (%),2023,II,5.40
+Exports,Share of Food In Total (%),2023,III,6.40
+Exports,Share of Food In Total (%),2023,IV,9.60
+Exports,Share of Food In Total (%),2024,I,9.40
+Exports,Share of Food In Total (%),2024,II,7.50
+Exports,Share of Food In Total (%),2024,III,6.30
+Exports,Share of Food In Total (%),2024,IV,9.80
+Exports,Share of Food In Total (%),2025,I,9.20
+Exports,Share of Food In Total (%),2025,II,8.20
+Exports,Share of Food In Total (%),2025,III,8.90
+Exports,Share of Food In Total (%),2025,IV,11.90

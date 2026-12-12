@@ -1,0 +1,865 @@
+sex,fields of science,years,value
+"Number of doctoral students, total",Education,2007,30
+"Number of doctoral students, total",Education,2008,88
+"Number of doctoral students, total",Education,2009,141
+"Number of doctoral students, total",Education,2011,135
+"Number of doctoral students, total",Education,2012,235
+"Number of doctoral students, total",Education,2013,164
+"Number of doctoral students, total",Education,2014,143
+"Number of doctoral students, total",Education,2015,153
+"Number of doctoral students, total",Education,2016,132
+"Number of doctoral students, total",Education,2017,98
+"Number of doctoral students, total",Education,2018,46
+"Number of doctoral students, total",Education,2019,78
+"Number of doctoral students, total",Education,2020,61
+"Number of doctoral students, total",Education,2021,103
+"Number of doctoral students, total",Education,2022,88
+"Number of doctoral students, total",Education,2023,103
+"Number of doctoral students, total",Education,2024,83
+"Number of doctoral students, total",Education,2025,70
+"Number of doctoral students, total",Humanities and Arts,2007,176
+"Number of doctoral students, total",Humanities and Arts,2008,340
+"Number of doctoral students, total",Humanities and Arts,2009,628
+"Number of doctoral students, total",Humanities and Arts,2011,756
+"Number of doctoral students, total",Humanities and Arts,2012,634
+"Number of doctoral students, total",Humanities and Arts,2013,570
+"Number of doctoral students, total",Humanities and Arts,2014,612
+"Number of doctoral students, total",Humanities and Arts,2015,686
+"Number of doctoral students, total",Humanities and Arts,2016,713
+"Number of doctoral students, total",Humanities and Arts,2017,702
+"Number of doctoral students, total",Humanities and Arts,2018,577
+"Number of doctoral students, total",Humanities and Arts,2019,557
+"Number of doctoral students, total",Humanities and Arts,2020,598
+"Number of doctoral students, total",Humanities and Arts,2021,615
+"Number of doctoral students, total",Humanities and Arts,2022,580
+"Number of doctoral students, total",Humanities and Arts,2023,653
+"Number of doctoral students, total",Humanities and Arts,2024,557
+"Number of doctoral students, total",Humanities and Arts,2025,430
+"Number of doctoral students, total","Social sciences, business and law",2007,480
+"Number of doctoral students, total","Social sciences, business and law",2008,709
+"Number of doctoral students, total","Social sciences, business and law",2009,1046
+"Number of doctoral students, total","Social sciences, business and law",2011,2096
+"Number of doctoral students, total","Social sciences, business and law",2012,919
+"Number of doctoral students, total","Social sciences, business and law",2013,1304
+"Number of doctoral students, total","Social sciences, business and law",2014,1376
+"Number of doctoral students, total","Social sciences, business and law",2015,1639
+"Number of doctoral students, total","Social sciences, business and law",2016,1784
+"Number of doctoral students, total","Social sciences, business and law",2017,1804
+"Number of doctoral students, total","Social sciences, business and law",2018,1542
+"Number of doctoral students, total","Social sciences, business and law",2019,1884
+"Number of doctoral students, total","Social sciences, business and law",2020,1841
+"Number of doctoral students, total","Social sciences, business and law",2021,1821
+"Number of doctoral students, total","Social sciences, business and law",2022,1733
+"Number of doctoral students, total","Social sciences, business and law",2023,1664
+"Number of doctoral students, total","Social sciences, business and law",2024,1296
+"Number of doctoral students, total","Social sciences, business and law",2025,1356
+"Number of doctoral students, total",Science,2007,12
+"Number of doctoral students, total",Science,2008,195
+"Number of doctoral students, total",Science,2009,343
+"Number of doctoral students, total",Science,2011,564
+"Number of doctoral students, total",Science,2012,607
+"Number of doctoral students, total",Science,2013,508
+"Number of doctoral students, total",Science,2014,517
+"Number of doctoral students, total",Science,2015,526
+"Number of doctoral students, total",Science,2016,629
+"Number of doctoral students, total",Science,2017,512
+"Number of doctoral students, total",Science,2018,488
+"Number of doctoral students, total",Science,2019,478
+"Number of doctoral students, total",Science,2020,497
+"Number of doctoral students, total",Science,2021,457
+"Number of doctoral students, total",Science,2022,418
+"Number of doctoral students, total",Science,2023,403
+"Number of doctoral students, total",Science,2024,400
+"Number of doctoral students, total",Science,2025,384
+"Number of doctoral students, total","Engineering, manufacturing and construction",2007,62
+"Number of doctoral students, total","Engineering, manufacturing and construction",2008,107
+"Number of doctoral students, total","Engineering, manufacturing and construction",2009,373
+"Number of doctoral students, total","Engineering, manufacturing and construction",2011,385
+"Number of doctoral students, total","Engineering, manufacturing and construction",2012,344
+"Number of doctoral students, total","Engineering, manufacturing and construction",2013,338
+"Number of doctoral students, total","Engineering, manufacturing and construction",2014,391
+"Number of doctoral students, total","Engineering, manufacturing and construction",2015,352
+"Number of doctoral students, total","Engineering, manufacturing and construction",2016,394
+"Number of doctoral students, total","Engineering, manufacturing and construction",2017,408
+"Number of doctoral students, total","Engineering, manufacturing and construction",2018,379
+"Number of doctoral students, total","Engineering, manufacturing and construction",2019,407
+"Number of doctoral students, total","Engineering, manufacturing and construction",2020,388
+"Number of doctoral students, total","Engineering, manufacturing and construction",2021,336
+"Number of doctoral students, total","Engineering, manufacturing and construction",2022,288
+"Number of doctoral students, total","Engineering, manufacturing and construction",2023,232
+"Number of doctoral students, total","Engineering, manufacturing and construction",2024,179
+"Number of doctoral students, total","Engineering, manufacturing and construction",2025,205
+"Number of doctoral students, total",Agriculture and veterinary,2007,22
+"Number of doctoral students, total",Agriculture and veterinary,2008,69
+"Number of doctoral students, total",Agriculture and veterinary,2009,192
+"Number of doctoral students, total",Agriculture and veterinary,2011,65
+"Number of doctoral students, total",Agriculture and veterinary,2012,5
+"Number of doctoral students, total",Agriculture and veterinary,2013,15
+"Number of doctoral students, total",Agriculture and veterinary,2014,34
+"Number of doctoral students, total",Agriculture and veterinary,2015,44
+"Number of doctoral students, total",Agriculture and veterinary,2016,68
+"Number of doctoral students, total",Agriculture and veterinary,2017,74
+"Number of doctoral students, total",Agriculture and veterinary,2018,71
+"Number of doctoral students, total",Agriculture and veterinary,2019,86
+"Number of doctoral students, total",Agriculture and veterinary,2020,124
+"Number of doctoral students, total",Agriculture and veterinary,2021,72
+"Number of doctoral students, total",Agriculture and veterinary,2022,58
+"Number of doctoral students, total",Agriculture and veterinary,2023,50
+"Number of doctoral students, total",Agriculture and veterinary,2024,46
+"Number of doctoral students, total",Agriculture and veterinary,2025,53
+"Number of doctoral students, total",Health and welfare,2007,4
+"Number of doctoral students, total",Health and welfare,2008,74
+"Number of doctoral students, total",Health and welfare,2009,195
+"Number of doctoral students, total",Health and welfare,2011,168
+"Number of doctoral students, total",Health and welfare,2012,212
+"Number of doctoral students, total",Health and welfare,2013,255
+"Number of doctoral students, total",Health and welfare,2014,227
+"Number of doctoral students, total",Health and welfare,2015,255
+"Number of doctoral students, total",Health and welfare,2016,290
+"Number of doctoral students, total",Health and welfare,2017,327
+"Number of doctoral students, total",Health and welfare,2018,357
+"Number of doctoral students, total",Health and welfare,2019,419
+"Number of doctoral students, total",Health and welfare,2020,447
+"Number of doctoral students, total",Health and welfare,2021,417
+"Number of doctoral students, total",Health and welfare,2022,422
+"Number of doctoral students, total",Health and welfare,2023,435
+"Number of doctoral students, total",Health and welfare,2024,426
+"Number of doctoral students, total",Health and welfare,2025,480
+"Number of doctoral students, total",Services,2007,-
+"Number of doctoral students, total",Services,2008,6
+"Number of doctoral students, total",Services,2009,68
+"Number of doctoral students, total",Services,2011,97
+"Number of doctoral students, total",Services,2012,84
+"Number of doctoral students, total",Services,2013,59
+"Number of doctoral students, total",Services,2014,110
+"Number of doctoral students, total",Services,2015,110
+"Number of doctoral students, total",Services,2016,66
+"Number of doctoral students, total",Services,2017,52
+"Number of doctoral students, total",Services,2018,52
+"Number of doctoral students, total",Services,2019,67
+"Number of doctoral students, total",Services,2020,54
+"Number of doctoral students, total",Services,2021,58
+"Number of doctoral students, total",Services,2022,51
+"Number of doctoral students, total",Services,2023,29
+"Number of doctoral students, total",Services,2024,36
+"Number of doctoral students, total",Services,2025,47
+Number of female doctoral students,Education,2007,26
+Number of female doctoral students,Education,2008,69
+Number of female doctoral students,Education,2009,107
+Number of female doctoral students,Education,2011,106
+Number of female doctoral students,Education,2012,152
+Number of female doctoral students,Education,2013,95
+Number of female doctoral students,Education,2014,91
+Number of female doctoral students,Education,2015,107
+Number of female doctoral students,Education,2016,97
+Number of female doctoral students,Education,2017,82
+Number of female doctoral students,Education,2018,42
+Number of female doctoral students,Education,2019,66
+Number of female doctoral students,Education,2020,55
+Number of female doctoral students,Education,2021,97
+Number of female doctoral students,Education,2022,82
+Number of female doctoral students,Education,2023,89
+Number of female doctoral students,Education,2024,74
+Number of female doctoral students,Education,2025,58
+Number of female doctoral students,Humanities and Arts,2007,141
+Number of female doctoral students,Humanities and Arts,2008,275
+Number of female doctoral students,Humanities and Arts,2009,493
+Number of female doctoral students,Humanities and Arts,2011,585
+Number of female doctoral students,Humanities and Arts,2012,426
+Number of female doctoral students,Humanities and Arts,2013,397
+Number of female doctoral students,Humanities and Arts,2014,444
+Number of female doctoral students,Humanities and Arts,2015,502
+Number of female doctoral students,Humanities and Arts,2016,520
+Number of female doctoral students,Humanities and Arts,2017,515
+Number of female doctoral students,Humanities and Arts,2018,384
+Number of female doctoral students,Humanities and Arts,2019,384
+Number of female doctoral students,Humanities and Arts,2020,424
+Number of female doctoral students,Humanities and Arts,2021,416
+Number of female doctoral students,Humanities and Arts,2022,387
+Number of female doctoral students,Humanities and Arts,2023,429
+Number of female doctoral students,Humanities and Arts,2024,384
+Number of female doctoral students,Humanities and Arts,2025,285
+Number of female doctoral students,"Social sciences, business and law",2007,251
+Number of female doctoral students,"Social sciences, business and law",2008,385
+Number of female doctoral students,"Social sciences, business and law",2009,574
+Number of female doctoral students,"Social sciences, business and law",2011,1124
+Number of female doctoral students,"Social sciences, business and law",2012,468
+Number of female doctoral students,"Social sciences, business and law",2013,717
+Number of female doctoral students,"Social sciences, business and law",2014,726
+Number of female doctoral students,"Social sciences, business and law",2015,873
+Number of female doctoral students,"Social sciences, business and law",2016,926
+Number of female doctoral students,"Social sciences, business and law",2017,953
+Number of female doctoral students,"Social sciences, business and law",2018,820
+Number of female doctoral students,"Social sciences, business and law",2019,983
+Number of female doctoral students,"Social sciences, business and law",2020,1002
+Number of female doctoral students,"Social sciences, business and law",2021,981
+Number of female doctoral students,"Social sciences, business and law",2022,878
+Number of female doctoral students,"Social sciences, business and law",2023,853
+Number of female doctoral students,"Social sciences, business and law",2024,717
+Number of female doctoral students,"Social sciences, business and law",2025,750
+Number of female doctoral students,Science,2007,5
+Number of female doctoral students,Science,2008,101
+Number of female doctoral students,Science,2009,188
+Number of female doctoral students,Science,2011,328
+Number of female doctoral students,Science,2012,313
+Number of female doctoral students,Science,2013,242
+Number of female doctoral students,Science,2014,249
+Number of female doctoral students,Science,2015,254
+Number of female doctoral students,Science,2016,329
+Number of female doctoral students,Science,2017,271
+Number of female doctoral students,Science,2018,235
+Number of female doctoral students,Science,2019,215
+Number of female doctoral students,Science,2020,224
+Number of female doctoral students,Science,2021,224
+Number of female doctoral students,Science,2022,213
+Number of female doctoral students,Science,2023,206
+Number of female doctoral students,Science,2024,199
+Number of female doctoral students,Science,2025,189
+Number of female doctoral students,"Engineering, manufacturing and construction",2007,32
+Number of female doctoral students,"Engineering, manufacturing and construction",2008,47
+Number of female doctoral students,"Engineering, manufacturing and construction",2009,143
+Number of female doctoral students,"Engineering, manufacturing and construction",2011,138
+Number of female doctoral students,"Engineering, manufacturing and construction",2012,116
+Number of female doctoral students,"Engineering, manufacturing and construction",2013,118
+Number of female doctoral students,"Engineering, manufacturing and construction",2014,126
+Number of female doctoral students,"Engineering, manufacturing and construction",2015,104
+Number of female doctoral students,"Engineering, manufacturing and construction",2016,117
+Number of female doctoral students,"Engineering, manufacturing and construction",2017,123
+Number of female doctoral students,"Engineering, manufacturing and construction",2018,101
+Number of female doctoral students,"Engineering, manufacturing and construction",2019,100
+Number of female doctoral students,"Engineering, manufacturing and construction",2020,111
+Number of female doctoral students,"Engineering, manufacturing and construction",2021,94
+Number of female doctoral students,"Engineering, manufacturing and construction",2022,71
+Number of female doctoral students,"Engineering, manufacturing and construction",2023,57
+Number of female doctoral students,"Engineering, manufacturing and construction",2024,53
+Number of female doctoral students,"Engineering, manufacturing and construction",2025,49
+Number of female doctoral students,Agriculture and veterinary,2007,12
+Number of female doctoral students,Agriculture and veterinary,2008,39
+Number of female doctoral students,Agriculture and veterinary,2009,110
+Number of female doctoral students,Agriculture and veterinary,2011,40
+Number of female doctoral students,Agriculture and veterinary,2012,3
+Number of female doctoral students,Agriculture and veterinary,2013,6
+Number of female doctoral students,Agriculture and veterinary,2014,14
+Number of female doctoral students,Agriculture and veterinary,2015,20
+Number of female doctoral students,Agriculture and veterinary,2016,35
+Number of female doctoral students,Agriculture and veterinary,2017,40
+Number of female doctoral students,Agriculture and veterinary,2018,35
+Number of female doctoral students,Agriculture and veterinary,2019,44
+Number of female doctoral students,Agriculture and veterinary,2020,54
+Number of female doctoral students,Agriculture and veterinary,2021,35
+Number of female doctoral students,Agriculture and veterinary,2022,29
+Number of female doctoral students,Agriculture and veterinary,2023,26
+Number of female doctoral students,Agriculture and veterinary,2024,18
+Number of female doctoral students,Agriculture and veterinary,2025,18
+Number of female doctoral students,Health and welfare,2007,4
+Number of female doctoral students,Health and welfare,2008,51
+Number of female doctoral students,Health and welfare,2009,140
+Number of female doctoral students,Health and welfare,2011,125
+Number of female doctoral students,Health and welfare,2012,158
+Number of female doctoral students,Health and welfare,2013,188
+Number of female doctoral students,Health and welfare,2014,170
+Number of female doctoral students,Health and welfare,2015,202
+Number of female doctoral students,Health and welfare,2016,226
+Number of female doctoral students,Health and welfare,2017,244
+Number of female doctoral students,Health and welfare,2018,247
+Number of female doctoral students,Health and welfare,2019,285
+Number of female doctoral students,Health and welfare,2020,301
+Number of female doctoral students,Health and welfare,2021,280
+Number of female doctoral students,Health and welfare,2022,298
+Number of female doctoral students,Health and welfare,2023,279
+Number of female doctoral students,Health and welfare,2024,304
+Number of female doctoral students,Health and welfare,2025,340
+Number of female doctoral students,Services,2007,-
+Number of female doctoral students,Services,2008,4
+Number of female doctoral students,Services,2009,32
+Number of female doctoral students,Services,2011,48
+Number of female doctoral students,Services,2012,37
+Number of female doctoral students,Services,2013,21
+Number of female doctoral students,Services,2014,41
+Number of female doctoral students,Services,2015,40
+Number of female doctoral students,Services,2016,21
+Number of female doctoral students,Services,2017,9
+Number of female doctoral students,Services,2018,11
+Number of female doctoral students,Services,2019,11
+Number of female doctoral students,Services,2020,7
+Number of female doctoral students,Services,2021,14
+Number of female doctoral students,Services,2022,12
+Number of female doctoral students,Services,2023,4
+Number of female doctoral students,Services,2024,8
+Number of female doctoral students,Services,2025,11
+"Admission for doctoral degree, total",Education,2007,26
+"Admission for doctoral degree, total",Education,2008,63
+"Admission for doctoral degree, total",Education,2009,57
+"Admission for doctoral degree, total",Education,2011,44
+"Admission for doctoral degree, total",Education,2012,75
+"Admission for doctoral degree, total",Education,2013,53
+"Admission for doctoral degree, total",Education,2014,67
+"Admission for doctoral degree, total",Education,2015,35
+"Admission for doctoral degree, total",Education,2016,13
+"Admission for doctoral degree, total",Education,2017,28
+"Admission for doctoral degree, total",Education,2018,15
+"Admission for doctoral degree, total",Education,2019,32
+"Admission for doctoral degree, total",Education,2020,12
+"Admission for doctoral degree, total",Education,2021,26
+"Admission for doctoral degree, total",Education,2022,25
+"Admission for doctoral degree, total",Education,2023,35
+"Admission for doctoral degree, total",Education,2024,12
+"Admission for doctoral degree, total",Education,2025,26
+"Admission for doctoral degree, total",Humanities and Arts,2007,95
+"Admission for doctoral degree, total",Humanities and Arts,2008,324
+"Admission for doctoral degree, total",Humanities and Arts,2009,265
+"Admission for doctoral degree, total",Humanities and Arts,2011,193
+"Admission for doctoral degree, total",Humanities and Arts,2012,130
+"Admission for doctoral degree, total",Humanities and Arts,2013,198
+"Admission for doctoral degree, total",Humanities and Arts,2014,208
+"Admission for doctoral degree, total",Humanities and Arts,2015,188
+"Admission for doctoral degree, total",Humanities and Arts,2016,185
+"Admission for doctoral degree, total",Humanities and Arts,2017,209
+"Admission for doctoral degree, total",Humanities and Arts,2018,141
+"Admission for doctoral degree, total",Humanities and Arts,2019,125
+"Admission for doctoral degree, total",Humanities and Arts,2020,157
+"Admission for doctoral degree, total",Humanities and Arts,2021,172
+"Admission for doctoral degree, total",Humanities and Arts,2022,109
+"Admission for doctoral degree, total",Humanities and Arts,2023,164
+"Admission for doctoral degree, total",Humanities and Arts,2024,107
+"Admission for doctoral degree, total",Humanities and Arts,2025,55
+"Admission for doctoral degree, total","Social sciences, business and law",2007,105
+"Admission for doctoral degree, total","Social sciences, business and law",2008,323
+"Admission for doctoral degree, total","Social sciences, business and law",2009,504
+"Admission for doctoral degree, total","Social sciences, business and law",2011,450
+"Admission for doctoral degree, total","Social sciences, business and law",2012,256
+"Admission for doctoral degree, total","Social sciences, business and law",2013,439
+"Admission for doctoral degree, total","Social sciences, business and law",2014,518
+"Admission for doctoral degree, total","Social sciences, business and law",2015,534
+"Admission for doctoral degree, total","Social sciences, business and law",2016,615
+"Admission for doctoral degree, total","Social sciences, business and law",2017,697
+"Admission for doctoral degree, total","Social sciences, business and law",2018,509
+"Admission for doctoral degree, total","Social sciences, business and law",2019,694
+"Admission for doctoral degree, total","Social sciences, business and law",2020,486
+"Admission for doctoral degree, total","Social sciences, business and law",2021,454
+"Admission for doctoral degree, total","Social sciences, business and law",2022,429
+"Admission for doctoral degree, total","Social sciences, business and law",2023,438
+"Admission for doctoral degree, total","Social sciences, business and law",2024,294
+"Admission for doctoral degree, total","Social sciences, business and law",2025,324
+"Admission for doctoral degree, total",Science,2007,4
+"Admission for doctoral degree, total",Science,2008,161
+"Admission for doctoral degree, total",Science,2009,255
+"Admission for doctoral degree, total",Science,2011,175
+"Admission for doctoral degree, total",Science,2012,165
+"Admission for doctoral degree, total",Science,2013,163
+"Admission for doctoral degree, total",Science,2014,130
+"Admission for doctoral degree, total",Science,2015,164
+"Admission for doctoral degree, total",Science,2016,164
+"Admission for doctoral degree, total",Science,2017,162
+"Admission for doctoral degree, total",Science,2018,160
+"Admission for doctoral degree, total",Science,2019,134
+"Admission for doctoral degree, total",Science,2020,134
+"Admission for doctoral degree, total",Science,2021,115
+"Admission for doctoral degree, total",Science,2022,112
+"Admission for doctoral degree, total",Science,2023,108
+"Admission for doctoral degree, total",Science,2024,112
+"Admission for doctoral degree, total",Science,2025,106
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2007,33
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2008,99
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2009,251
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2011,111
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2012,137
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2013,141
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2014,155
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2015,128
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2016,166
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2017,151
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2018,116
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2019,159
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2020,122
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2021,81
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2022,56
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2023,63
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2024,50
+"Admission for doctoral degree, total","Engineering, manufacturing and construction",2025,63
+"Admission for doctoral degree, total",Agriculture and veterinary,2007,22
+"Admission for doctoral degree, total",Agriculture and veterinary,2008,23
+"Admission for doctoral degree, total",Agriculture and veterinary,2009,133
+"Admission for doctoral degree, total",Agriculture and veterinary,2011,-
+"Admission for doctoral degree, total",Agriculture and veterinary,2012,2
+"Admission for doctoral degree, total",Agriculture and veterinary,2013,12
+"Admission for doctoral degree, total",Agriculture and veterinary,2014,18
+"Admission for doctoral degree, total",Agriculture and veterinary,2015,28
+"Admission for doctoral degree, total",Agriculture and veterinary,2016,29
+"Admission for doctoral degree, total",Agriculture and veterinary,2017,25
+"Admission for doctoral degree, total",Agriculture and veterinary,2018,26
+"Admission for doctoral degree, total",Agriculture and veterinary,2019,30
+"Admission for doctoral degree, total",Agriculture and veterinary,2020,20
+"Admission for doctoral degree, total",Agriculture and veterinary,2021,10
+"Admission for doctoral degree, total",Agriculture and veterinary,2022,8
+"Admission for doctoral degree, total",Agriculture and veterinary,2023,11
+"Admission for doctoral degree, total",Agriculture and veterinary,2024,11
+"Admission for doctoral degree, total",Agriculture and veterinary,2025,13
+"Admission for doctoral degree, total",Health and welfare,2007,4
+"Admission for doctoral degree, total",Health and welfare,2008,75
+"Admission for doctoral degree, total",Health and welfare,2009,131
+"Admission for doctoral degree, total",Health and welfare,2011,50
+"Admission for doctoral degree, total",Health and welfare,2012,56
+"Admission for doctoral degree, total",Health and welfare,2013,66
+"Admission for doctoral degree, total",Health and welfare,2014,60
+"Admission for doctoral degree, total",Health and welfare,2015,99
+"Admission for doctoral degree, total",Health and welfare,2016,102
+"Admission for doctoral degree, total",Health and welfare,2017,88
+"Admission for doctoral degree, total",Health and welfare,2018,124
+"Admission for doctoral degree, total",Health and welfare,2019,126
+"Admission for doctoral degree, total",Health and welfare,2020,99
+"Admission for doctoral degree, total",Health and welfare,2021,104
+"Admission for doctoral degree, total",Health and welfare,2022,128
+"Admission for doctoral degree, total",Health and welfare,2023,101
+"Admission for doctoral degree, total",Health and welfare,2024,100
+"Admission for doctoral degree, total",Health and welfare,2025,117
+"Admission for doctoral degree, total",Services,2007,-
+"Admission for doctoral degree, total",Services,2008,5
+"Admission for doctoral degree, total",Services,2009,48
+"Admission for doctoral degree, total",Services,2011,22
+"Admission for doctoral degree, total",Services,2012,17
+"Admission for doctoral degree, total",Services,2013,23
+"Admission for doctoral degree, total",Services,2014,47
+"Admission for doctoral degree, total",Services,2015,39
+"Admission for doctoral degree, total",Services,2016,31
+"Admission for doctoral degree, total",Services,2017,16
+"Admission for doctoral degree, total",Services,2018,15
+"Admission for doctoral degree, total",Services,2019,22
+"Admission for doctoral degree, total",Services,2020,20
+"Admission for doctoral degree, total",Services,2021,17
+"Admission for doctoral degree, total",Services,2022,7
+"Admission for doctoral degree, total",Services,2023,10
+"Admission for doctoral degree, total",Services,2024,14
+"Admission for doctoral degree, total",Services,2025,16
+"Admission for doctoral degree, females",Education,2007,20
+"Admission for doctoral degree, females",Education,2008,51
+"Admission for doctoral degree, females",Education,2009,39
+"Admission for doctoral degree, females",Education,2011,38
+"Admission for doctoral degree, females",Education,2012,46
+"Admission for doctoral degree, females",Education,2013,37
+"Admission for doctoral degree, females",Education,2014,47
+"Admission for doctoral degree, females",Education,2015,29
+"Admission for doctoral degree, females",Education,2016,11
+"Admission for doctoral degree, females",Education,2017,27
+"Admission for doctoral degree, females",Education,2018,15
+"Admission for doctoral degree, females",Education,2019,26
+"Admission for doctoral degree, females",Education,2020,11
+"Admission for doctoral degree, females",Education,2021,26
+"Admission for doctoral degree, females",Education,2022,23
+"Admission for doctoral degree, females",Education,2023,28
+"Admission for doctoral degree, females",Education,2024,11
+"Admission for doctoral degree, females",Education,2025,22
+"Admission for doctoral degree, females",Humanities and Arts,2007,79
+"Admission for doctoral degree, females",Humanities and Arts,2008,257
+"Admission for doctoral degree, females",Humanities and Arts,2009,189
+"Admission for doctoral degree, females",Humanities and Arts,2011,145
+"Admission for doctoral degree, females",Humanities and Arts,2012,100
+"Admission for doctoral degree, females",Humanities and Arts,2013,147
+"Admission for doctoral degree, females",Humanities and Arts,2014,144
+"Admission for doctoral degree, females",Humanities and Arts,2015,147
+"Admission for doctoral degree, females",Humanities and Arts,2016,131
+"Admission for doctoral degree, females",Humanities and Arts,2017,155
+"Admission for doctoral degree, females",Humanities and Arts,2018,90
+"Admission for doctoral degree, females",Humanities and Arts,2019,86
+"Admission for doctoral degree, females",Humanities and Arts,2020,109
+"Admission for doctoral degree, females",Humanities and Arts,2021,114
+"Admission for doctoral degree, females",Humanities and Arts,2022,71
+"Admission for doctoral degree, females",Humanities and Arts,2023,82
+"Admission for doctoral degree, females",Humanities and Arts,2024,71
+"Admission for doctoral degree, females",Humanities and Arts,2025,30
+"Admission for doctoral degree, females","Social sciences, business and law",2007,60
+"Admission for doctoral degree, females","Social sciences, business and law",2008,183
+"Admission for doctoral degree, females","Social sciences, business and law",2009,275
+"Admission for doctoral degree, females","Social sciences, business and law",2011,248
+"Admission for doctoral degree, females","Social sciences, business and law",2012,116
+"Admission for doctoral degree, females","Social sciences, business and law",2013,227
+"Admission for doctoral degree, females","Social sciences, business and law",2014,260
+"Admission for doctoral degree, females","Social sciences, business and law",2015,273
+"Admission for doctoral degree, females","Social sciences, business and law",2016,316
+"Admission for doctoral degree, females","Social sciences, business and law",2017,363
+"Admission for doctoral degree, females","Social sciences, business and law",2018,264
+"Admission for doctoral degree, females","Social sciences, business and law",2019,380
+"Admission for doctoral degree, females","Social sciences, business and law",2020,253
+"Admission for doctoral degree, females","Social sciences, business and law",2021,231
+"Admission for doctoral degree, females","Social sciences, business and law",2022,244
+"Admission for doctoral degree, females","Social sciences, business and law",2023,233
+"Admission for doctoral degree, females","Social sciences, business and law",2024,156
+"Admission for doctoral degree, females","Social sciences, business and law",2025,156
+"Admission for doctoral degree, females",Science,2007,-
+"Admission for doctoral degree, females",Science,2008,84
+"Admission for doctoral degree, females",Science,2009,133
+"Admission for doctoral degree, females",Science,2011,103
+"Admission for doctoral degree, females",Science,2012,80
+"Admission for doctoral degree, females",Science,2013,64
+"Admission for doctoral degree, females",Science,2014,59
+"Admission for doctoral degree, females",Science,2015,85
+"Admission for doctoral degree, females",Science,2016,69
+"Admission for doctoral degree, females",Science,2017,79
+"Admission for doctoral degree, females",Science,2018,71
+"Admission for doctoral degree, females",Science,2019,62
+"Admission for doctoral degree, females",Science,2020,53
+"Admission for doctoral degree, females",Science,2021,68
+"Admission for doctoral degree, females",Science,2022,62
+"Admission for doctoral degree, females",Science,2023,46
+"Admission for doctoral degree, females",Science,2024,49
+"Admission for doctoral degree, females",Science,2025,48
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2007,20
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2008,40
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2009,90
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2011,32
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2012,45
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2013,55
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2014,38
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2015,38
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2016,45
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2017,43
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2018,25
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2019,40
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2020,41
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2021,22
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2022,14
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2023,13
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2024,14
+"Admission for doctoral degree, females","Engineering, manufacturing and construction",2025,9
+"Admission for doctoral degree, females",Agriculture and veterinary,2007,12
+"Admission for doctoral degree, females",Agriculture and veterinary,2008,13
+"Admission for doctoral degree, females",Agriculture and veterinary,2009,81
+"Admission for doctoral degree, females",Agriculture and veterinary,2011,-
+"Admission for doctoral degree, females",Agriculture and veterinary,2012,2
+"Admission for doctoral degree, females",Agriculture and veterinary,2013,6
+"Admission for doctoral degree, females",Agriculture and veterinary,2014,6
+"Admission for doctoral degree, females",Agriculture and veterinary,2015,17
+"Admission for doctoral degree, females",Agriculture and veterinary,2016,17
+"Admission for doctoral degree, females",Agriculture and veterinary,2017,14
+"Admission for doctoral degree, females",Agriculture and veterinary,2018,11
+"Admission for doctoral degree, females",Agriculture and veterinary,2019,15
+"Admission for doctoral degree, females",Agriculture and veterinary,2020,6
+"Admission for doctoral degree, females",Agriculture and veterinary,2021,4
+"Admission for doctoral degree, females",Agriculture and veterinary,2022,4
+"Admission for doctoral degree, females",Agriculture and veterinary,2023,2
+"Admission for doctoral degree, females",Agriculture and veterinary,2024,2
+"Admission for doctoral degree, females",Agriculture and veterinary,2025,5
+"Admission for doctoral degree, females",Health and welfare,2007,4
+"Admission for doctoral degree, females",Health and welfare,2008,51
+"Admission for doctoral degree, females",Health and welfare,2009,95
+"Admission for doctoral degree, females",Health and welfare,2011,43
+"Admission for doctoral degree, females",Health and welfare,2012,42
+"Admission for doctoral degree, females",Health and welfare,2013,52
+"Admission for doctoral degree, females",Health and welfare,2014,42
+"Admission for doctoral degree, females",Health and welfare,2015,83
+"Admission for doctoral degree, females",Health and welfare,2016,79
+"Admission for doctoral degree, females",Health and welfare,2017,63
+"Admission for doctoral degree, females",Health and welfare,2018,78
+"Admission for doctoral degree, females",Health and welfare,2019,90
+"Admission for doctoral degree, females",Health and welfare,2020,62
+"Admission for doctoral degree, females",Health and welfare,2021,68
+"Admission for doctoral degree, females",Health and welfare,2022,86
+"Admission for doctoral degree, females",Health and welfare,2023,61
+"Admission for doctoral degree, females",Health and welfare,2024,76
+"Admission for doctoral degree, females",Health and welfare,2025,71
+"Admission for doctoral degree, females",Services,2007,-
+"Admission for doctoral degree, females",Services,2008,3
+"Admission for doctoral degree, females",Services,2009,25
+"Admission for doctoral degree, females",Services,2011,9
+"Admission for doctoral degree, females",Services,2012,8
+"Admission for doctoral degree, females",Services,2013,6
+"Admission for doctoral degree, females",Services,2014,18
+"Admission for doctoral degree, females",Services,2015,14
+"Admission for doctoral degree, females",Services,2016,5
+"Admission for doctoral degree, females",Services,2017,3
+"Admission for doctoral degree, females",Services,2018,2
+"Admission for doctoral degree, females",Services,2019,4
+"Admission for doctoral degree, females",Services,2020,3
+"Admission for doctoral degree, females",Services,2021,5
+"Admission for doctoral degree, females",Services,2022,3
+"Admission for doctoral degree, females",Services,2023,1
+"Admission for doctoral degree, females",Services,2024,4
+"Admission for doctoral degree, females",Services,2025,4
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2007,-
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2008,-
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2009,8
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2011,14
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2012,12
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2013,22
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2014,21
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2015,7
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2016,21
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2017,34
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2018,22
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2019,7
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2020,11
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2021,3
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2022,12
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2023,4
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2024,16
+"Number of doctoral students who completed their work for doctoral degree, total",Education,2025,12
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2007,9
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2008,3
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2009,14
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2011,67
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2012,59
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2013,81
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2014,94
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2015,53
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2016,76
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2017,56
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2018,60
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2019,87
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2020,57
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2021,68
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2022,61
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2023,58
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2024,58
+"Number of doctoral students who completed their work for doctoral degree, total",Humanities and Arts,2025,66
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2007,11
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2008,6
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2009,27
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2011,84
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2012,149
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2013,113
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2014,68
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2015,115
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2016,179
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2017,158
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2018,191
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2019,187
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2020,159
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2021,207
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2022,223
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2023,230
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2024,209
+"Number of doctoral students who completed their work for doctoral degree, total","Social sciences, business and law",2025,160
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2007,7
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2008,13
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2009,..
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2011,37
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2012,63
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2013,70
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2014,53
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2015,74
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2016,82
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2017,67
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2018,97
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2019,70
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2020,44
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2021,72
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2022,62
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2023,72
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2024,41
+"Number of doctoral students who completed their work for doctoral degree, total",Science,2025,33
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2007,31
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2008,16
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2009,4
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2011,55
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2012,65
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2013,78
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2014,57
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2015,60
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2016,62
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2017,46
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2018,61
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2019,68
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2020,20
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2021,37
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2022,97
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2023,57
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2024,37
+"Number of doctoral students who completed their work for doctoral degree, total","Engineering, manufacturing and construction",2025,15
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2007,-
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2008,-
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2009,-
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2011,-
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2012,11
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2013,10
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2014,6
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2015,3
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2016,3
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2017,6
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2018,11
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2019,8
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2020,12
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2021,4
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2022,14
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2023,26
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2024,11
+"Number of doctoral students who completed their work for doctoral degree, total",Agriculture and veterinary,2025,6
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2007,43
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2008,1
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2009,54
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2011,5
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2012,33
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2013,61
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2014,34
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2015,46
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2016,33
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2017,49
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2018,40
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2019,45
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2020,33
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2021,36
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2022,59
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2023,68
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2024,57
+"Number of doctoral students who completed their work for doctoral degree, total",Health and welfare,2025,71
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2007,-
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2008,2
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2009,2
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2011,8
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2012,14
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2013,15
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2014,16
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2015,11
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2016,13
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2017,11
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2018,3
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2019,15
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2020,11
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2021,7
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2022,9
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2023,6
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2024,9
+"Number of doctoral students who completed their work for doctoral degree, total",Services,2025,5
+Number of female doctoral students who completed their work for doctoral degree,Education,2007,-
+Number of female doctoral students who completed their work for doctoral degree,Education,2008,-
+Number of female doctoral students who completed their work for doctoral degree,Education,2009,5
+Number of female doctoral students who completed their work for doctoral degree,Education,2011,13
+Number of female doctoral students who completed their work for doctoral degree,Education,2012,11
+Number of female doctoral students who completed their work for doctoral degree,Education,2013,16
+Number of female doctoral students who completed their work for doctoral degree,Education,2014,19
+Number of female doctoral students who completed their work for doctoral degree,Education,2015,6
+Number of female doctoral students who completed their work for doctoral degree,Education,2016,10
+Number of female doctoral students who completed their work for doctoral degree,Education,2017,21
+Number of female doctoral students who completed their work for doctoral degree,Education,2018,19
+Number of female doctoral students who completed their work for doctoral degree,Education,2019,6
+Number of female doctoral students who completed their work for doctoral degree,Education,2020,9
+Number of female doctoral students who completed their work for doctoral degree,Education,2021,2
+Number of female doctoral students who completed their work for doctoral degree,Education,2022,11
+Number of female doctoral students who completed their work for doctoral degree,Education,2023,4
+Number of female doctoral students who completed their work for doctoral degree,Education,2024,15
+Number of female doctoral students who completed their work for doctoral degree,Education,2025,11
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2007,6
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2008,2
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2009,9
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2011,55
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2012,42
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2013,61
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2014,73
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2015,41
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2016,56
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2017,42
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2018,51
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2019,55
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2020,47
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2021,60
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2022,42
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2023,36
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2024,44
+Number of female doctoral students who completed their work for doctoral degree,Humanities and Arts,2025,45
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2007,5
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2008,1
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2009,11
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2011,46
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2012,77
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2013,62
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2014,40
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2015,56
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2016,92
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2017,83
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2018,104
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2019,113
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2020,80
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2021,123
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2022,130
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2023,134
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2024,125
+Number of female doctoral students who completed their work for doctoral degree,"Social sciences, business and law",2025,91
+Number of female doctoral students who completed their work for doctoral degree,Science,2007,7
+Number of female doctoral students who completed their work for doctoral degree,Science,2008,8
+Number of female doctoral students who completed their work for doctoral degree,Science,2009,-
+Number of female doctoral students who completed their work for doctoral degree,Science,2011,21
+Number of female doctoral students who completed their work for doctoral degree,Science,2012,35
+Number of female doctoral students who completed their work for doctoral degree,Science,2013,39
+Number of female doctoral students who completed their work for doctoral degree,Science,2014,31
+Number of female doctoral students who completed their work for doctoral degree,Science,2015,45
+Number of female doctoral students who completed their work for doctoral degree,Science,2016,42
+Number of female doctoral students who completed their work for doctoral degree,Science,2017,36
+Number of female doctoral students who completed their work for doctoral degree,Science,2018,63
+Number of female doctoral students who completed their work for doctoral degree,Science,2019,42
+Number of female doctoral students who completed their work for doctoral degree,Science,2020,26
+Number of female doctoral students who completed their work for doctoral degree,Science,2021,36
+Number of female doctoral students who completed their work for doctoral degree,Science,2022,35
+Number of female doctoral students who completed their work for doctoral degree,Science,2023,40
+Number of female doctoral students who completed their work for doctoral degree,Science,2024,23
+Number of female doctoral students who completed their work for doctoral degree,Science,2025,13
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2007,12
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2008,5
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2009,2
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2011,29
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2012,26
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2013,33
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2014,24
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2015,25
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2016,26
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2017,14
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2018,23
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2019,21
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2020,8
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2021,17
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2022,33
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2023,20
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2024,20
+Number of female doctoral students who completed their work for doctoral degree,"Engineering, manufacturing and construction",2025,10
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2007,-
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2008,-
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2009,-
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2011,-
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2012,4
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2013,3
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2014,4
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2015,1
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2016,2
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2017,5
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2018,5
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2019,4
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2020,5
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2021,3
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2022,7
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2023,15
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2024,9
+Number of female doctoral students who completed their work for doctoral degree,Agriculture and veterinary,2025,3
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2007,17
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2008,-
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2009,43
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2011,5
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2012,21
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2013,44
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2014,20
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2015,34
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2016,28
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2017,40
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2018,29
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2019,31
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2020,23
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2021,28
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2022,41
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2023,48
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2024,37
+Number of female doctoral students who completed their work for doctoral degree,Health and welfare,2025,38
+Number of female doctoral students who completed their work for doctoral degree,Services,2007,-
+Number of female doctoral students who completed their work for doctoral degree,Services,2008,-
+Number of female doctoral students who completed their work for doctoral degree,Services,2009,1
+Number of female doctoral students who completed their work for doctoral degree,Services,2011,3
+Number of female doctoral students who completed their work for doctoral degree,Services,2012,2
+Number of female doctoral students who completed their work for doctoral degree,Services,2013,7
+Number of female doctoral students who completed their work for doctoral degree,Services,2014,5
+Number of female doctoral students who completed their work for doctoral degree,Services,2015,2
+Number of female doctoral students who completed their work for doctoral degree,Services,2016,4
+Number of female doctoral students who completed their work for doctoral degree,Services,2017,8
+Number of female doctoral students who completed their work for doctoral degree,Services,2018,1
+Number of female doctoral students who completed their work for doctoral degree,Services,2019,2
+Number of female doctoral students who completed their work for doctoral degree,Services,2020,-
+Number of female doctoral students who completed their work for doctoral degree,Services,2021,-
+Number of female doctoral students who completed their work for doctoral degree,Services,2022,1
+Number of female doctoral students who completed their work for doctoral degree,Services,2023,-
+Number of female doctoral students who completed their work for doctoral degree,Services,2024,2
+Number of female doctoral students who completed their work for doctoral degree,Services,2025,0

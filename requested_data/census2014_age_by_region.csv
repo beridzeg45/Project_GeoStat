@@ -1,0 +1,2053 @@
+Age,Regions,Urban/Rural,Sex,value
+Total,Georgia,Total,Both sexes,3713804
+Total,Georgia,Total,Males,1772864
+Total,Georgia,Total,Females,1940940
+Total,Georgia,Urban,Both sexes,2122623
+Total,Georgia,Urban,Males,980985
+Total,Georgia,Urban,Females,1141638
+Total,Georgia,Rural,Both sexes,1591181
+Total,Georgia,Rural,Males,791879
+Total,Georgia,Rural,Females,799302
+Total,C. Tbilisi,Total,Both sexes,1108717
+Total,C. Tbilisi,Total,Males,502890
+Total,C. Tbilisi,Total,Females,605827
+Total,C. Tbilisi,Urban,Both sexes,1078297
+Total,C. Tbilisi,Urban,Males,488205
+Total,C. Tbilisi,Urban,Females,590092
+Total,C. Tbilisi,Rural,Both sexes,30420
+Total,C. Tbilisi,Rural,Males,14685
+Total,C. Tbilisi,Rural,Females,15735
+Total,Autonomous Republic of Adjara,Total,Both sexes,333953
+Total,Autonomous Republic of Adjara,Total,Males,162928
+Total,Autonomous Republic of Adjara,Total,Females,171025
+Total,Autonomous Republic of Adjara,Urban,Both sexes,184774
+Total,Autonomous Republic of Adjara,Urban,Males,88197
+Total,Autonomous Republic of Adjara,Urban,Females,96577
+Total,Autonomous Republic of Adjara,Rural,Both sexes,149179
+Total,Autonomous Republic of Adjara,Rural,Males,74731
+Total,Autonomous Republic of Adjara,Rural,Females,74448
+Total,Guria,Total,Both sexes,113350
+Total,Guria,Total,Males,54660
+Total,Guria,Total,Females,58690
+Total,Guria,Urban,Both sexes,31904
+Total,Guria,Urban,Males,14882
+Total,Guria,Urban,Females,17022
+Total,Guria,Rural,Both sexes,81446
+Total,Guria,Rural,Males,39778
+Total,Guria,Rural,Females,41668
+Total,Imereti,Total,Both sexes,533906
+Total,Imereti,Total,Males,258598
+Total,Imereti,Total,Females,275308
+Total,Imereti,Urban,Both sexes,258510
+Total,Imereti,Urban,Males,121002
+Total,Imereti,Urban,Females,137508
+Total,Imereti,Rural,Both sexes,275396
+Total,Imereti,Rural,Males,137596
+Total,Imereti,Rural,Females,137800
+Total,Kakheti,Total,Both sexes,318583
+Total,Kakheti,Total,Males,156154
+Total,Kakheti,Total,Females,162429
+Total,Kakheti,Urban,Both sexes,71526
+Total,Kakheti,Urban,Males,33466
+Total,Kakheti,Urban,Females,38060
+Total,Kakheti,Rural,Both sexes,247057
+Total,Kakheti,Rural,Males,122688
+Total,Kakheti,Rural,Females,124369
+Total,Mtskheta-Mtianeti,Total,Both sexes,94573
+Total,Mtskheta-Mtianeti,Total,Males,47645
+Total,Mtskheta-Mtianeti,Total,Females,46928
+Total,Mtskheta-Mtianeti,Urban,Both sexes,21259
+Total,Mtskheta-Mtianeti,Urban,Males,10199
+Total,Mtskheta-Mtianeti,Urban,Females,11060
+Total,Mtskheta-Mtianeti,Rural,Both sexes,73314
+Total,Mtskheta-Mtianeti,Rural,Males,37446
+Total,Mtskheta-Mtianeti,Rural,Females,35868
+Total,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,32089
+Total,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,15584
+Total,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,16505
+Total,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,6970
+Total,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,3210
+Total,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,3760
+Total,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,25119
+Total,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,12374
+Total,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,12745
+Total,Samegrelo-Zemo Svaneti,Total,Both sexes,330761
+Total,Samegrelo-Zemo Svaneti,Total,Males,159070
+Total,Samegrelo-Zemo Svaneti,Total,Females,171691
+Total,Samegrelo-Zemo Svaneti,Urban,Both sexes,129391
+Total,Samegrelo-Zemo Svaneti,Urban,Males,60021
+Total,Samegrelo-Zemo Svaneti,Urban,Females,69370
+Total,Samegrelo-Zemo Svaneti,Rural,Both sexes,201370
+Total,Samegrelo-Zemo Svaneti,Rural,Males,99049
+Total,Samegrelo-Zemo Svaneti,Rural,Females,102321
+Total,Samtskhe-Javakheti,Total,Both sexes,160504
+Total,Samtskhe-Javakheti,Total,Males,78521
+Total,Samtskhe-Javakheti,Total,Females,81983
+Total,Samtskhe-Javakheti,Urban,Both sexes,54663
+Total,Samtskhe-Javakheti,Urban,Males,25870
+Total,Samtskhe-Javakheti,Urban,Females,28793
+Total,Samtskhe-Javakheti,Rural,Both sexes,105841
+Total,Samtskhe-Javakheti,Rural,Males,52651
+Total,Samtskhe-Javakheti,Rural,Females,53190
+Total,Kvemo Kartli,Total,Both sexes,423986
+Total,Kvemo Kartli,Total,Males,208532
+Total,Kvemo Kartli,Total,Females,215454
+Total,Kvemo Kartli,Urban,Both sexes,180118
+Total,Kvemo Kartli,Urban,Males,86395
+Total,Kvemo Kartli,Urban,Females,93723
+Total,Kvemo Kartli,Rural,Both sexes,243868
+Total,Kvemo Kartli,Rural,Males,122137
+Total,Kvemo Kartli,Rural,Females,121731
+Total,Shida Kartli,Total,Both sexes,263382
+Total,Shida Kartli,Total,Males,128282
+Total,Shida Kartli,Total,Females,135100
+Total,Shida Kartli,Urban,Both sexes,105211
+Total,Shida Kartli,Urban,Males,49538
+Total,Shida Kartli,Urban,Females,55673
+Total,Shida Kartli,Rural,Both sexes,158171
+Total,Shida Kartli,Rural,Males,78744
+Total,Shida Kartli,Rural,Females,79427
+0-4,Georgia,Total,Both sexes,255089
+0-4,Georgia,Total,Males,132700
+0-4,Georgia,Total,Females,122389
+0-4,Georgia,Urban,Both sexes,152766
+0-4,Georgia,Urban,Males,78799
+0-4,Georgia,Urban,Females,73967
+0-4,Georgia,Rural,Both sexes,102323
+0-4,Georgia,Rural,Males,53901
+0-4,Georgia,Rural,Females,48422
+0-4,C. Tbilisi,Total,Both sexes,79457
+0-4,C. Tbilisi,Total,Males,40736
+0-4,C. Tbilisi,Total,Females,38721
+0-4,C. Tbilisi,Urban,Both sexes,77178
+0-4,C. Tbilisi,Urban,Males,39561
+0-4,C. Tbilisi,Urban,Females,37617
+0-4,C. Tbilisi,Rural,Both sexes,2279
+0-4,C. Tbilisi,Rural,Males,1175
+0-4,C. Tbilisi,Rural,Females,1104
+0-4,Autonomous Republic of Adjara,Total,Both sexes,24751
+0-4,Autonomous Republic of Adjara,Total,Males,12864
+0-4,Autonomous Republic of Adjara,Total,Females,11887
+0-4,Autonomous Republic of Adjara,Urban,Both sexes,14184
+0-4,Autonomous Republic of Adjara,Urban,Males,7384
+0-4,Autonomous Republic of Adjara,Urban,Females,6800
+0-4,Autonomous Republic of Adjara,Rural,Both sexes,10567
+0-4,Autonomous Republic of Adjara,Rural,Males,5480
+0-4,Autonomous Republic of Adjara,Rural,Females,5087
+0-4,Guria,Total,Both sexes,6608
+0-4,Guria,Total,Males,3375
+0-4,Guria,Total,Females,3233
+0-4,Guria,Urban,Both sexes,2042
+0-4,Guria,Urban,Males,1032
+0-4,Guria,Urban,Females,1010
+0-4,Guria,Rural,Both sexes,4566
+0-4,Guria,Rural,Males,2343
+0-4,Guria,Rural,Females,2223
+0-4,Imereti,Total,Both sexes,34995
+0-4,Imereti,Total,Males,18174
+0-4,Imereti,Total,Females,16821
+0-4,Imereti,Urban,Both sexes,19051
+0-4,Imereti,Urban,Males,9882
+0-4,Imereti,Urban,Females,9169
+0-4,Imereti,Rural,Both sexes,15944
+0-4,Imereti,Rural,Males,8292
+0-4,Imereti,Rural,Females,7652
+0-4,Kakheti,Total,Both sexes,20613
+0-4,Kakheti,Total,Males,10987
+0-4,Kakheti,Total,Females,9626
+0-4,Kakheti,Urban,Both sexes,4674
+0-4,Kakheti,Urban,Males,2431
+0-4,Kakheti,Urban,Females,2243
+0-4,Kakheti,Rural,Both sexes,15939
+0-4,Kakheti,Rural,Males,8556
+0-4,Kakheti,Rural,Females,7383
+0-4,Mtskheta-Mtianeti,Total,Both sexes,6128
+0-4,Mtskheta-Mtianeti,Total,Males,3225
+0-4,Mtskheta-Mtianeti,Total,Females,2903
+0-4,Mtskheta-Mtianeti,Urban,Both sexes,1467
+0-4,Mtskheta-Mtianeti,Urban,Males,763
+0-4,Mtskheta-Mtianeti,Urban,Females,704
+0-4,Mtskheta-Mtianeti,Rural,Both sexes,4661
+0-4,Mtskheta-Mtianeti,Rural,Males,2462
+0-4,Mtskheta-Mtianeti,Rural,Females,2199
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1311
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,690
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,621
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,373
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,196
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,177
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,938
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,494
+0-4,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,444
+0-4,Samegrelo-Zemo Svaneti,Total,Both sexes,20015
+0-4,Samegrelo-Zemo Svaneti,Total,Males,10273
+0-4,Samegrelo-Zemo Svaneti,Total,Females,9742
+0-4,Samegrelo-Zemo Svaneti,Urban,Both sexes,8144
+0-4,Samegrelo-Zemo Svaneti,Urban,Males,4162
+0-4,Samegrelo-Zemo Svaneti,Urban,Females,3982
+0-4,Samegrelo-Zemo Svaneti,Rural,Both sexes,11871
+0-4,Samegrelo-Zemo Svaneti,Rural,Males,6111
+0-4,Samegrelo-Zemo Svaneti,Rural,Females,5760
+0-4,Samtskhe-Javakheti,Total,Both sexes,11179
+0-4,Samtskhe-Javakheti,Total,Males,5939
+0-4,Samtskhe-Javakheti,Total,Females,5240
+0-4,Samtskhe-Javakheti,Urban,Both sexes,3734
+0-4,Samtskhe-Javakheti,Urban,Males,1952
+0-4,Samtskhe-Javakheti,Urban,Females,1782
+0-4,Samtskhe-Javakheti,Rural,Both sexes,7445
+0-4,Samtskhe-Javakheti,Rural,Males,3987
+0-4,Samtskhe-Javakheti,Rural,Females,3458
+0-4,Kvemo Kartli,Total,Both sexes,32449
+0-4,Kvemo Kartli,Total,Males,17268
+0-4,Kvemo Kartli,Total,Females,15181
+0-4,Kvemo Kartli,Urban,Both sexes,14375
+0-4,Kvemo Kartli,Urban,Males,7511
+0-4,Kvemo Kartli,Urban,Females,6864
+0-4,Kvemo Kartli,Rural,Both sexes,18074
+0-4,Kvemo Kartli,Rural,Males,9757
+0-4,Kvemo Kartli,Rural,Females,8317
+0-4,Shida Kartli,Total,Both sexes,17583
+0-4,Shida Kartli,Total,Males,9169
+0-4,Shida Kartli,Total,Females,8414
+0-4,Shida Kartli,Urban,Both sexes,7544
+0-4,Shida Kartli,Urban,Males,3925
+0-4,Shida Kartli,Urban,Females,3619
+0-4,Shida Kartli,Rural,Both sexes,10039
+0-4,Shida Kartli,Rural,Males,5244
+0-4,Shida Kartli,Rural,Females,4795
+5-9,Georgia,Total,Both sexes,230024
+5-9,Georgia,Total,Males,121245
+5-9,Georgia,Total,Females,108779
+5-9,Georgia,Urban,Both sexes,139301
+5-9,Georgia,Urban,Males,72526
+5-9,Georgia,Urban,Females,66775
+5-9,Georgia,Rural,Both sexes,90723
+5-9,Georgia,Rural,Males,48719
+5-9,Georgia,Rural,Females,42004
+5-9,C. Tbilisi,Total,Both sexes,72249
+5-9,C. Tbilisi,Total,Males,37396
+5-9,C. Tbilisi,Total,Females,34853
+5-9,C. Tbilisi,Urban,Both sexes,70039
+5-9,C. Tbilisi,Urban,Males,36229
+5-9,C. Tbilisi,Urban,Females,33810
+5-9,C. Tbilisi,Rural,Both sexes,2210
+5-9,C. Tbilisi,Rural,Males,1167
+5-9,C. Tbilisi,Rural,Females,1043
+5-9,Autonomous Republic of Adjara,Total,Both sexes,21221
+5-9,Autonomous Republic of Adjara,Total,Males,11353
+5-9,Autonomous Republic of Adjara,Total,Females,9868
+5-9,Autonomous Republic of Adjara,Urban,Both sexes,12242
+5-9,Autonomous Republic of Adjara,Urban,Males,6546
+5-9,Autonomous Republic of Adjara,Urban,Females,5696
+5-9,Autonomous Republic of Adjara,Rural,Both sexes,8979
+5-9,Autonomous Republic of Adjara,Rural,Males,4807
+5-9,Autonomous Republic of Adjara,Rural,Females,4172
+5-9,Guria,Total,Both sexes,6004
+5-9,Guria,Total,Males,3101
+5-9,Guria,Total,Females,2903
+5-9,Guria,Urban,Both sexes,1864
+5-9,Guria,Urban,Males,960
+5-9,Guria,Urban,Females,904
+5-9,Guria,Rural,Both sexes,4140
+5-9,Guria,Rural,Males,2141
+5-9,Guria,Rural,Females,1999
+5-9,Imereti,Total,Both sexes,30103
+5-9,Imereti,Total,Males,15858
+5-9,Imereti,Total,Females,14245
+5-9,Imereti,Urban,Both sexes,17150
+5-9,Imereti,Urban,Males,8955
+5-9,Imereti,Urban,Females,8195
+5-9,Imereti,Rural,Both sexes,12953
+5-9,Imereti,Rural,Males,6903
+5-9,Imereti,Rural,Females,6050
+5-9,Kakheti,Total,Both sexes,18676
+5-9,Kakheti,Total,Males,10024
+5-9,Kakheti,Total,Females,8652
+5-9,Kakheti,Urban,Both sexes,4369
+5-9,Kakheti,Urban,Males,2332
+5-9,Kakheti,Urban,Females,2037
+5-9,Kakheti,Rural,Both sexes,14307
+5-9,Kakheti,Rural,Males,7692
+5-9,Kakheti,Rural,Females,6615
+5-9,Mtskheta-Mtianeti,Total,Both sexes,5335
+5-9,Mtskheta-Mtianeti,Total,Males,2845
+5-9,Mtskheta-Mtianeti,Total,Females,2490
+5-9,Mtskheta-Mtianeti,Urban,Both sexes,1284
+5-9,Mtskheta-Mtianeti,Urban,Males,662
+5-9,Mtskheta-Mtianeti,Urban,Females,622
+5-9,Mtskheta-Mtianeti,Rural,Both sexes,4051
+5-9,Mtskheta-Mtianeti,Rural,Males,2183
+5-9,Mtskheta-Mtianeti,Rural,Females,1868
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1153
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,583
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,570
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,338
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,168
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,170
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,815
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,415
+5-9,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,400
+5-9,Samegrelo-Zemo Svaneti,Total,Both sexes,18501
+5-9,Samegrelo-Zemo Svaneti,Total,Males,9783
+5-9,Samegrelo-Zemo Svaneti,Total,Females,8718
+5-9,Samegrelo-Zemo Svaneti,Urban,Both sexes,7927
+5-9,Samegrelo-Zemo Svaneti,Urban,Males,4104
+5-9,Samegrelo-Zemo Svaneti,Urban,Females,3823
+5-9,Samegrelo-Zemo Svaneti,Rural,Both sexes,10574
+5-9,Samegrelo-Zemo Svaneti,Rural,Males,5679
+5-9,Samegrelo-Zemo Svaneti,Rural,Females,4895
+5-9,Samtskhe-Javakheti,Total,Both sexes,10713
+5-9,Samtskhe-Javakheti,Total,Males,5789
+5-9,Samtskhe-Javakheti,Total,Females,4924
+5-9,Samtskhe-Javakheti,Urban,Both sexes,3886
+5-9,Samtskhe-Javakheti,Urban,Males,2013
+5-9,Samtskhe-Javakheti,Urban,Females,1873
+5-9,Samtskhe-Javakheti,Rural,Both sexes,6827
+5-9,Samtskhe-Javakheti,Rural,Males,3776
+5-9,Samtskhe-Javakheti,Rural,Females,3051
+5-9,Kvemo Kartli,Total,Both sexes,30432
+5-9,Kvemo Kartli,Total,Males,16337
+5-9,Kvemo Kartli,Total,Females,14095
+5-9,Kvemo Kartli,Urban,Both sexes,13037
+5-9,Kvemo Kartli,Urban,Males,6825
+5-9,Kvemo Kartli,Urban,Females,6212
+5-9,Kvemo Kartli,Rural,Both sexes,17395
+5-9,Kvemo Kartli,Rural,Males,9512
+5-9,Kvemo Kartli,Rural,Females,7883
+5-9,Shida Kartli,Total,Both sexes,15637
+5-9,Shida Kartli,Total,Males,8176
+5-9,Shida Kartli,Total,Females,7461
+5-9,Shida Kartli,Urban,Both sexes,7165
+5-9,Shida Kartli,Urban,Males,3732
+5-9,Shida Kartli,Urban,Females,3433
+5-9,Shida Kartli,Rural,Both sexes,8472
+5-9,Shida Kartli,Rural,Males,4444
+5-9,Shida Kartli,Rural,Females,4028
+10-14,Georgia,Total,Both sexes,206216
+10-14,Georgia,Total,Males,109481
+10-14,Georgia,Total,Females,96735
+10-14,Georgia,Urban,Both sexes,119287
+10-14,Georgia,Urban,Males,62645
+10-14,Georgia,Urban,Females,56642
+10-14,Georgia,Rural,Both sexes,86929
+10-14,Georgia,Rural,Males,46836
+10-14,Georgia,Rural,Females,40093
+10-14,C. Tbilisi,Total,Both sexes,60242
+10-14,C. Tbilisi,Total,Males,31560
+10-14,C. Tbilisi,Total,Females,28682
+10-14,C. Tbilisi,Urban,Both sexes,58542
+10-14,C. Tbilisi,Urban,Males,30661
+10-14,C. Tbilisi,Urban,Females,27881
+10-14,C. Tbilisi,Rural,Both sexes,1700
+10-14,C. Tbilisi,Rural,Males,899
+10-14,C. Tbilisi,Rural,Females,801
+10-14,Autonomous Republic of Adjara,Total,Both sexes,19711
+10-14,Autonomous Republic of Adjara,Total,Males,10563
+10-14,Autonomous Republic of Adjara,Total,Females,9148
+10-14,Autonomous Republic of Adjara,Urban,Both sexes,10697
+10-14,Autonomous Republic of Adjara,Urban,Males,5730
+10-14,Autonomous Republic of Adjara,Urban,Females,4967
+10-14,Autonomous Republic of Adjara,Rural,Both sexes,9014
+10-14,Autonomous Republic of Adjara,Rural,Males,4833
+10-14,Autonomous Republic of Adjara,Rural,Females,4181
+10-14,Guria,Total,Both sexes,5867
+10-14,Guria,Total,Males,3068
+10-14,Guria,Total,Females,2799
+10-14,Guria,Urban,Both sexes,1856
+10-14,Guria,Urban,Males,948
+10-14,Guria,Urban,Females,908
+10-14,Guria,Rural,Both sexes,4011
+10-14,Guria,Rural,Males,2120
+10-14,Guria,Rural,Females,1891
+10-14,Imereti,Total,Both sexes,27821
+10-14,Imereti,Total,Males,14761
+10-14,Imereti,Total,Females,13060
+10-14,Imereti,Urban,Both sexes,14906
+10-14,Imereti,Urban,Males,7803
+10-14,Imereti,Urban,Females,7103
+10-14,Imereti,Rural,Both sexes,12915
+10-14,Imereti,Rural,Males,6958
+10-14,Imereti,Rural,Females,5957
+10-14,Kakheti,Total,Both sexes,17415
+10-14,Kakheti,Total,Males,9263
+10-14,Kakheti,Total,Females,8152
+10-14,Kakheti,Urban,Both sexes,3890
+10-14,Kakheti,Urban,Males,1997
+10-14,Kakheti,Urban,Females,1893
+10-14,Kakheti,Rural,Both sexes,13525
+10-14,Kakheti,Rural,Males,7266
+10-14,Kakheti,Rural,Females,6259
+10-14,Mtskheta-Mtianeti,Total,Both sexes,4602
+10-14,Mtskheta-Mtianeti,Total,Males,2422
+10-14,Mtskheta-Mtianeti,Total,Females,2180
+10-14,Mtskheta-Mtianeti,Urban,Both sexes,1089
+10-14,Mtskheta-Mtianeti,Urban,Males,579
+10-14,Mtskheta-Mtianeti,Urban,Females,510
+10-14,Mtskheta-Mtianeti,Rural,Both sexes,3513
+10-14,Mtskheta-Mtianeti,Rural,Males,1843
+10-14,Mtskheta-Mtianeti,Rural,Females,1670
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1417
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,753
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,664
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,450
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,251
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,199
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,967
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,502
+10-14,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,465
+10-14,Samegrelo-Zemo Svaneti,Total,Both sexes,17299
+10-14,Samegrelo-Zemo Svaneti,Total,Males,9114
+10-14,Samegrelo-Zemo Svaneti,Total,Females,8185
+10-14,Samegrelo-Zemo Svaneti,Urban,Both sexes,7212
+10-14,Samegrelo-Zemo Svaneti,Urban,Males,3744
+10-14,Samegrelo-Zemo Svaneti,Urban,Females,3468
+10-14,Samegrelo-Zemo Svaneti,Rural,Both sexes,10087
+10-14,Samegrelo-Zemo Svaneti,Rural,Males,5370
+10-14,Samegrelo-Zemo Svaneti,Rural,Females,4717
+10-14,Samtskhe-Javakheti,Total,Both sexes,9824
+10-14,Samtskhe-Javakheti,Total,Males,5318
+10-14,Samtskhe-Javakheti,Total,Females,4506
+10-14,Samtskhe-Javakheti,Urban,Both sexes,3441
+10-14,Samtskhe-Javakheti,Urban,Males,1820
+10-14,Samtskhe-Javakheti,Urban,Females,1621
+10-14,Samtskhe-Javakheti,Rural,Both sexes,6383
+10-14,Samtskhe-Javakheti,Rural,Males,3498
+10-14,Samtskhe-Javakheti,Rural,Females,2885
+10-14,Kvemo Kartli,Total,Both sexes,26688
+10-14,Kvemo Kartli,Total,Males,14509
+10-14,Kvemo Kartli,Total,Females,12179
+10-14,Kvemo Kartli,Urban,Both sexes,10697
+10-14,Kvemo Kartli,Urban,Males,5676
+10-14,Kvemo Kartli,Urban,Females,5021
+10-14,Kvemo Kartli,Rural,Both sexes,15991
+10-14,Kvemo Kartli,Rural,Males,8833
+10-14,Kvemo Kartli,Rural,Females,7158
+10-14,Shida Kartli,Total,Both sexes,15330
+10-14,Shida Kartli,Total,Males,8150
+10-14,Shida Kartli,Total,Females,7180
+10-14,Shida Kartli,Urban,Both sexes,6507
+10-14,Shida Kartli,Urban,Males,3436
+10-14,Shida Kartli,Urban,Females,3071
+10-14,Shida Kartli,Rural,Both sexes,8823
+10-14,Shida Kartli,Rural,Males,4714
+10-14,Shida Kartli,Rural,Females,4109
+15-19,Georgia,Total,Both sexes,226022
+15-19,Georgia,Total,Males,118877
+15-19,Georgia,Total,Females,107145
+15-19,Georgia,Urban,Both sexes,130446
+15-19,Georgia,Urban,Males,66924
+15-19,Georgia,Urban,Females,63522
+15-19,Georgia,Rural,Both sexes,95576
+15-19,Georgia,Rural,Males,51953
+15-19,Georgia,Rural,Females,43623
+15-19,C. Tbilisi,Total,Both sexes,71502
+15-19,C. Tbilisi,Total,Males,36289
+15-19,C. Tbilisi,Total,Females,35213
+15-19,C. Tbilisi,Urban,Both sexes,69576
+15-19,C. Tbilisi,Urban,Males,35246
+15-19,C. Tbilisi,Urban,Females,34330
+15-19,C. Tbilisi,Rural,Both sexes,1926
+15-19,C. Tbilisi,Rural,Males,1043
+15-19,C. Tbilisi,Rural,Females,883
+15-19,Autonomous Republic of Adjara,Total,Both sexes,21866
+15-19,Autonomous Republic of Adjara,Total,Males,11288
+15-19,Autonomous Republic of Adjara,Total,Females,10578
+15-19,Autonomous Republic of Adjara,Urban,Both sexes,11297
+15-19,Autonomous Republic of Adjara,Urban,Males,5799
+15-19,Autonomous Republic of Adjara,Urban,Females,5498
+15-19,Autonomous Republic of Adjara,Rural,Both sexes,10569
+15-19,Autonomous Republic of Adjara,Rural,Males,5489
+15-19,Autonomous Republic of Adjara,Rural,Females,5080
+15-19,Guria,Total,Both sexes,6008
+15-19,Guria,Total,Males,3289
+15-19,Guria,Total,Females,2719
+15-19,Guria,Urban,Both sexes,1741
+15-19,Guria,Urban,Males,920
+15-19,Guria,Urban,Females,821
+15-19,Guria,Rural,Both sexes,4267
+15-19,Guria,Rural,Males,2369
+15-19,Guria,Rural,Females,1898
+15-19,Imereti,Total,Both sexes,29878
+15-19,Imereti,Total,Males,15917
+15-19,Imereti,Total,Females,13961
+15-19,Imereti,Urban,Both sexes,14763
+15-19,Imereti,Urban,Males,7630
+15-19,Imereti,Urban,Females,7133
+15-19,Imereti,Rural,Both sexes,15115
+15-19,Imereti,Rural,Males,8287
+15-19,Imereti,Rural,Females,6828
+15-19,Kakheti,Total,Both sexes,18216
+15-19,Kakheti,Total,Males,9973
+15-19,Kakheti,Total,Females,8243
+15-19,Kakheti,Urban,Both sexes,3923
+15-19,Kakheti,Urban,Males,2077
+15-19,Kakheti,Urban,Females,1846
+15-19,Kakheti,Rural,Both sexes,14293
+15-19,Kakheti,Rural,Males,7896
+15-19,Kakheti,Rural,Females,6397
+15-19,Mtskheta-Mtianeti,Total,Both sexes,5487
+15-19,Mtskheta-Mtianeti,Total,Males,2970
+15-19,Mtskheta-Mtianeti,Total,Females,2517
+15-19,Mtskheta-Mtianeti,Urban,Both sexes,1210
+15-19,Mtskheta-Mtianeti,Urban,Males,637
+15-19,Mtskheta-Mtianeti,Urban,Females,573
+15-19,Mtskheta-Mtianeti,Rural,Both sexes,4277
+15-19,Mtskheta-Mtianeti,Rural,Males,2333
+15-19,Mtskheta-Mtianeti,Rural,Females,1944
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1455
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,802
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,653
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,363
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,197
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,166
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1092
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,605
+15-19,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,487
+15-19,Samegrelo-Zemo Svaneti,Total,Both sexes,17740
+15-19,Samegrelo-Zemo Svaneti,Total,Males,9436
+15-19,Samegrelo-Zemo Svaneti,Total,Females,8304
+15-19,Samegrelo-Zemo Svaneti,Urban,Both sexes,6546
+15-19,Samegrelo-Zemo Svaneti,Urban,Males,3416
+15-19,Samegrelo-Zemo Svaneti,Urban,Females,3130
+15-19,Samegrelo-Zemo Svaneti,Rural,Both sexes,11194
+15-19,Samegrelo-Zemo Svaneti,Rural,Males,6020
+15-19,Samegrelo-Zemo Svaneti,Rural,Females,5174
+15-19,Samtskhe-Javakheti,Total,Both sexes,10256
+15-19,Samtskhe-Javakheti,Total,Males,5453
+15-19,Samtskhe-Javakheti,Total,Females,4803
+15-19,Samtskhe-Javakheti,Urban,Both sexes,3321
+15-19,Samtskhe-Javakheti,Urban,Males,1735
+15-19,Samtskhe-Javakheti,Urban,Females,1586
+15-19,Samtskhe-Javakheti,Rural,Both sexes,6935
+15-19,Samtskhe-Javakheti,Rural,Males,3718
+15-19,Samtskhe-Javakheti,Rural,Females,3217
+15-19,Kvemo Kartli,Total,Both sexes,27930
+15-19,Kvemo Kartli,Total,Males,14961
+15-19,Kvemo Kartli,Total,Females,12969
+15-19,Kvemo Kartli,Urban,Both sexes,11513
+15-19,Kvemo Kartli,Urban,Males,6004
+15-19,Kvemo Kartli,Urban,Females,5509
+15-19,Kvemo Kartli,Rural,Both sexes,16417
+15-19,Kvemo Kartli,Rural,Males,8957
+15-19,Kvemo Kartli,Rural,Females,7460
+15-19,Shida Kartli,Total,Both sexes,15684
+15-19,Shida Kartli,Total,Males,8499
+15-19,Shida Kartli,Total,Females,7185
+15-19,Shida Kartli,Urban,Both sexes,6193
+15-19,Shida Kartli,Urban,Males,3263
+15-19,Shida Kartli,Urban,Females,2930
+15-19,Shida Kartli,Rural,Both sexes,9491
+15-19,Shida Kartli,Rural,Males,5236
+15-19,Shida Kartli,Rural,Females,4255
+20-24,Georgia,Total,Both sexes,266125
+20-24,Georgia,Total,Males,135305
+20-24,Georgia,Total,Females,130820
+20-24,Georgia,Urban,Both sexes,162336
+20-24,Georgia,Urban,Males,79100
+20-24,Georgia,Urban,Females,83236
+20-24,Georgia,Rural,Both sexes,103789
+20-24,Georgia,Rural,Males,56205
+20-24,Georgia,Rural,Females,47584
+20-24,C. Tbilisi,Total,Both sexes,94462
+20-24,C. Tbilisi,Total,Males,45162
+20-24,C. Tbilisi,Total,Females,49300
+20-24,C. Tbilisi,Urban,Both sexes,92125
+20-24,C. Tbilisi,Urban,Males,44015
+20-24,C. Tbilisi,Urban,Females,48110
+20-24,C. Tbilisi,Rural,Both sexes,2337
+20-24,C. Tbilisi,Rural,Males,1147
+20-24,C. Tbilisi,Rural,Females,1190
+20-24,Autonomous Republic of Adjara,Total,Both sexes,26412
+20-24,Autonomous Republic of Adjara,Total,Males,13608
+20-24,Autonomous Republic of Adjara,Total,Females,12804
+20-24,Autonomous Republic of Adjara,Urban,Both sexes,14286
+20-24,Autonomous Republic of Adjara,Urban,Males,7153
+20-24,Autonomous Republic of Adjara,Urban,Females,7133
+20-24,Autonomous Republic of Adjara,Rural,Both sexes,12126
+20-24,Autonomous Republic of Adjara,Rural,Males,6455
+20-24,Autonomous Republic of Adjara,Rural,Females,5671
+20-24,Guria,Total,Both sexes,5964
+20-24,Guria,Total,Males,3296
+20-24,Guria,Total,Females,2668
+20-24,Guria,Urban,Both sexes,1714
+20-24,Guria,Urban,Males,909
+20-24,Guria,Urban,Females,805
+20-24,Guria,Rural,Both sexes,4250
+20-24,Guria,Rural,Males,2387
+20-24,Guria,Rural,Females,1863
+20-24,Imereti,Total,Both sexes,32331
+20-24,Imereti,Total,Males,16808
+20-24,Imereti,Total,Females,15523
+20-24,Imereti,Urban,Both sexes,16445
+20-24,Imereti,Urban,Males,8001
+20-24,Imereti,Urban,Females,8444
+20-24,Imereti,Rural,Both sexes,15886
+20-24,Imereti,Rural,Males,8807
+20-24,Imereti,Rural,Females,7079
+20-24,Kakheti,Total,Both sexes,19759
+20-24,Kakheti,Total,Males,10658
+20-24,Kakheti,Total,Females,9101
+20-24,Kakheti,Urban,Both sexes,4328
+20-24,Kakheti,Urban,Males,2204
+20-24,Kakheti,Urban,Females,2124
+20-24,Kakheti,Rural,Both sexes,15431
+20-24,Kakheti,Rural,Males,8454
+20-24,Kakheti,Rural,Females,6977
+20-24,Mtskheta-Mtianeti,Total,Both sexes,6601
+20-24,Mtskheta-Mtianeti,Total,Males,3590
+20-24,Mtskheta-Mtianeti,Total,Females,3011
+20-24,Mtskheta-Mtianeti,Urban,Both sexes,1414
+20-24,Mtskheta-Mtianeti,Urban,Males,726
+20-24,Mtskheta-Mtianeti,Urban,Females,688
+20-24,Mtskheta-Mtianeti,Rural,Both sexes,5187
+20-24,Mtskheta-Mtianeti,Rural,Males,2864
+20-24,Mtskheta-Mtianeti,Rural,Females,2323
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1119
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,685
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,434
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,264
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,154
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,110
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,855
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,531
+20-24,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,324
+20-24,Samegrelo-Zemo Svaneti,Total,Both sexes,17976
+20-24,Samegrelo-Zemo Svaneti,Total,Males,9710
+20-24,Samegrelo-Zemo Svaneti,Total,Females,8266
+20-24,Samegrelo-Zemo Svaneti,Urban,Both sexes,6702
+20-24,Samegrelo-Zemo Svaneti,Urban,Males,3418
+20-24,Samegrelo-Zemo Svaneti,Urban,Females,3284
+20-24,Samegrelo-Zemo Svaneti,Rural,Both sexes,11274
+20-24,Samegrelo-Zemo Svaneti,Rural,Males,6292
+20-24,Samegrelo-Zemo Svaneti,Rural,Females,4982
+20-24,Samtskhe-Javakheti,Total,Both sexes,11137
+20-24,Samtskhe-Javakheti,Total,Males,5847
+20-24,Samtskhe-Javakheti,Total,Females,5290
+20-24,Samtskhe-Javakheti,Urban,Both sexes,3381
+20-24,Samtskhe-Javakheti,Urban,Males,1707
+20-24,Samtskhe-Javakheti,Urban,Females,1674
+20-24,Samtskhe-Javakheti,Rural,Both sexes,7756
+20-24,Samtskhe-Javakheti,Rural,Males,4140
+20-24,Samtskhe-Javakheti,Rural,Females,3616
+20-24,Kvemo Kartli,Total,Both sexes,32784
+20-24,Kvemo Kartli,Total,Males,16805
+20-24,Kvemo Kartli,Total,Females,15979
+20-24,Kvemo Kartli,Urban,Both sexes,14704
+20-24,Kvemo Kartli,Urban,Males,7292
+20-24,Kvemo Kartli,Urban,Females,7412
+20-24,Kvemo Kartli,Rural,Both sexes,18080
+20-24,Kvemo Kartli,Rural,Males,9513
+20-24,Kvemo Kartli,Rural,Females,8567
+20-24,Shida Kartli,Total,Both sexes,17580
+20-24,Shida Kartli,Total,Males,9136
+20-24,Shida Kartli,Total,Females,8444
+20-24,Shida Kartli,Urban,Both sexes,6973
+20-24,Shida Kartli,Urban,Males,3521
+20-24,Shida Kartli,Urban,Females,3452
+20-24,Shida Kartli,Rural,Both sexes,10607
+20-24,Shida Kartli,Rural,Males,5615
+20-24,Shida Kartli,Rural,Females,4992
+25-29,Georgia,Total,Both sexes,278662
+25-29,Georgia,Total,Males,139945
+25-29,Georgia,Total,Females,138717
+25-29,Georgia,Urban,Both sexes,168601
+25-29,Georgia,Urban,Males,80608
+25-29,Georgia,Urban,Females,87993
+25-29,Georgia,Rural,Both sexes,110061
+25-29,Georgia,Rural,Males,59337
+25-29,Georgia,Rural,Females,50724
+25-29,C. Tbilisi,Total,Both sexes,90198
+25-29,C. Tbilisi,Total,Males,42102
+25-29,C. Tbilisi,Total,Females,48096
+25-29,C. Tbilisi,Urban,Both sexes,87801
+25-29,C. Tbilisi,Urban,Males,40937
+25-29,C. Tbilisi,Urban,Females,46864
+25-29,C. Tbilisi,Rural,Both sexes,2397
+25-29,C. Tbilisi,Rural,Males,1165
+25-29,C. Tbilisi,Rural,Females,1232
+25-29,Autonomous Republic of Adjara,Total,Both sexes,28463
+25-29,Autonomous Republic of Adjara,Total,Males,14572
+25-29,Autonomous Republic of Adjara,Total,Females,13891
+25-29,Autonomous Republic of Adjara,Urban,Both sexes,16345
+25-29,Autonomous Republic of Adjara,Urban,Males,8050
+25-29,Autonomous Republic of Adjara,Urban,Females,8295
+25-29,Autonomous Republic of Adjara,Rural,Both sexes,12118
+25-29,Autonomous Republic of Adjara,Rural,Males,6522
+25-29,Autonomous Republic of Adjara,Rural,Females,5596
+25-29,Guria,Total,Both sexes,7016
+25-29,Guria,Total,Males,3740
+25-29,Guria,Total,Females,3276
+25-29,Guria,Urban,Both sexes,2032
+25-29,Guria,Urban,Males,1033
+25-29,Guria,Urban,Females,999
+25-29,Guria,Rural,Both sexes,4984
+25-29,Guria,Rural,Males,2707
+25-29,Guria,Rural,Females,2277
+25-29,Imereti,Total,Both sexes,35589
+25-29,Imereti,Total,Males,18469
+25-29,Imereti,Total,Females,17120
+25-29,Imereti,Urban,Both sexes,18900
+25-29,Imereti,Urban,Males,9065
+25-29,Imereti,Urban,Females,9835
+25-29,Imereti,Rural,Both sexes,16689
+25-29,Imereti,Rural,Males,9404
+25-29,Imereti,Rural,Females,7285
+25-29,Kakheti,Total,Both sexes,21068
+25-29,Kakheti,Total,Males,11102
+25-29,Kakheti,Total,Females,9966
+25-29,Kakheti,Urban,Both sexes,4865
+25-29,Kakheti,Urban,Males,2393
+25-29,Kakheti,Urban,Females,2472
+25-29,Kakheti,Rural,Both sexes,16203
+25-29,Kakheti,Rural,Males,8709
+25-29,Kakheti,Rural,Females,7494
+25-29,Mtskheta-Mtianeti,Total,Both sexes,6882
+25-29,Mtskheta-Mtianeti,Total,Males,3739
+25-29,Mtskheta-Mtianeti,Total,Females,3143
+25-29,Mtskheta-Mtianeti,Urban,Both sexes,1570
+25-29,Mtskheta-Mtianeti,Urban,Males,785
+25-29,Mtskheta-Mtianeti,Urban,Females,785
+25-29,Mtskheta-Mtianeti,Rural,Both sexes,5312
+25-29,Mtskheta-Mtianeti,Rural,Males,2954
+25-29,Mtskheta-Mtianeti,Rural,Females,2358
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1383
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,806
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,577
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,340
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,177
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,163
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1043
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,629
+25-29,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,414
+25-29,Samegrelo-Zemo Svaneti,Total,Both sexes,21222
+25-29,Samegrelo-Zemo Svaneti,Total,Males,11300
+25-29,Samegrelo-Zemo Svaneti,Total,Females,9922
+25-29,Samegrelo-Zemo Svaneti,Urban,Both sexes,8678
+25-29,Samegrelo-Zemo Svaneti,Urban,Males,4361
+25-29,Samegrelo-Zemo Svaneti,Urban,Females,4317
+25-29,Samegrelo-Zemo Svaneti,Rural,Both sexes,12544
+25-29,Samegrelo-Zemo Svaneti,Rural,Males,6939
+25-29,Samegrelo-Zemo Svaneti,Rural,Females,5605
+25-29,Samtskhe-Javakheti,Total,Both sexes,12934
+25-29,Samtskhe-Javakheti,Total,Males,6535
+25-29,Samtskhe-Javakheti,Total,Females,6399
+25-29,Samtskhe-Javakheti,Urban,Both sexes,4178
+25-29,Samtskhe-Javakheti,Urban,Males,1986
+25-29,Samtskhe-Javakheti,Urban,Females,2192
+25-29,Samtskhe-Javakheti,Rural,Both sexes,8756
+25-29,Samtskhe-Javakheti,Rural,Males,4549
+25-29,Samtskhe-Javakheti,Rural,Females,4207
+25-29,Kvemo Kartli,Total,Both sexes,35590
+25-29,Kvemo Kartli,Total,Males,18168
+25-29,Kvemo Kartli,Total,Females,17422
+25-29,Kvemo Kartli,Urban,Both sexes,15992
+25-29,Kvemo Kartli,Urban,Males,7925
+25-29,Kvemo Kartli,Urban,Females,8067
+25-29,Kvemo Kartli,Rural,Both sexes,19598
+25-29,Kvemo Kartli,Rural,Males,10243
+25-29,Kvemo Kartli,Rural,Females,9355
+25-29,Shida Kartli,Total,Both sexes,18317
+25-29,Shida Kartli,Total,Males,9412
+25-29,Shida Kartli,Total,Females,8905
+25-29,Shida Kartli,Urban,Both sexes,7900
+25-29,Shida Kartli,Urban,Males,3896
+25-29,Shida Kartli,Urban,Females,4004
+25-29,Shida Kartli,Rural,Both sexes,10417
+25-29,Shida Kartli,Rural,Males,5516
+25-29,Shida Kartli,Rural,Females,4901
+30-34,Georgia,Total,Both sexes,262060
+30-34,Georgia,Total,Males,129921
+30-34,Georgia,Total,Females,132139
+30-34,Georgia,Urban,Both sexes,160622
+30-34,Georgia,Urban,Males,76264
+30-34,Georgia,Urban,Females,84358
+30-34,Georgia,Rural,Both sexes,101438
+30-34,Georgia,Rural,Males,53657
+30-34,Georgia,Rural,Females,47781
+30-34,C. Tbilisi,Total,Both sexes,85937
+30-34,C. Tbilisi,Total,Males,39732
+30-34,C. Tbilisi,Total,Females,46205
+30-34,C. Tbilisi,Urban,Both sexes,83618
+30-34,C. Tbilisi,Urban,Males,38625
+30-34,C. Tbilisi,Urban,Females,44993
+30-34,C. Tbilisi,Rural,Both sexes,2319
+30-34,C. Tbilisi,Rural,Males,1107
+30-34,C. Tbilisi,Rural,Females,1212
+30-34,Autonomous Republic of Adjara,Total,Both sexes,25694
+30-34,Autonomous Republic of Adjara,Total,Males,12795
+30-34,Autonomous Republic of Adjara,Total,Females,12899
+30-34,Autonomous Republic of Adjara,Urban,Both sexes,15095
+30-34,Autonomous Republic of Adjara,Urban,Males,7345
+30-34,Autonomous Republic of Adjara,Urban,Females,7750
+30-34,Autonomous Republic of Adjara,Rural,Both sexes,10599
+30-34,Autonomous Republic of Adjara,Rural,Males,5450
+30-34,Autonomous Republic of Adjara,Rural,Females,5149
+30-34,Guria,Total,Both sexes,6980
+30-34,Guria,Total,Males,3652
+30-34,Guria,Total,Females,3328
+30-34,Guria,Urban,Both sexes,2016
+30-34,Guria,Urban,Males,1012
+30-34,Guria,Urban,Females,1004
+30-34,Guria,Rural,Both sexes,4964
+30-34,Guria,Rural,Males,2640
+30-34,Guria,Rural,Females,2324
+30-34,Imereti,Total,Both sexes,33797
+30-34,Imereti,Total,Males,17406
+30-34,Imereti,Total,Females,16391
+30-34,Imereti,Urban,Both sexes,18355
+30-34,Imereti,Urban,Males,8962
+30-34,Imereti,Urban,Females,9393
+30-34,Imereti,Rural,Both sexes,15442
+30-34,Imereti,Rural,Males,8444
+30-34,Imereti,Rural,Females,6998
+30-34,Kakheti,Total,Both sexes,19697
+30-34,Kakheti,Total,Males,10167
+30-34,Kakheti,Total,Females,9530
+30-34,Kakheti,Urban,Both sexes,4684
+30-34,Kakheti,Urban,Males,2320
+30-34,Kakheti,Urban,Females,2364
+30-34,Kakheti,Rural,Both sexes,15013
+30-34,Kakheti,Rural,Males,7847
+30-34,Kakheti,Rural,Females,7166
+30-34,Mtskheta-Mtianeti,Total,Both sexes,6344
+30-34,Mtskheta-Mtianeti,Total,Males,3467
+30-34,Mtskheta-Mtianeti,Total,Females,2877
+30-34,Mtskheta-Mtianeti,Urban,Both sexes,1445
+30-34,Mtskheta-Mtianeti,Urban,Males,743
+30-34,Mtskheta-Mtianeti,Urban,Females,702
+30-34,Mtskheta-Mtianeti,Rural,Both sexes,4899
+30-34,Mtskheta-Mtianeti,Rural,Males,2724
+30-34,Mtskheta-Mtianeti,Rural,Females,2175
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1403
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,763
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,640
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,371
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,186
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,185
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1032
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,577
+30-34,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,455
+30-34,Samegrelo-Zemo Svaneti,Total,Both sexes,21360
+30-34,Samegrelo-Zemo Svaneti,Total,Males,11072
+30-34,Samegrelo-Zemo Svaneti,Total,Females,10288
+30-34,Samegrelo-Zemo Svaneti,Urban,Both sexes,9022
+30-34,Samegrelo-Zemo Svaneti,Urban,Males,4391
+30-34,Samegrelo-Zemo Svaneti,Urban,Females,4631
+30-34,Samegrelo-Zemo Svaneti,Rural,Both sexes,12338
+30-34,Samegrelo-Zemo Svaneti,Rural,Males,6681
+30-34,Samegrelo-Zemo Svaneti,Rural,Females,5657
+30-34,Samtskhe-Javakheti,Total,Both sexes,11221
+30-34,Samtskhe-Javakheti,Total,Males,5653
+30-34,Samtskhe-Javakheti,Total,Females,5568
+30-34,Samtskhe-Javakheti,Urban,Both sexes,4072
+30-34,Samtskhe-Javakheti,Urban,Males,1966
+30-34,Samtskhe-Javakheti,Urban,Females,2106
+30-34,Samtskhe-Javakheti,Rural,Both sexes,7149
+30-34,Samtskhe-Javakheti,Rural,Males,3687
+30-34,Samtskhe-Javakheti,Rural,Females,3462
+30-34,Kvemo Kartli,Total,Both sexes,32079
+30-34,Kvemo Kartli,Total,Males,16524
+30-34,Kvemo Kartli,Total,Females,15555
+30-34,Kvemo Kartli,Urban,Both sexes,14237
+30-34,Kvemo Kartli,Urban,Males,7125
+30-34,Kvemo Kartli,Urban,Females,7112
+30-34,Kvemo Kartli,Rural,Both sexes,17842
+30-34,Kvemo Kartli,Rural,Males,9399
+30-34,Kvemo Kartli,Rural,Females,8443
+30-34,Shida Kartli,Total,Both sexes,17548
+30-34,Shida Kartli,Total,Males,8690
+30-34,Shida Kartli,Total,Females,8858
+30-34,Shida Kartli,Urban,Both sexes,7707
+30-34,Shida Kartli,Urban,Males,3589
+30-34,Shida Kartli,Urban,Females,4118
+30-34,Shida Kartli,Rural,Both sexes,9841
+30-34,Shida Kartli,Rural,Males,5101
+30-34,Shida Kartli,Rural,Females,4740
+35-39,Georgia,Total,Both sexes,248549
+35-39,Georgia,Total,Males,121943
+35-39,Georgia,Total,Females,126606
+35-39,Georgia,Urban,Both sexes,150707
+35-39,Georgia,Urban,Males,71177
+35-39,Georgia,Urban,Females,79530
+35-39,Georgia,Rural,Both sexes,97842
+35-39,Georgia,Rural,Males,50766
+35-39,Georgia,Rural,Females,47076
+35-39,C. Tbilisi,Total,Both sexes,79666
+35-39,C. Tbilisi,Total,Males,36591
+35-39,C. Tbilisi,Total,Females,43075
+35-39,C. Tbilisi,Urban,Both sexes,77613
+35-39,C. Tbilisi,Urban,Males,35569
+35-39,C. Tbilisi,Urban,Females,42044
+35-39,C. Tbilisi,Rural,Both sexes,2053
+35-39,C. Tbilisi,Rural,Males,1022
+35-39,C. Tbilisi,Rural,Females,1031
+35-39,Autonomous Republic of Adjara,Total,Both sexes,24139
+35-39,Autonomous Republic of Adjara,Total,Males,11900
+35-39,Autonomous Republic of Adjara,Total,Females,12239
+35-39,Autonomous Republic of Adjara,Urban,Both sexes,13909
+35-39,Autonomous Republic of Adjara,Urban,Males,6718
+35-39,Autonomous Republic of Adjara,Urban,Females,7191
+35-39,Autonomous Republic of Adjara,Rural,Both sexes,10230
+35-39,Autonomous Republic of Adjara,Rural,Males,5182
+35-39,Autonomous Republic of Adjara,Rural,Females,5048
+35-39,Guria,Total,Both sexes,7054
+35-39,Guria,Total,Males,3646
+35-39,Guria,Total,Females,3408
+35-39,Guria,Urban,Both sexes,2162
+35-39,Guria,Urban,Males,1073
+35-39,Guria,Urban,Females,1089
+35-39,Guria,Rural,Both sexes,4892
+35-39,Guria,Rural,Males,2573
+35-39,Guria,Rural,Females,2319
+35-39,Imereti,Total,Both sexes,33056
+35-39,Imereti,Total,Males,16709
+35-39,Imereti,Total,Females,16347
+35-39,Imereti,Urban,Both sexes,17268
+35-39,Imereti,Urban,Males,8361
+35-39,Imereti,Urban,Females,8907
+35-39,Imereti,Rural,Both sexes,15788
+35-39,Imereti,Rural,Males,8348
+35-39,Imereti,Rural,Females,7440
+35-39,Kakheti,Total,Both sexes,19750
+35-39,Kakheti,Total,Males,10135
+35-39,Kakheti,Total,Females,9615
+35-39,Kakheti,Urban,Both sexes,4752
+35-39,Kakheti,Urban,Males,2327
+35-39,Kakheti,Urban,Females,2425
+35-39,Kakheti,Rural,Both sexes,14998
+35-39,Kakheti,Rural,Males,7808
+35-39,Kakheti,Rural,Females,7190
+35-39,Mtskheta-Mtianeti,Total,Both sexes,6134
+35-39,Mtskheta-Mtianeti,Total,Males,3314
+35-39,Mtskheta-Mtianeti,Total,Females,2820
+35-39,Mtskheta-Mtianeti,Urban,Both sexes,1415
+35-39,Mtskheta-Mtianeti,Urban,Males,696
+35-39,Mtskheta-Mtianeti,Urban,Females,719
+35-39,Mtskheta-Mtianeti,Rural,Both sexes,4719
+35-39,Mtskheta-Mtianeti,Rural,Males,2618
+35-39,Mtskheta-Mtianeti,Rural,Females,2101
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1639
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,865
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,774
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,431
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,203
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,228
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1208
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,662
+35-39,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,546
+35-39,Samegrelo-Zemo Svaneti,Total,Both sexes,22488
+35-39,Samegrelo-Zemo Svaneti,Total,Males,11379
+35-39,Samegrelo-Zemo Svaneti,Total,Females,11109
+35-39,Samegrelo-Zemo Svaneti,Urban,Both sexes,9566
+35-39,Samegrelo-Zemo Svaneti,Urban,Males,4661
+35-39,Samegrelo-Zemo Svaneti,Urban,Females,4905
+35-39,Samegrelo-Zemo Svaneti,Rural,Both sexes,12922
+35-39,Samegrelo-Zemo Svaneti,Rural,Males,6718
+35-39,Samegrelo-Zemo Svaneti,Rural,Females,6204
+35-39,Samtskhe-Javakheti,Total,Both sexes,9457
+35-39,Samtskhe-Javakheti,Total,Males,4603
+35-39,Samtskhe-Javakheti,Total,Females,4854
+35-39,Samtskhe-Javakheti,Urban,Both sexes,3573
+35-39,Samtskhe-Javakheti,Urban,Males,1730
+35-39,Samtskhe-Javakheti,Urban,Females,1843
+35-39,Samtskhe-Javakheti,Rural,Both sexes,5884
+35-39,Samtskhe-Javakheti,Rural,Males,2873
+35-39,Samtskhe-Javakheti,Rural,Females,3011
+35-39,Kvemo Kartli,Total,Both sexes,27702
+35-39,Kvemo Kartli,Total,Males,14083
+35-39,Kvemo Kartli,Total,Females,13619
+35-39,Kvemo Kartli,Urban,Both sexes,12458
+35-39,Kvemo Kartli,Urban,Males,6206
+35-39,Kvemo Kartli,Urban,Females,6252
+35-39,Kvemo Kartli,Rural,Both sexes,15244
+35-39,Kvemo Kartli,Rural,Males,7877
+35-39,Kvemo Kartli,Rural,Females,7367
+35-39,Shida Kartli,Total,Both sexes,17464
+35-39,Shida Kartli,Total,Males,8718
+35-39,Shida Kartli,Total,Females,8746
+35-39,Shida Kartli,Urban,Both sexes,7560
+35-39,Shida Kartli,Urban,Males,3633
+35-39,Shida Kartli,Urban,Females,3927
+35-39,Shida Kartli,Rural,Both sexes,9904
+35-39,Shida Kartli,Rural,Males,5085
+35-39,Shida Kartli,Rural,Females,4819
+40-44,Georgia,Total,Both sexes,243281
+40-44,Georgia,Total,Males,118318
+40-44,Georgia,Total,Females,124963
+40-44,Georgia,Urban,Both sexes,143846
+40-44,Georgia,Urban,Males,67326
+40-44,Georgia,Urban,Females,76520
+40-44,Georgia,Rural,Both sexes,99435
+40-44,Georgia,Rural,Males,50992
+40-44,Georgia,Rural,Females,48443
+40-44,C. Tbilisi,Total,Both sexes,75778
+40-44,C. Tbilisi,Total,Males,34612
+40-44,C. Tbilisi,Total,Females,41166
+40-44,C. Tbilisi,Urban,Both sexes,73773
+40-44,C. Tbilisi,Urban,Males,33619
+40-44,C. Tbilisi,Urban,Females,40154
+40-44,C. Tbilisi,Rural,Both sexes,2005
+40-44,C. Tbilisi,Rural,Males,993
+40-44,C. Tbilisi,Rural,Females,1012
+40-44,Autonomous Republic of Adjara,Total,Both sexes,24088
+40-44,Autonomous Republic of Adjara,Total,Males,11788
+40-44,Autonomous Republic of Adjara,Total,Females,12300
+40-44,Autonomous Republic of Adjara,Urban,Both sexes,13520
+40-44,Autonomous Republic of Adjara,Urban,Males,6388
+40-44,Autonomous Republic of Adjara,Urban,Females,7132
+40-44,Autonomous Republic of Adjara,Rural,Both sexes,10568
+40-44,Autonomous Republic of Adjara,Rural,Males,5400
+40-44,Autonomous Republic of Adjara,Rural,Females,5168
+40-44,Guria,Total,Both sexes,7376
+40-44,Guria,Total,Males,3737
+40-44,Guria,Total,Females,3639
+40-44,Guria,Urban,Both sexes,2237
+40-44,Guria,Urban,Males,1092
+40-44,Guria,Urban,Females,1145
+40-44,Guria,Rural,Both sexes,5139
+40-44,Guria,Rural,Males,2645
+40-44,Guria,Rural,Females,2494
+40-44,Imereti,Total,Both sexes,33187
+40-44,Imereti,Total,Males,16541
+40-44,Imereti,Total,Females,16646
+40-44,Imereti,Urban,Both sexes,16754
+40-44,Imereti,Urban,Males,8032
+40-44,Imereti,Urban,Females,8722
+40-44,Imereti,Rural,Both sexes,16433
+40-44,Imereti,Rural,Males,8509
+40-44,Imereti,Rural,Females,7924
+40-44,Kakheti,Total,Both sexes,20489
+40-44,Kakheti,Total,Males,10297
+40-44,Kakheti,Total,Females,10192
+40-44,Kakheti,Urban,Both sexes,4769
+40-44,Kakheti,Urban,Males,2283
+40-44,Kakheti,Urban,Females,2486
+40-44,Kakheti,Rural,Both sexes,15720
+40-44,Kakheti,Rural,Males,8014
+40-44,Kakheti,Rural,Females,7706
+40-44,Mtskheta-Mtianeti,Total,Both sexes,6185
+40-44,Mtskheta-Mtianeti,Total,Males,3314
+40-44,Mtskheta-Mtianeti,Total,Females,2871
+40-44,Mtskheta-Mtianeti,Urban,Both sexes,1383
+40-44,Mtskheta-Mtianeti,Urban,Males,698
+40-44,Mtskheta-Mtianeti,Urban,Females,685
+40-44,Mtskheta-Mtianeti,Rural,Both sexes,4802
+40-44,Mtskheta-Mtianeti,Rural,Males,2616
+40-44,Mtskheta-Mtianeti,Rural,Females,2186
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1979
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,1051
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,928
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,482
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,226
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,256
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1497
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,825
+40-44,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,672
+40-44,Samegrelo-Zemo Svaneti,Total,Both sexes,21699
+40-44,Samegrelo-Zemo Svaneti,Total,Males,11030
+40-44,Samegrelo-Zemo Svaneti,Total,Females,10669
+40-44,Samegrelo-Zemo Svaneti,Urban,Both sexes,8685
+40-44,Samegrelo-Zemo Svaneti,Urban,Males,4308
+40-44,Samegrelo-Zemo Svaneti,Urban,Females,4377
+40-44,Samegrelo-Zemo Svaneti,Rural,Both sexes,13014
+40-44,Samegrelo-Zemo Svaneti,Rural,Males,6722
+40-44,Samegrelo-Zemo Svaneti,Rural,Females,6292
+40-44,Samtskhe-Javakheti,Total,Both sexes,9276
+40-44,Samtskhe-Javakheti,Total,Males,4655
+40-44,Samtskhe-Javakheti,Total,Females,4621
+40-44,Samtskhe-Javakheti,Urban,Both sexes,3361
+40-44,Samtskhe-Javakheti,Urban,Males,1680
+40-44,Samtskhe-Javakheti,Urban,Females,1681
+40-44,Samtskhe-Javakheti,Rural,Both sexes,5915
+40-44,Samtskhe-Javakheti,Rural,Males,2975
+40-44,Samtskhe-Javakheti,Rural,Females,2940
+40-44,Kvemo Kartli,Total,Both sexes,25635
+40-44,Kvemo Kartli,Total,Males,12642
+40-44,Kvemo Kartli,Total,Females,12993
+40-44,Kvemo Kartli,Urban,Both sexes,11547
+40-44,Kvemo Kartli,Urban,Males,5502
+40-44,Kvemo Kartli,Urban,Females,6045
+40-44,Kvemo Kartli,Rural,Both sexes,14088
+40-44,Kvemo Kartli,Rural,Males,7140
+40-44,Kvemo Kartli,Rural,Females,6948
+40-44,Shida Kartli,Total,Both sexes,17589
+40-44,Shida Kartli,Total,Males,8651
+40-44,Shida Kartli,Total,Females,8938
+40-44,Shida Kartli,Urban,Both sexes,7335
+40-44,Shida Kartli,Urban,Males,3498
+40-44,Shida Kartli,Urban,Females,3837
+40-44,Shida Kartli,Rural,Both sexes,10254
+40-44,Shida Kartli,Rural,Males,5153
+40-44,Shida Kartli,Rural,Females,5101
+45-49,Georgia,Total,Both sexes,239407
+45-49,Georgia,Total,Males,114036
+45-49,Georgia,Total,Females,125371
+45-49,Georgia,Urban,Both sexes,133670
+45-49,Georgia,Urban,Males,60443
+45-49,Georgia,Urban,Females,73227
+45-49,Georgia,Rural,Both sexes,105737
+45-49,Georgia,Rural,Males,53593
+45-49,Georgia,Rural,Females,52144
+45-49,C. Tbilisi,Total,Both sexes,67996
+45-49,C. Tbilisi,Total,Males,29739
+45-49,C. Tbilisi,Total,Females,38257
+45-49,C. Tbilisi,Urban,Both sexes,66155
+45-49,C. Tbilisi,Urban,Males,28856
+45-49,C. Tbilisi,Urban,Females,37299
+45-49,C. Tbilisi,Rural,Both sexes,1841
+45-49,C. Tbilisi,Rural,Males,883
+45-49,C. Tbilisi,Rural,Females,958
+45-49,Autonomous Republic of Adjara,Total,Both sexes,22732
+45-49,Autonomous Republic of Adjara,Total,Males,10935
+45-49,Autonomous Republic of Adjara,Total,Females,11797
+45-49,Autonomous Republic of Adjara,Urban,Both sexes,12331
+45-49,Autonomous Republic of Adjara,Urban,Males,5723
+45-49,Autonomous Republic of Adjara,Urban,Females,6608
+45-49,Autonomous Republic of Adjara,Rural,Both sexes,10401
+45-49,Autonomous Republic of Adjara,Rural,Males,5212
+45-49,Autonomous Republic of Adjara,Rural,Females,5189
+45-49,Guria,Total,Both sexes,7711
+45-49,Guria,Total,Males,3798
+45-49,Guria,Total,Females,3913
+45-49,Guria,Urban,Both sexes,2140
+45-49,Guria,Urban,Males,1016
+45-49,Guria,Urban,Females,1124
+45-49,Guria,Rural,Both sexes,5571
+45-49,Guria,Rural,Males,2782
+45-49,Guria,Rural,Females,2789
+45-49,Imereti,Total,Both sexes,34926
+45-49,Imereti,Total,Males,17494
+45-49,Imereti,Total,Females,17432
+45-49,Imereti,Urban,Both sexes,16375
+45-49,Imereti,Urban,Males,7804
+45-49,Imereti,Urban,Females,8571
+45-49,Imereti,Rural,Both sexes,18551
+45-49,Imereti,Rural,Males,9690
+45-49,Imereti,Rural,Females,8861
+45-49,Kakheti,Total,Both sexes,19770
+45-49,Kakheti,Total,Males,9871
+45-49,Kakheti,Total,Females,9899
+45-49,Kakheti,Urban,Both sexes,4454
+45-49,Kakheti,Urban,Males,2116
+45-49,Kakheti,Urban,Females,2338
+45-49,Kakheti,Rural,Both sexes,15316
+45-49,Kakheti,Rural,Males,7755
+45-49,Kakheti,Rural,Females,7561
+45-49,Mtskheta-Mtianeti,Total,Both sexes,6251
+45-49,Mtskheta-Mtianeti,Total,Males,3241
+45-49,Mtskheta-Mtianeti,Total,Females,3010
+45-49,Mtskheta-Mtianeti,Urban,Both sexes,1378
+45-49,Mtskheta-Mtianeti,Urban,Males,666
+45-49,Mtskheta-Mtianeti,Urban,Females,712
+45-49,Mtskheta-Mtianeti,Rural,Both sexes,4873
+45-49,Mtskheta-Mtianeti,Rural,Males,2575
+45-49,Mtskheta-Mtianeti,Rural,Females,2298
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,2243
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,1169
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,1074
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,526
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,242
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,284
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1717
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,927
+45-49,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,790
+45-49,Samegrelo-Zemo Svaneti,Total,Both sexes,22872
+45-49,Samegrelo-Zemo Svaneti,Total,Males,11136
+45-49,Samegrelo-Zemo Svaneti,Total,Females,11736
+45-49,Samegrelo-Zemo Svaneti,Urban,Both sexes,8693
+45-49,Samegrelo-Zemo Svaneti,Urban,Males,3974
+45-49,Samegrelo-Zemo Svaneti,Urban,Females,4719
+45-49,Samegrelo-Zemo Svaneti,Rural,Both sexes,14179
+45-49,Samegrelo-Zemo Svaneti,Rural,Males,7162
+45-49,Samegrelo-Zemo Svaneti,Rural,Females,7017
+45-49,Samtskhe-Javakheti,Total,Both sexes,9880
+45-49,Samtskhe-Javakheti,Total,Males,4764
+45-49,Samtskhe-Javakheti,Total,Females,5116
+45-49,Samtskhe-Javakheti,Urban,Both sexes,3294
+45-49,Samtskhe-Javakheti,Urban,Males,1510
+45-49,Samtskhe-Javakheti,Urban,Females,1784
+45-49,Samtskhe-Javakheti,Rural,Both sexes,6586
+45-49,Samtskhe-Javakheti,Rural,Males,3254
+45-49,Samtskhe-Javakheti,Rural,Females,3332
+45-49,Kvemo Kartli,Total,Both sexes,27135
+45-49,Kvemo Kartli,Total,Males,12989
+45-49,Kvemo Kartli,Total,Females,14146
+45-49,Kvemo Kartli,Urban,Both sexes,11358
+45-49,Kvemo Kartli,Urban,Males,5283
+45-49,Kvemo Kartli,Urban,Females,6075
+45-49,Kvemo Kartli,Rural,Both sexes,15777
+45-49,Kvemo Kartli,Rural,Males,7706
+45-49,Kvemo Kartli,Rural,Females,8071
+45-49,Shida Kartli,Total,Both sexes,17891
+45-49,Shida Kartli,Total,Males,8900
+45-49,Shida Kartli,Total,Females,8991
+45-49,Shida Kartli,Urban,Both sexes,6966
+45-49,Shida Kartli,Urban,Males,3253
+45-49,Shida Kartli,Urban,Females,3713
+45-49,Shida Kartli,Rural,Both sexes,10925
+45-49,Shida Kartli,Rural,Males,5647
+45-49,Shida Kartli,Rural,Females,5278
+50-54,Georgia,Total,Both sexes,271386
+50-54,Georgia,Total,Males,126710
+50-54,Georgia,Total,Females,144676
+50-54,Georgia,Urban,Both sexes,150014
+50-54,Georgia,Urban,Males,66843
+50-54,Georgia,Urban,Females,83171
+50-54,Georgia,Rural,Both sexes,121372
+50-54,Georgia,Rural,Males,59867
+50-54,Georgia,Rural,Females,61505
+50-54,C. Tbilisi,Total,Both sexes,75409
+50-54,C. Tbilisi,Total,Males,32437
+50-54,C. Tbilisi,Total,Females,42972
+50-54,C. Tbilisi,Urban,Both sexes,73338
+50-54,C. Tbilisi,Urban,Males,31486
+50-54,C. Tbilisi,Urban,Females,41852
+50-54,C. Tbilisi,Rural,Both sexes,2071
+50-54,C. Tbilisi,Rural,Males,951
+50-54,C. Tbilisi,Rural,Females,1120
+50-54,Autonomous Republic of Adjara,Total,Both sexes,23505
+50-54,Autonomous Republic of Adjara,Total,Males,11074
+50-54,Autonomous Republic of Adjara,Total,Females,12431
+50-54,Autonomous Republic of Adjara,Urban,Both sexes,13242
+50-54,Autonomous Republic of Adjara,Urban,Males,6004
+50-54,Autonomous Republic of Adjara,Urban,Females,7238
+50-54,Autonomous Republic of Adjara,Rural,Both sexes,10263
+50-54,Autonomous Republic of Adjara,Rural,Males,5070
+50-54,Autonomous Republic of Adjara,Rural,Females,5193
+50-54,Guria,Total,Both sexes,9042
+50-54,Guria,Total,Males,4346
+50-54,Guria,Total,Females,4696
+50-54,Guria,Urban,Both sexes,2439
+50-54,Guria,Urban,Males,1110
+50-54,Guria,Urban,Females,1329
+50-54,Guria,Rural,Both sexes,6603
+50-54,Guria,Rural,Males,3236
+50-54,Guria,Rural,Females,3367
+50-54,Imereti,Total,Both sexes,40957
+50-54,Imereti,Total,Males,20045
+50-54,Imereti,Total,Females,20912
+50-54,Imereti,Urban,Both sexes,19193
+50-54,Imereti,Urban,Males,8951
+50-54,Imereti,Urban,Females,10242
+50-54,Imereti,Rural,Both sexes,21764
+50-54,Imereti,Rural,Males,11094
+50-54,Imereti,Rural,Females,10670
+50-54,Kakheti,Total,Both sexes,23991
+50-54,Kakheti,Total,Males,11534
+50-54,Kakheti,Total,Females,12457
+50-54,Kakheti,Urban,Both sexes,5313
+50-54,Kakheti,Urban,Males,2502
+50-54,Kakheti,Urban,Females,2811
+50-54,Kakheti,Rural,Both sexes,18678
+50-54,Kakheti,Rural,Males,9032
+50-54,Kakheti,Rural,Females,9646
+50-54,Mtskheta-Mtianeti,Total,Both sexes,7000
+50-54,Mtskheta-Mtianeti,Total,Males,3641
+50-54,Mtskheta-Mtianeti,Total,Females,3359
+50-54,Mtskheta-Mtianeti,Urban,Both sexes,1555
+50-54,Mtskheta-Mtianeti,Urban,Males,770
+50-54,Mtskheta-Mtianeti,Urban,Females,785
+50-54,Mtskheta-Mtianeti,Rural,Both sexes,5445
+50-54,Mtskheta-Mtianeti,Rural,Males,2871
+50-54,Mtskheta-Mtianeti,Rural,Females,2574
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,2635
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,1375
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,1260
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,596
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,276
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,320
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,2039
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,1099
+50-54,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,940
+50-54,Samegrelo-Zemo Svaneti,Total,Both sexes,25705
+50-54,Samegrelo-Zemo Svaneti,Total,Males,12262
+50-54,Samegrelo-Zemo Svaneti,Total,Females,13443
+50-54,Samegrelo-Zemo Svaneti,Urban,Both sexes,9658
+50-54,Samegrelo-Zemo Svaneti,Urban,Males,4426
+50-54,Samegrelo-Zemo Svaneti,Urban,Females,5232
+50-54,Samegrelo-Zemo Svaneti,Rural,Both sexes,16047
+50-54,Samegrelo-Zemo Svaneti,Rural,Males,7836
+50-54,Samegrelo-Zemo Svaneti,Rural,Females,8211
+50-54,Samtskhe-Javakheti,Total,Both sexes,12417
+50-54,Samtskhe-Javakheti,Total,Males,5951
+50-54,Samtskhe-Javakheti,Total,Females,6466
+50-54,Samtskhe-Javakheti,Urban,Both sexes,4115
+50-54,Samtskhe-Javakheti,Urban,Males,1886
+50-54,Samtskhe-Javakheti,Urban,Females,2229
+50-54,Samtskhe-Javakheti,Rural,Both sexes,8302
+50-54,Samtskhe-Javakheti,Rural,Males,4065
+50-54,Samtskhe-Javakheti,Rural,Females,4237
+50-54,Kvemo Kartli,Total,Both sexes,30607
+50-54,Kvemo Kartli,Total,Males,14268
+50-54,Kvemo Kartli,Total,Females,16339
+50-54,Kvemo Kartli,Urban,Both sexes,12804
+50-54,Kvemo Kartli,Urban,Males,5828
+50-54,Kvemo Kartli,Urban,Females,6976
+50-54,Kvemo Kartli,Rural,Both sexes,17803
+50-54,Kvemo Kartli,Rural,Males,8440
+50-54,Kvemo Kartli,Rural,Females,9363
+50-54,Shida Kartli,Total,Both sexes,20118
+50-54,Shida Kartli,Total,Males,9777
+50-54,Shida Kartli,Total,Females,10341
+50-54,Shida Kartli,Urban,Both sexes,7761
+50-54,Shida Kartli,Urban,Males,3604
+50-54,Shida Kartli,Urban,Females,4157
+50-54,Shida Kartli,Rural,Both sexes,12357
+50-54,Shida Kartli,Rural,Males,6173
+50-54,Shida Kartli,Rural,Females,6184
+55-59,Georgia,Total,Both sexes,245391
+55-59,Georgia,Total,Males,111641
+55-59,Georgia,Total,Females,133750
+55-59,Georgia,Urban,Both sexes,133348
+55-59,Georgia,Urban,Males,57828
+55-59,Georgia,Urban,Females,75520
+55-59,Georgia,Rural,Both sexes,112043
+55-59,Georgia,Rural,Males,53813
+55-59,Georgia,Rural,Females,58230
+55-59,C. Tbilisi,Total,Both sexes,66381
+55-59,C. Tbilisi,Total,Males,28102
+55-59,C. Tbilisi,Total,Females,38279
+55-59,C. Tbilisi,Urban,Both sexes,64451
+55-59,C. Tbilisi,Urban,Males,27202
+55-59,C. Tbilisi,Urban,Females,37249
+55-59,C. Tbilisi,Rural,Both sexes,1930
+55-59,C. Tbilisi,Rural,Males,900
+55-59,C. Tbilisi,Rural,Females,1030
+55-59,Autonomous Republic of Adjara,Total,Both sexes,19088
+55-59,Autonomous Republic of Adjara,Total,Males,8789
+55-59,Autonomous Republic of Adjara,Total,Females,10299
+55-59,Autonomous Republic of Adjara,Urban,Both sexes,10788
+55-59,Autonomous Republic of Adjara,Urban,Males,4856
+55-59,Autonomous Republic of Adjara,Urban,Females,5932
+55-59,Autonomous Republic of Adjara,Rural,Both sexes,8300
+55-59,Autonomous Republic of Adjara,Rural,Males,3933
+55-59,Autonomous Republic of Adjara,Rural,Females,4367
+55-59,Guria,Total,Both sexes,8520
+55-59,Guria,Total,Males,3915
+55-59,Guria,Total,Females,4605
+55-59,Guria,Urban,Both sexes,2248
+55-59,Guria,Urban,Males,960
+55-59,Guria,Urban,Females,1288
+55-59,Guria,Rural,Both sexes,6272
+55-59,Guria,Rural,Males,2955
+55-59,Guria,Rural,Females,3317
+55-59,Imereti,Total,Both sexes,38290
+55-59,Imereti,Total,Males,18196
+55-59,Imereti,Total,Females,20094
+55-59,Imereti,Urban,Both sexes,17406
+55-59,Imereti,Urban,Males,7958
+55-59,Imereti,Urban,Females,9448
+55-59,Imereti,Rural,Both sexes,20884
+55-59,Imereti,Rural,Males,10238
+55-59,Imereti,Rural,Females,10646
+55-59,Kakheti,Total,Both sexes,23420
+55-59,Kakheti,Total,Males,11000
+55-59,Kakheti,Total,Females,12420
+55-59,Kakheti,Urban,Both sexes,5041
+55-59,Kakheti,Urban,Males,2213
+55-59,Kakheti,Urban,Females,2828
+55-59,Kakheti,Rural,Both sexes,18379
+55-59,Kakheti,Rural,Males,8787
+55-59,Kakheti,Rural,Females,9592
+55-59,Mtskheta-Mtianeti,Total,Both sexes,6139
+55-59,Mtskheta-Mtianeti,Total,Males,2992
+55-59,Mtskheta-Mtianeti,Total,Females,3147
+55-59,Mtskheta-Mtianeti,Urban,Both sexes,1330
+55-59,Mtskheta-Mtianeti,Urban,Males,607
+55-59,Mtskheta-Mtianeti,Urban,Females,723
+55-59,Mtskheta-Mtianeti,Rural,Both sexes,4809
+55-59,Mtskheta-Mtianeti,Rural,Males,2385
+55-59,Mtskheta-Mtianeti,Rural,Females,2424
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,2655
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,1293
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,1362
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,571
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,239
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,332
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,2084
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,1054
+55-59,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,1030
+55-59,Samegrelo-Zemo Svaneti,Total,Both sexes,24552
+55-59,Samegrelo-Zemo Svaneti,Total,Males,11238
+55-59,Samegrelo-Zemo Svaneti,Total,Females,13314
+55-59,Samegrelo-Zemo Svaneti,Urban,Both sexes,9392
+55-59,Samegrelo-Zemo Svaneti,Urban,Males,4045
+55-59,Samegrelo-Zemo Svaneti,Urban,Females,5347
+55-59,Samegrelo-Zemo Svaneti,Rural,Both sexes,15160
+55-59,Samegrelo-Zemo Svaneti,Rural,Males,7193
+55-59,Samegrelo-Zemo Svaneti,Rural,Females,7967
+55-59,Samtskhe-Javakheti,Total,Both sexes,11238
+55-59,Samtskhe-Javakheti,Total,Males,5210
+55-59,Samtskhe-Javakheti,Total,Females,6028
+55-59,Samtskhe-Javakheti,Urban,Both sexes,3901
+55-59,Samtskhe-Javakheti,Urban,Males,1726
+55-59,Samtskhe-Javakheti,Urban,Females,2175
+55-59,Samtskhe-Javakheti,Rural,Both sexes,7337
+55-59,Samtskhe-Javakheti,Rural,Males,3484
+55-59,Samtskhe-Javakheti,Rural,Females,3853
+55-59,Kvemo Kartli,Total,Both sexes,26903
+55-59,Kvemo Kartli,Total,Males,12254
+55-59,Kvemo Kartli,Total,Females,14649
+55-59,Kvemo Kartli,Urban,Both sexes,11288
+55-59,Kvemo Kartli,Urban,Males,4998
+55-59,Kvemo Kartli,Urban,Females,6290
+55-59,Kvemo Kartli,Rural,Both sexes,15615
+55-59,Kvemo Kartli,Rural,Males,7256
+55-59,Kvemo Kartli,Rural,Females,8359
+55-59,Shida Kartli,Total,Both sexes,18205
+55-59,Shida Kartli,Total,Males,8652
+55-59,Shida Kartli,Total,Females,9553
+55-59,Shida Kartli,Urban,Both sexes,6932
+55-59,Shida Kartli,Urban,Males,3024
+55-59,Shida Kartli,Urban,Females,3908
+55-59,Shida Kartli,Rural,Both sexes,11273
+55-59,Shida Kartli,Rural,Males,5628
+55-59,Shida Kartli,Rural,Females,5645
+60-64,Georgia,Total,Both sexes,211385
+60-64,Georgia,Total,Males,92412
+60-64,Georgia,Total,Females,118973
+60-64,Georgia,Urban,Both sexes,114908
+60-64,Georgia,Urban,Males,47738
+60-64,Georgia,Urban,Females,67170
+60-64,Georgia,Rural,Both sexes,96477
+60-64,Georgia,Rural,Males,44674
+60-64,Georgia,Rural,Females,51803
+60-64,C. Tbilisi,Total,Both sexes,56596
+60-64,C. Tbilisi,Total,Males,22931
+60-64,C. Tbilisi,Total,Females,33665
+60-64,C. Tbilisi,Urban,Both sexes,54968
+60-64,C. Tbilisi,Urban,Males,22175
+60-64,C. Tbilisi,Urban,Females,32793
+60-64,C. Tbilisi,Rural,Both sexes,1628
+60-64,C. Tbilisi,Rural,Males,756
+60-64,C. Tbilisi,Rural,Females,872
+60-64,Autonomous Republic of Adjara,Total,Both sexes,15687
+60-64,Autonomous Republic of Adjara,Total,Males,6911
+60-64,Autonomous Republic of Adjara,Total,Females,8776
+60-64,Autonomous Republic of Adjara,Urban,Both sexes,8934
+60-64,Autonomous Republic of Adjara,Urban,Males,3785
+60-64,Autonomous Republic of Adjara,Urban,Females,5149
+60-64,Autonomous Republic of Adjara,Rural,Both sexes,6753
+60-64,Autonomous Republic of Adjara,Rural,Males,3126
+60-64,Autonomous Republic of Adjara,Rural,Females,3627
+60-64,Guria,Total,Both sexes,7944
+60-64,Guria,Total,Males,3599
+60-64,Guria,Total,Females,4345
+60-64,Guria,Urban,Both sexes,2154
+60-64,Guria,Urban,Males,931
+60-64,Guria,Urban,Females,1223
+60-64,Guria,Rural,Both sexes,5790
+60-64,Guria,Rural,Males,2668
+60-64,Guria,Rural,Females,3122
+60-64,Imereti,Total,Both sexes,35446
+60-64,Imereti,Total,Males,15978
+60-64,Imereti,Total,Females,19468
+60-64,Imereti,Urban,Both sexes,15497
+60-64,Imereti,Urban,Males,6609
+60-64,Imereti,Urban,Females,8888
+60-64,Imereti,Rural,Both sexes,19949
+60-64,Imereti,Rural,Males,9369
+60-64,Imereti,Rural,Females,10580
+60-64,Kakheti,Total,Both sexes,20236
+60-64,Kakheti,Total,Males,9142
+60-64,Kakheti,Total,Females,11094
+60-64,Kakheti,Urban,Both sexes,4640
+60-64,Kakheti,Urban,Males,1971
+60-64,Kakheti,Urban,Females,2669
+60-64,Kakheti,Rural,Both sexes,15596
+60-64,Kakheti,Rural,Males,7171
+60-64,Kakheti,Rural,Females,8425
+60-64,Mtskheta-Mtianeti,Total,Both sexes,5497
+60-64,Mtskheta-Mtianeti,Total,Males,2547
+60-64,Mtskheta-Mtianeti,Total,Females,2950
+60-64,Mtskheta-Mtianeti,Urban,Both sexes,1289
+60-64,Mtskheta-Mtianeti,Urban,Males,580
+60-64,Mtskheta-Mtianeti,Urban,Females,709
+60-64,Mtskheta-Mtianeti,Rural,Both sexes,4208
+60-64,Mtskheta-Mtianeti,Rural,Males,1967
+60-64,Mtskheta-Mtianeti,Rural,Females,2241
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,2611
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,1182
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,1429
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,503
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,199
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,304
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,2108
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,983
+60-64,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,1125
+60-64,Samegrelo-Zemo Svaneti,Total,Both sexes,23006
+60-64,Samegrelo-Zemo Svaneti,Total,Males,10343
+60-64,Samegrelo-Zemo Svaneti,Total,Females,12663
+60-64,Samegrelo-Zemo Svaneti,Urban,Both sexes,9034
+60-64,Samegrelo-Zemo Svaneti,Urban,Males,3807
+60-64,Samegrelo-Zemo Svaneti,Urban,Females,5227
+60-64,Samegrelo-Zemo Svaneti,Rural,Both sexes,13972
+60-64,Samegrelo-Zemo Svaneti,Rural,Males,6536
+60-64,Samegrelo-Zemo Svaneti,Rural,Females,7436
+60-64,Samtskhe-Javakheti,Total,Both sexes,8569
+60-64,Samtskhe-Javakheti,Total,Males,3900
+60-64,Samtskhe-Javakheti,Total,Females,4669
+60-64,Samtskhe-Javakheti,Urban,Both sexes,3290
+60-64,Samtskhe-Javakheti,Urban,Males,1448
+60-64,Samtskhe-Javakheti,Urban,Females,1842
+60-64,Samtskhe-Javakheti,Rural,Both sexes,5279
+60-64,Samtskhe-Javakheti,Rural,Males,2452
+60-64,Samtskhe-Javakheti,Rural,Females,2827
+60-64,Kvemo Kartli,Total,Both sexes,20598
+60-64,Kvemo Kartli,Total,Males,9020
+60-64,Kvemo Kartli,Total,Females,11578
+60-64,Kvemo Kartli,Urban,Both sexes,8943
+60-64,Kvemo Kartli,Urban,Males,3789
+60-64,Kvemo Kartli,Urban,Females,5154
+60-64,Kvemo Kartli,Rural,Both sexes,11655
+60-64,Kvemo Kartli,Rural,Males,5231
+60-64,Kvemo Kartli,Rural,Females,6424
+60-64,Shida Kartli,Total,Both sexes,15195
+60-64,Shida Kartli,Total,Males,6859
+60-64,Shida Kartli,Total,Females,8336
+60-64,Shida Kartli,Urban,Both sexes,5656
+60-64,Shida Kartli,Urban,Males,2444
+60-64,Shida Kartli,Urban,Females,3212
+60-64,Shida Kartli,Rural,Both sexes,9539
+60-64,Shida Kartli,Rural,Males,4415
+60-64,Shida Kartli,Rural,Females,5124
+65-69,Georgia,Total,Both sexes,155702
+65-69,Georgia,Total,Males,64889
+65-69,Georgia,Total,Females,90813
+65-69,Georgia,Urban,Both sexes,84433
+65-69,Georgia,Urban,Males,33489
+65-69,Georgia,Urban,Females,50944
+65-69,Georgia,Rural,Both sexes,71269
+65-69,Georgia,Rural,Males,31400
+65-69,Georgia,Rural,Females,39869
+65-69,C. Tbilisi,Total,Both sexes,43693
+65-69,C. Tbilisi,Total,Males,16703
+65-69,C. Tbilisi,Total,Females,26990
+65-69,C. Tbilisi,Urban,Both sexes,42484
+65-69,C. Tbilisi,Urban,Males,16175
+65-69,C. Tbilisi,Urban,Females,26309
+65-69,C. Tbilisi,Rural,Both sexes,1209
+65-69,C. Tbilisi,Rural,Males,528
+65-69,C. Tbilisi,Rural,Females,681
+65-69,Autonomous Republic of Adjara,Total,Both sexes,11862
+65-69,Autonomous Republic of Adjara,Total,Males,5006
+65-69,Autonomous Republic of Adjara,Total,Females,6856
+65-69,Autonomous Republic of Adjara,Urban,Both sexes,6324
+65-69,Autonomous Republic of Adjara,Urban,Males,2608
+65-69,Autonomous Republic of Adjara,Urban,Females,3716
+65-69,Autonomous Republic of Adjara,Rural,Both sexes,5538
+65-69,Autonomous Republic of Adjara,Rural,Males,2398
+65-69,Autonomous Republic of Adjara,Rural,Females,3140
+65-69,Guria,Total,Both sexes,5754
+65-69,Guria,Total,Males,2520
+65-69,Guria,Total,Females,3234
+65-69,Guria,Urban,Both sexes,1531
+65-69,Guria,Urban,Males,647
+65-69,Guria,Urban,Females,884
+65-69,Guria,Rural,Both sexes,4223
+65-69,Guria,Rural,Males,1873
+65-69,Guria,Rural,Females,2350
+65-69,Imereti,Total,Both sexes,25070
+65-69,Imereti,Total,Males,10842
+65-69,Imereti,Total,Females,14228
+65-69,Imereti,Urban,Both sexes,10852
+65-69,Imereti,Urban,Males,4426
+65-69,Imereti,Urban,Females,6426
+65-69,Imereti,Rural,Both sexes,14218
+65-69,Imereti,Rural,Males,6416
+65-69,Imereti,Rural,Females,7802
+65-69,Kakheti,Total,Both sexes,16210
+65-69,Kakheti,Total,Males,7033
+65-69,Kakheti,Total,Females,9177
+65-69,Kakheti,Urban,Both sexes,3686
+65-69,Kakheti,Urban,Males,1495
+65-69,Kakheti,Urban,Females,2191
+65-69,Kakheti,Rural,Both sexes,12524
+65-69,Kakheti,Rural,Males,5538
+65-69,Kakheti,Rural,Females,6986
+65-69,Mtskheta-Mtianeti,Total,Both sexes,4135
+65-69,Mtskheta-Mtianeti,Total,Males,1810
+65-69,Mtskheta-Mtianeti,Total,Females,2325
+65-69,Mtskheta-Mtianeti,Urban,Both sexes,964
+65-69,Mtskheta-Mtianeti,Urban,Males,416
+65-69,Mtskheta-Mtianeti,Urban,Females,548
+65-69,Mtskheta-Mtianeti,Rural,Both sexes,3171
+65-69,Mtskheta-Mtianeti,Rural,Males,1394
+65-69,Mtskheta-Mtianeti,Rural,Females,1777
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,2073
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,857
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,1216
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,391
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,156
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,235
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1682
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,701
+65-69,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,981
+65-69,Samegrelo-Zemo Svaneti,Total,Both sexes,16346
+65-69,Samegrelo-Zemo Svaneti,Total,Males,7034
+65-69,Samegrelo-Zemo Svaneti,Total,Females,9312
+65-69,Samegrelo-Zemo Svaneti,Urban,Both sexes,6431
+65-69,Samegrelo-Zemo Svaneti,Urban,Males,2659
+65-69,Samegrelo-Zemo Svaneti,Urban,Females,3772
+65-69,Samegrelo-Zemo Svaneti,Rural,Both sexes,9915
+65-69,Samegrelo-Zemo Svaneti,Rural,Males,4375
+65-69,Samegrelo-Zemo Svaneti,Rural,Females,5540
+65-69,Samtskhe-Javakheti,Total,Both sexes,5617
+65-69,Samtskhe-Javakheti,Total,Males,2487
+65-69,Samtskhe-Javakheti,Total,Females,3130
+65-69,Samtskhe-Javakheti,Urban,Both sexes,2071
+65-69,Samtskhe-Javakheti,Urban,Males,913
+65-69,Samtskhe-Javakheti,Urban,Females,1158
+65-69,Samtskhe-Javakheti,Rural,Both sexes,3546
+65-69,Samtskhe-Javakheti,Rural,Males,1574
+65-69,Samtskhe-Javakheti,Rural,Females,1972
+65-69,Kvemo Kartli,Total,Both sexes,13867
+65-69,Kvemo Kartli,Total,Males,5868
+65-69,Kvemo Kartli,Total,Females,7999
+65-69,Kvemo Kartli,Urban,Both sexes,5665
+65-69,Kvemo Kartli,Urban,Males,2377
+65-69,Kvemo Kartli,Urban,Females,3288
+65-69,Kvemo Kartli,Rural,Both sexes,8202
+65-69,Kvemo Kartli,Rural,Males,3491
+65-69,Kvemo Kartli,Rural,Females,4711
+65-69,Shida Kartli,Total,Both sexes,11075
+65-69,Shida Kartli,Total,Males,4729
+65-69,Shida Kartli,Total,Females,6346
+65-69,Shida Kartli,Urban,Both sexes,4034
+65-69,Shida Kartli,Urban,Males,1617
+65-69,Shida Kartli,Urban,Females,2417
+65-69,Shida Kartli,Rural,Both sexes,7041
+65-69,Shida Kartli,Rural,Males,3112
+65-69,Shida Kartli,Rural,Females,3929
+70-74,Georgia,Total,Both sexes,123605
+70-74,Georgia,Total,Males,48483
+70-74,Georgia,Total,Females,75122
+70-74,Georgia,Urban,Both sexes,61257
+70-74,Georgia,Urban,Males,22399
+70-74,Georgia,Urban,Females,38858
+70-74,Georgia,Rural,Both sexes,62348
+70-74,Georgia,Rural,Males,26084
+70-74,Georgia,Rural,Females,36264
+70-74,C. Tbilisi,Total,Both sexes,30670
+70-74,C. Tbilisi,Total,Males,10999
+70-74,C. Tbilisi,Total,Females,19671
+70-74,C. Tbilisi,Urban,Both sexes,29776
+70-74,C. Tbilisi,Urban,Males,10641
+70-74,C. Tbilisi,Urban,Females,19135
+70-74,C. Tbilisi,Rural,Both sexes,894
+70-74,C. Tbilisi,Rural,Males,358
+70-74,C. Tbilisi,Rural,Females,536
+70-74,Autonomous Republic of Adjara,Total,Both sexes,9217
+70-74,Autonomous Republic of Adjara,Total,Males,3822
+70-74,Autonomous Republic of Adjara,Total,Females,5395
+70-74,Autonomous Republic of Adjara,Urban,Both sexes,4442
+70-74,Autonomous Republic of Adjara,Urban,Males,1752
+70-74,Autonomous Republic of Adjara,Urban,Females,2690
+70-74,Autonomous Republic of Adjara,Rural,Both sexes,4775
+70-74,Autonomous Republic of Adjara,Rural,Males,2070
+70-74,Autonomous Republic of Adjara,Rural,Females,2705
+70-74,Guria,Total,Both sexes,4989
+70-74,Guria,Total,Males,1976
+70-74,Guria,Total,Females,3013
+70-74,Guria,Urban,Both sexes,1256
+70-74,Guria,Urban,Males,455
+70-74,Guria,Urban,Females,801
+70-74,Guria,Rural,Both sexes,3733
+70-74,Guria,Rural,Males,1521
+70-74,Guria,Rural,Females,2212
+70-74,Imereti,Total,Both sexes,21928
+70-74,Imereti,Total,Males,8772
+70-74,Imereti,Total,Females,13156
+70-74,Imereti,Urban,Both sexes,8602
+70-74,Imereti,Urban,Males,3105
+70-74,Imereti,Urban,Females,5497
+70-74,Imereti,Rural,Both sexes,13326
+70-74,Imereti,Rural,Males,5667
+70-74,Imereti,Rural,Females,7659
+70-74,Kakheti,Total,Both sexes,11974
+70-74,Kakheti,Total,Males,4869
+70-74,Kakheti,Total,Females,7105
+70-74,Kakheti,Urban,Both sexes,2632
+70-74,Kakheti,Urban,Males,963
+70-74,Kakheti,Urban,Females,1669
+70-74,Kakheti,Rural,Both sexes,9342
+70-74,Kakheti,Rural,Males,3906
+70-74,Kakheti,Rural,Females,5436
+70-74,Mtskheta-Mtianeti,Total,Both sexes,3910
+70-74,Mtskheta-Mtianeti,Total,Males,1615
+70-74,Mtskheta-Mtianeti,Total,Females,2295
+70-74,Mtskheta-Mtianeti,Urban,Both sexes,821
+70-74,Mtskheta-Mtianeti,Urban,Males,298
+70-74,Mtskheta-Mtianeti,Urban,Females,523
+70-74,Mtskheta-Mtianeti,Rural,Both sexes,3089
+70-74,Mtskheta-Mtianeti,Rural,Males,1317
+70-74,Mtskheta-Mtianeti,Rural,Females,1772
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,2143
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,863
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,1280
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,297
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,109
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,188
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1846
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,754
+70-74,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,1092
+70-74,Samegrelo-Zemo Svaneti,Total,Both sexes,13834
+70-74,Samegrelo-Zemo Svaneti,Total,Males,5464
+70-74,Samegrelo-Zemo Svaneti,Total,Females,8370
+70-74,Samegrelo-Zemo Svaneti,Urban,Both sexes,4904
+70-74,Samegrelo-Zemo Svaneti,Urban,Males,1854
+70-74,Samegrelo-Zemo Svaneti,Urban,Females,3050
+70-74,Samegrelo-Zemo Svaneti,Rural,Both sexes,8930
+70-74,Samegrelo-Zemo Svaneti,Rural,Males,3610
+70-74,Samegrelo-Zemo Svaneti,Rural,Females,5320
+70-74,Samtskhe-Javakheti,Total,Both sexes,4824
+70-74,Samtskhe-Javakheti,Total,Males,1928
+70-74,Samtskhe-Javakheti,Total,Females,2896
+70-74,Samtskhe-Javakheti,Urban,Both sexes,1566
+70-74,Samtskhe-Javakheti,Urban,Males,560
+70-74,Samtskhe-Javakheti,Urban,Females,1006
+70-74,Samtskhe-Javakheti,Rural,Both sexes,3258
+70-74,Samtskhe-Javakheti,Rural,Males,1368
+70-74,Samtskhe-Javakheti,Rural,Females,1890
+70-74,Kvemo Kartli,Total,Both sexes,10805
+70-74,Kvemo Kartli,Total,Males,4428
+70-74,Kvemo Kartli,Total,Females,6377
+70-74,Kvemo Kartli,Urban,Both sexes,3978
+70-74,Kvemo Kartli,Urban,Males,1570
+70-74,Kvemo Kartli,Urban,Females,2408
+70-74,Kvemo Kartli,Rural,Both sexes,6827
+70-74,Kvemo Kartli,Rural,Males,2858
+70-74,Kvemo Kartli,Rural,Females,3969
+70-74,Shida Kartli,Total,Both sexes,9311
+70-74,Shida Kartli,Total,Males,3747
+70-74,Shida Kartli,Total,Females,5564
+70-74,Shida Kartli,Urban,Both sexes,2983
+70-74,Shida Kartli,Urban,Males,1092
+70-74,Shida Kartli,Urban,Females,1891
+70-74,Shida Kartli,Rural,Both sexes,6328
+70-74,Shida Kartli,Rural,Males,2655
+70-74,Shida Kartli,Rural,Females,3673
+75-79,Georgia,Total,Both sexes,135764
+75-79,Georgia,Total,Males,49895
+75-79,Georgia,Total,Females,85869
+75-79,Georgia,Urban,Both sexes,64993
+75-79,Georgia,Urban,Males,21828
+75-79,Georgia,Urban,Females,43165
+75-79,Georgia,Rural,Both sexes,70771
+75-79,Georgia,Rural,Males,28067
+75-79,Georgia,Rural,Females,42704
+75-79,C. Tbilisi,Total,Both sexes,32879
+75-79,C. Tbilisi,Total,Males,10773
+75-79,C. Tbilisi,Total,Females,22106
+75-79,C. Tbilisi,Urban,Both sexes,31956
+75-79,C. Tbilisi,Urban,Males,10408
+75-79,C. Tbilisi,Urban,Females,21548
+75-79,C. Tbilisi,Rural,Both sexes,923
+75-79,C. Tbilisi,Rural,Males,365
+75-79,C. Tbilisi,Rural,Females,558
+75-79,Autonomous Republic of Adjara,Total,Both sexes,8729
+75-79,Autonomous Republic of Adjara,Total,Males,3363
+75-79,Autonomous Republic of Adjara,Total,Females,5366
+75-79,Autonomous Republic of Adjara,Urban,Both sexes,4129
+75-79,Autonomous Republic of Adjara,Urban,Males,1460
+75-79,Autonomous Republic of Adjara,Urban,Females,2669
+75-79,Autonomous Republic of Adjara,Rural,Both sexes,4600
+75-79,Autonomous Republic of Adjara,Rural,Males,1903
+75-79,Autonomous Republic of Adjara,Rural,Females,2697
+75-79,Guria,Total,Both sexes,5659
+75-79,Guria,Total,Males,2091
+75-79,Guria,Total,Females,3568
+75-79,Guria,Urban,Both sexes,1342
+75-79,Guria,Urban,Males,469
+75-79,Guria,Urban,Females,873
+75-79,Guria,Rural,Both sexes,4317
+75-79,Guria,Rural,Males,1622
+75-79,Guria,Rural,Females,2695
+75-79,Imereti,Total,Both sexes,24797
+75-79,Imereti,Total,Males,9452
+75-79,Imereti,Total,Females,15345
+75-79,Imereti,Urban,Both sexes,9301
+75-79,Imereti,Urban,Males,3156
+75-79,Imereti,Urban,Females,6145
+75-79,Imereti,Rural,Both sexes,15496
+75-79,Imereti,Rural,Males,6296
+75-79,Imereti,Rural,Females,9200
+75-79,Kakheti,Total,Both sexes,14417
+75-79,Kakheti,Total,Males,5530
+75-79,Kakheti,Total,Females,8887
+75-79,Kakheti,Urban,Both sexes,2947
+75-79,Kakheti,Urban,Males,1005
+75-79,Kakheti,Urban,Females,1942
+75-79,Kakheti,Rural,Both sexes,11470
+75-79,Kakheti,Rural,Males,4525
+75-79,Kakheti,Rural,Females,6945
+75-79,Mtskheta-Mtianeti,Total,Both sexes,4246
+75-79,Mtskheta-Mtianeti,Total,Males,1655
+75-79,Mtskheta-Mtianeti,Total,Females,2591
+75-79,Mtskheta-Mtianeti,Urban,Both sexes,873
+75-79,Mtskheta-Mtianeti,Urban,Males,323
+75-79,Mtskheta-Mtianeti,Urban,Females,550
+75-79,Mtskheta-Mtianeti,Rural,Both sexes,3373
+75-79,Mtskheta-Mtianeti,Rural,Males,1332
+75-79,Mtskheta-Mtianeti,Rural,Females,2041
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,2418
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,929
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,1489
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,329
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,112
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,217
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,2089
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,817
+75-79,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,1272
+75-79,Samegrelo-Zemo Svaneti,Total,Both sexes,13838
+75-79,Samegrelo-Zemo Svaneti,Total,Males,4912
+75-79,Samegrelo-Zemo Svaneti,Total,Females,8926
+75-79,Samegrelo-Zemo Svaneti,Urban,Both sexes,4817
+75-79,Samegrelo-Zemo Svaneti,Urban,Males,1616
+75-79,Samegrelo-Zemo Svaneti,Urban,Females,3201
+75-79,Samegrelo-Zemo Svaneti,Rural,Both sexes,9021
+75-79,Samegrelo-Zemo Svaneti,Rural,Males,3296
+75-79,Samegrelo-Zemo Svaneti,Rural,Females,5725
+75-79,Samtskhe-Javakheti,Total,Both sexes,6127
+75-79,Samtskhe-Javakheti,Total,Males,2369
+75-79,Samtskhe-Javakheti,Total,Females,3758
+75-79,Samtskhe-Javakheti,Urban,Both sexes,1800
+75-79,Samtskhe-Javakheti,Urban,Males,668
+75-79,Samtskhe-Javakheti,Urban,Females,1132
+75-79,Samtskhe-Javakheti,Rural,Both sexes,4327
+75-79,Samtskhe-Javakheti,Rural,Males,1701
+75-79,Samtskhe-Javakheti,Rural,Females,2626
+75-79,Kvemo Kartli,Total,Both sexes,12240
+75-79,Kvemo Kartli,Total,Males,4731
+75-79,Kvemo Kartli,Total,Females,7509
+75-79,Kvemo Kartli,Urban,Both sexes,4136
+75-79,Kvemo Kartli,Urban,Males,1429
+75-79,Kvemo Kartli,Urban,Females,2707
+75-79,Kvemo Kartli,Rural,Both sexes,8104
+75-79,Kvemo Kartli,Rural,Males,3302
+75-79,Kvemo Kartli,Rural,Females,4802
+75-79,Shida Kartli,Total,Both sexes,10414
+75-79,Shida Kartli,Total,Males,4090
+75-79,Shida Kartli,Total,Females,6324
+75-79,Shida Kartli,Urban,Both sexes,3363
+75-79,Shida Kartli,Urban,Males,1182
+75-79,Shida Kartli,Urban,Females,2181
+75-79,Shida Kartli,Rural,Both sexes,7051
+75-79,Shida Kartli,Rural,Males,2908
+75-79,Shida Kartli,Rural,Females,4143
+80-84,Georgia,Total,Both sexes,71675
+80-84,Georgia,Total,Males,25100
+80-84,Georgia,Total,Females,46575
+80-84,Georgia,Urban,Both sexes,32119
+80-84,Georgia,Urban,Males,10106
+80-84,Georgia,Urban,Females,22013
+80-84,Georgia,Rural,Both sexes,39556
+80-84,Georgia,Rural,Males,14994
+80-84,Georgia,Rural,Females,24562
+80-84,C. Tbilisi,Total,Both sexes,15612
+80-84,C. Tbilisi,Total,Males,4670
+80-84,C. Tbilisi,Total,Females,10942
+80-84,C. Tbilisi,Urban,Both sexes,15154
+80-84,C. Tbilisi,Urban,Males,4511
+80-84,C. Tbilisi,Urban,Females,10643
+80-84,C. Tbilisi,Rural,Both sexes,458
+80-84,C. Tbilisi,Rural,Males,159
+80-84,C. Tbilisi,Rural,Females,299
+80-84,Autonomous Republic of Adjara,Total,Both sexes,4322
+80-84,Autonomous Republic of Adjara,Total,Males,1608
+80-84,Autonomous Republic of Adjara,Total,Females,2714
+80-84,Autonomous Republic of Adjara,Urban,Both sexes,1870
+80-84,Autonomous Republic of Adjara,Urban,Males,619
+80-84,Autonomous Republic of Adjara,Urban,Females,1251
+80-84,Autonomous Republic of Adjara,Rural,Both sexes,2452
+80-84,Autonomous Republic of Adjara,Rural,Males,989
+80-84,Autonomous Republic of Adjara,Rural,Females,1463
+80-84,Guria,Total,Both sexes,2989
+80-84,Guria,Total,Males,1035
+80-84,Guria,Total,Females,1954
+80-84,Guria,Urban,Both sexes,677
+80-84,Guria,Urban,Males,212
+80-84,Guria,Urban,Females,465
+80-84,Guria,Rural,Both sexes,2312
+80-84,Guria,Rural,Males,823
+80-84,Guria,Rural,Females,1489
+80-84,Imereti,Total,Both sexes,13553
+80-84,Imereti,Total,Males,4864
+80-84,Imereti,Total,Females,8689
+80-84,Imereti,Urban,Both sexes,4877
+80-84,Imereti,Urban,Males,1579
+80-84,Imereti,Urban,Females,3298
+80-84,Imereti,Rural,Both sexes,8676
+80-84,Imereti,Rural,Males,3285
+80-84,Imereti,Rural,Females,5391
+80-84,Kakheti,Total,Both sexes,7974
+80-84,Kakheti,Total,Males,3061
+80-84,Kakheti,Total,Females,4913
+80-84,Kakheti,Urban,Both sexes,1568
+80-84,Kakheti,Urban,Males,577
+80-84,Kakheti,Urban,Females,991
+80-84,Kakheti,Rural,Both sexes,6406
+80-84,Kakheti,Rural,Males,2484
+80-84,Kakheti,Rural,Females,3922
+80-84,Mtskheta-Mtianeti,Total,Both sexes,2350
+80-84,Mtskheta-Mtianeti,Total,Males,865
+80-84,Mtskheta-Mtianeti,Total,Females,1485
+80-84,Mtskheta-Mtianeti,Urban,Both sexes,467
+80-84,Mtskheta-Mtianeti,Urban,Males,155
+80-84,Mtskheta-Mtianeti,Urban,Females,312
+80-84,Mtskheta-Mtianeti,Rural,Both sexes,1883
+80-84,Mtskheta-Mtianeti,Rural,Males,710
+80-84,Mtskheta-Mtianeti,Rural,Females,1173
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,1533
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,623
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,910
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,216
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,85
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,131
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,1317
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,538
+80-84,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,779
+80-84,Samegrelo-Zemo Svaneti,Total,Both sexes,7368
+80-84,Samegrelo-Zemo Svaneti,Total,Males,2380
+80-84,Samegrelo-Zemo Svaneti,Total,Females,4988
+80-84,Samegrelo-Zemo Svaneti,Urban,Both sexes,2439
+80-84,Samegrelo-Zemo Svaneti,Urban,Males,737
+80-84,Samegrelo-Zemo Svaneti,Urban,Females,1702
+80-84,Samegrelo-Zemo Svaneti,Rural,Both sexes,4929
+80-84,Samegrelo-Zemo Svaneti,Rural,Males,1643
+80-84,Samegrelo-Zemo Svaneti,Rural,Females,3286
+80-84,Samtskhe-Javakheti,Total,Both sexes,3761
+80-84,Samtskhe-Javakheti,Total,Males,1438
+80-84,Samtskhe-Javakheti,Total,Females,2323
+80-84,Samtskhe-Javakheti,Urban,Both sexes,1032
+80-84,Samtskhe-Javakheti,Urban,Males,378
+80-84,Samtskhe-Javakheti,Urban,Females,654
+80-84,Samtskhe-Javakheti,Rural,Both sexes,2729
+80-84,Samtskhe-Javakheti,Rural,Males,1060
+80-84,Samtskhe-Javakheti,Rural,Females,1669
+80-84,Kvemo Kartli,Total,Both sexes,6788
+80-84,Kvemo Kartli,Total,Males,2511
+80-84,Kvemo Kartli,Total,Females,4277
+80-84,Kvemo Kartli,Urban,Both sexes,2131
+80-84,Kvemo Kartli,Urban,Males,684
+80-84,Kvemo Kartli,Urban,Females,1447
+80-84,Kvemo Kartli,Rural,Both sexes,4657
+80-84,Kvemo Kartli,Rural,Males,1827
+80-84,Kvemo Kartli,Rural,Females,2830
+80-84,Shida Kartli,Total,Both sexes,5425
+80-84,Shida Kartli,Total,Males,2045
+80-84,Shida Kartli,Total,Females,3380
+80-84,Shida Kartli,Urban,Both sexes,1688
+80-84,Shida Kartli,Urban,Males,569
+80-84,Shida Kartli,Urban,Females,1119
+80-84,Shida Kartli,Rural,Both sexes,3737
+80-84,Shida Kartli,Rural,Males,1476
+80-84,Shida Kartli,Rural,Females,2261
+85 and over,Georgia,Total,Both sexes,43461
+85 and over,Georgia,Total,Males,11963
+85 and over,Georgia,Total,Females,31498
+85 and over,Georgia,Urban,Both sexes,19969
+85 and over,Georgia,Urban,Males,4942
+85 and over,Georgia,Urban,Females,15027
+85 and over,Georgia,Rural,Both sexes,23492
+85 and over,Georgia,Rural,Males,7021
+85 and over,Georgia,Rural,Females,16471
+85 and over,C. Tbilisi,Total,Both sexes,9990
+85 and over,C. Tbilisi,Total,Males,2356
+85 and over,C. Tbilisi,Total,Females,7634
+85 and over,C. Tbilisi,Urban,Both sexes,9750
+85 and over,C. Tbilisi,Urban,Males,2289
+85 and over,C. Tbilisi,Urban,Females,7461
+85 and over,C. Tbilisi,Rural,Both sexes,240
+85 and over,C. Tbilisi,Rural,Males,67
+85 and over,C. Tbilisi,Rural,Females,173
+85 and over,Autonomous Republic of Adjara,Total,Both sexes,2466
+85 and over,Autonomous Republic of Adjara,Total,Males,689
+85 and over,Autonomous Republic of Adjara,Total,Females,1777
+85 and over,Autonomous Republic of Adjara,Urban,Both sexes,1139
+85 and over,Autonomous Republic of Adjara,Urban,Males,277
+85 and over,Autonomous Republic of Adjara,Urban,Females,862
+85 and over,Autonomous Republic of Adjara,Rural,Both sexes,1327
+85 and over,Autonomous Republic of Adjara,Rural,Males,412
+85 and over,Autonomous Republic of Adjara,Rural,Females,915
+85 and over,Guria,Total,Both sexes,1865
+85 and over,Guria,Total,Males,476
+85 and over,Guria,Total,Females,1389
+85 and over,Guria,Urban,Both sexes,453
+85 and over,Guria,Urban,Males,103
+85 and over,Guria,Urban,Females,350
+85 and over,Guria,Rural,Both sexes,1412
+85 and over,Guria,Rural,Males,373
+85 and over,Guria,Rural,Females,1039
+85 and over,Imereti,Total,Both sexes,8182
+85 and over,Imereti,Total,Males,2312
+85 and over,Imereti,Total,Females,5870
+85 and over,Imereti,Urban,Both sexes,2815
+85 and over,Imereti,Urban,Males,723
+85 and over,Imereti,Urban,Females,2092
+85 and over,Imereti,Rural,Both sexes,5367
+85 and over,Imereti,Rural,Males,1589
+85 and over,Imereti,Rural,Females,3778
+85 and over,Kakheti,Total,Both sexes,4908
+85 and over,Kakheti,Total,Males,1508
+85 and over,Kakheti,Total,Females,3400
+85 and over,Kakheti,Urban,Both sexes,991
+85 and over,Kakheti,Urban,Males,260
+85 and over,Kakheti,Urban,Females,731
+85 and over,Kakheti,Rural,Both sexes,3917
+85 and over,Kakheti,Rural,Males,1248
+85 and over,Kakheti,Rural,Females,2669
+85 and over,Mtskheta-Mtianeti,Total,Both sexes,1347
+85 and over,Mtskheta-Mtianeti,Total,Males,393
+85 and over,Mtskheta-Mtianeti,Total,Females,954
+85 and over,Mtskheta-Mtianeti,Urban,Both sexes,305
+85 and over,Mtskheta-Mtianeti,Urban,Males,95
+85 and over,Mtskheta-Mtianeti,Urban,Females,210
+85 and over,Mtskheta-Mtianeti,Rural,Both sexes,1042
+85 and over,Mtskheta-Mtianeti,Rural,Males,298
+85 and over,Mtskheta-Mtianeti,Rural,Females,744
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Total,Both sexes,919
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Total,Males,295
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Total,Females,624
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Urban,Both sexes,129
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Urban,Males,34
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Urban,Females,95
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Rural,Both sexes,790
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Rural,Males,261
+85 and over,Racha-Lechkhumi and Kvemo Svaneti,Rural,Females,529
+85 and over,Samegrelo-Zemo Svaneti,Total,Both sexes,4940
+85 and over,Samegrelo-Zemo Svaneti,Total,Males,1204
+85 and over,Samegrelo-Zemo Svaneti,Total,Females,3736
+85 and over,Samegrelo-Zemo Svaneti,Urban,Both sexes,1541
+85 and over,Samegrelo-Zemo Svaneti,Urban,Males,338
+85 and over,Samegrelo-Zemo Svaneti,Urban,Females,1203
+85 and over,Samegrelo-Zemo Svaneti,Rural,Both sexes,3399
+85 and over,Samegrelo-Zemo Svaneti,Rural,Males,866
+85 and over,Samegrelo-Zemo Svaneti,Rural,Females,2533
+85 and over,Samtskhe-Javakheti,Total,Both sexes,2074
+85 and over,Samtskhe-Javakheti,Total,Males,682
+85 and over,Samtskhe-Javakheti,Total,Females,1392
+85 and over,Samtskhe-Javakheti,Urban,Both sexes,647
+85 and over,Samtskhe-Javakheti,Urban,Males,192
+85 and over,Samtskhe-Javakheti,Urban,Females,455
+85 and over,Samtskhe-Javakheti,Rural,Both sexes,1427
+85 and over,Samtskhe-Javakheti,Rural,Males,490
+85 and over,Samtskhe-Javakheti,Rural,Females,937
+85 and over,Kvemo Kartli,Total,Both sexes,3754
+85 and over,Kvemo Kartli,Total,Males,1166
+85 and over,Kvemo Kartli,Total,Females,2588
+85 and over,Kvemo Kartli,Urban,Both sexes,1255
+85 and over,Kvemo Kartli,Urban,Males,371
+85 and over,Kvemo Kartli,Urban,Females,884
+85 and over,Kvemo Kartli,Rural,Both sexes,2499
+85 and over,Kvemo Kartli,Rural,Males,795
+85 and over,Kvemo Kartli,Rural,Females,1704
+85 and over,Shida Kartli,Total,Both sexes,3016
+85 and over,Shida Kartli,Total,Males,882
+85 and over,Shida Kartli,Total,Females,2134
+85 and over,Shida Kartli,Urban,Both sexes,944
+85 and over,Shida Kartli,Urban,Males,260
+85 and over,Shida Kartli,Urban,Females,684
+85 and over,Shida Kartli,Rural,Both sexes,2072
+85 and over,Shida Kartli,Rural,Males,622
+85 and over,Shida Kartli,Rural,Females,1450

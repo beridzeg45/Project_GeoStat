@@ -1,0 +1,301 @@
+types of crime,years,value
+Total number of convicts,2001,8897
+Total number of convicts,2002,8579
+Total number of convicts,2003,8110
+Total number of convicts,2004,9071
+Total number of convicts,2005,9168
+Total number of convicts,2006,16911
+Total number of convicts,2007,21170
+Total number of convicts,2008,20804
+Total number of convicts,2009,18354
+Total number of convicts,2010,19940
+Total number of convicts,2011,18153
+Total number of convicts,2012,10922
+Total number of convicts,2013,15166
+Total number of convicts,2014,16776
+Total number of convicts,2015,15139
+Total number of convicts,2016,15640
+Total number of convicts,2017,14517
+Total number of convicts,2018,15846
+Total number of convicts,2019,16748
+Total number of convicts,2020,12980
+Total number of convicts,2021,15412
+Total number of convicts,2022,18850
+Total number of convicts,2023,18547
+Total number of convicts,2024,16961
+Total number of convicts,2025,22767
+Intentional murder,2001,150
+Intentional murder,2002,136
+Intentional murder,2003,90
+Intentional murder,2004,122
+Intentional murder,2005,146
+Intentional murder,2006,243
+Intentional murder,2007,297
+Intentional murder,2008,321
+Intentional murder,2009,254
+Intentional murder,2010,286
+Intentional murder,2011,254
+Intentional murder,2012,207
+Intentional murder,2013,159
+Intentional murder,2014,123
+Intentional murder,2015,110
+Intentional murder,2016,120
+Intentional murder,2017,113
+Intentional murder,2018,64
+Intentional murder,2019,64
+Intentional murder,2020,81
+Intentional murder,2021,81
+Intentional murder,2022,81
+Intentional murder,2023,68
+Intentional murder,2024,66
+Intentional murder,2025,53
+Aggravated murder,2001,77
+Aggravated murder,2002,117
+Aggravated murder,2003,87
+Aggravated murder,2004,66
+Aggravated murder,2005,46
+Aggravated murder,2006,241
+Aggravated murder,2007,268
+Aggravated murder,2008,176
+Aggravated murder,2009,115
+Aggravated murder,2010,117
+Aggravated murder,2011,99
+Aggravated murder,2012,32
+Aggravated murder,2013,31
+Aggravated murder,2014,37
+Aggravated murder,2015,25
+Aggravated murder,2016,31
+Aggravated murder,2017,47
+Aggravated murder,2018,31
+Aggravated murder,2019,46
+Aggravated murder,2020,50
+Aggravated murder,2021,57
+Aggravated murder,2022,55
+Aggravated murder,2023,59
+Aggravated murder,2024,68
+Aggravated murder,2025,56
+Infliction of intentional injury,2001,106
+Infliction of intentional injury,2002,97
+Infliction of intentional injury,2003,106
+Infliction of intentional injury,2004,117
+Infliction of intentional injury,2005,110
+Infliction of intentional injury,2006,170
+Infliction of intentional injury,2007,124
+Infliction of intentional injury,2008,173
+Infliction of intentional injury,2009,116
+Infliction of intentional injury,2010,159
+Infliction of intentional injury,2011,105
+Infliction of intentional injury,2012,77
+Infliction of intentional injury,2013,117
+Infliction of intentional injury,2014,185
+Infliction of intentional injury,2015,129
+Infliction of intentional injury,2016,126
+Infliction of intentional injury,2017,127
+Infliction of intentional injury,2018,112
+Infliction of intentional injury,2019,90
+Infliction of intentional injury,2020,80
+Infliction of intentional injury,2021,103
+Infliction of intentional injury,2022,153
+Infliction of intentional injury,2023,128
+Infliction of intentional injury,2024,108
+Infliction of intentional injury,2025,158
+Rape,2001,29
+Rape,2002,27
+Rape,2003,27
+Rape,2004,33
+Rape,2005,25
+Rape,2006,74
+Rape,2007,65
+Rape,2008,81
+Rape,2009,40
+Rape,2010,45
+Rape,2011,26
+Rape,2012,34
+Rape,2013,21
+Rape,2014,14
+Rape,2015,11
+Rape,2016,13
+Rape,2017,5
+Rape,2018,8
+Rape,2019,24
+Rape,2020,25
+Rape,2021,34
+Rape,2022,34
+Rape,2023,46
+Rape,2024,37
+Rape,2025,45
+Larceny,2001,243
+Larceny,2002,272
+Larceny,2003,270
+Larceny,2004,427
+Larceny,2005,393
+Larceny,2006,743
+Larceny,2007,648
+Larceny,2008,634
+Larceny,2009,468
+Larceny,2010,397
+Larceny,2011,319
+Larceny,2012,199
+Larceny,2013,285
+Larceny,2014,292
+Larceny,2015,238
+Larceny,2016,263
+Larceny,2017,198
+Larceny,2018,215
+Larceny,2019,211
+Larceny,2020,173
+Larceny,2021,154
+Larceny,2022,197
+Larceny,2023,226
+Larceny,2024,191
+Larceny,2025,279
+Robbery,2001,256
+Robbery,2002,268
+Robbery,2003,194
+Robbery,2004,269
+Robbery,2005,371
+Robbery,2006,1098
+Robbery,2007,823
+Robbery,2008,593
+Robbery,2009,467
+Robbery,2010,362
+Robbery,2011,236
+Robbery,2012,135
+Robbery,2013,255
+Robbery,2014,181
+Robbery,2015,157
+Robbery,2016,208
+Robbery,2017,168
+Robbery,2018,179
+Robbery,2019,159
+Robbery,2020,103
+Robbery,2021,127
+Robbery,2022,89
+Robbery,2023,82
+Robbery,2024,92
+Robbery,2025,83
+Theft,2001,2546
+Theft,2002,2239
+Theft,2003,1714
+Theft,2004,1782
+Theft,2005,2264
+Theft,2006,3817
+Theft,2007,3913
+Theft,2008,4111
+Theft,2009,3351
+Theft,2010,3808
+Theft,2011,4055
+Theft,2012,2545
+Theft,2013,3112
+Theft,2014,3307
+Theft,2015,3014
+Theft,2016,2923
+Theft,2017,2592
+Theft,2018,2899
+Theft,2019,2881
+Theft,2020,2457
+Theft,2021,3016
+Theft,2022,3486
+Theft,2023,2750
+Theft,2024,2425
+Theft,2025,3208
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2001,854
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2002,766
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2003,715
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2004,837
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2005,809
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2006,1760
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2007,1919
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2008,2095
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2009,2193
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2010,2374
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2011,1849
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2012,1100
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2013,2660
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2014,2354
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2015,1618
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2016,1759
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2017,1677
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2018,1807
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2019,2043
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2020,1216
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2021,1254
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2022,2063
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2023,2636
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2024,2814
+"Illegal production, manufacturing, acquisition, storage, transportation and sale of drugs",2025,5322
+Hooliganizm,2001,336
+Hooliganizm,2002,313
+Hooliganizm,2003,305
+Hooliganizm,2004,394
+Hooliganizm,2005,443
+Hooliganizm,2006,922
+Hooliganizm,2007,958
+Hooliganizm,2008,941
+Hooliganizm,2009,722
+Hooliganizm,2010,666
+Hooliganizm,2011,728
+Hooliganizm,2012,434
+Hooliganizm,2013,235
+Hooliganizm,2014,152
+Hooliganizm,2015,126
+Hooliganizm,2016,100
+Hooliganizm,2017,78
+Hooliganizm,2018,80
+Hooliganizm,2019,50
+Hooliganizm,2020,43
+Hooliganizm,2021,46
+Hooliganizm,2022,102
+Hooliganizm,2023,89
+Hooliganizm,2024,52
+Hooliganizm,2025,98
+Violation of rules of traffic safety and secure use of transport,2001,244
+Violation of rules of traffic safety and secure use of transport,2002,233
+Violation of rules of traffic safety and secure use of transport,2003,253
+Violation of rules of traffic safety and secure use of transport,2004,294
+Violation of rules of traffic safety and secure use of transport,2005,342
+Violation of rules of traffic safety and secure use of transport,2006,618
+Violation of rules of traffic safety and secure use of transport,2007,1095
+Violation of rules of traffic safety and secure use of transport,2008,878
+Violation of rules of traffic safety and secure use of transport,2009,878
+Violation of rules of traffic safety and secure use of transport,2010,1090
+Violation of rules of traffic safety and secure use of transport,2011,807
+Violation of rules of traffic safety and secure use of transport,2012,636
+Violation of rules of traffic safety and secure use of transport,2013,588
+Violation of rules of traffic safety and secure use of transport,2014,746
+Violation of rules of traffic safety and secure use of transport,2015,743
+Violation of rules of traffic safety and secure use of transport,2016,804
+Violation of rules of traffic safety and secure use of transport,2017,714
+Violation of rules of traffic safety and secure use of transport,2018,623
+Violation of rules of traffic safety and secure use of transport,2019,667
+Violation of rules of traffic safety and secure use of transport,2020,553
+Violation of rules of traffic safety and secure use of transport,2021,621
+Violation of rules of traffic safety and secure use of transport,2022,573
+Violation of rules of traffic safety and secure use of transport,2023,515
+Violation of rules of traffic safety and secure use of transport,2024,502
+Violation of rules of traffic safety and secure use of transport,2025,733
+Others,2001,4056
+Others,2002,4111
+Others,2003,4349
+Others,2004,4730
+Others,2005,4219
+Others,2006,7225
+Others,2007,11060
+Others,2008,10801
+Others,2009,9750
+Others,2010,10636
+Others,2011,9675
+Others,2012,5523
+Others,2013,7703
+Others,2014,9385
+Others,2015,8968
+Others,2016,9293
+Others,2017,8798
+Others,2018,9828
+Others,2019,10513
+Others,2020,8199
+Others,2021,9919
+Others,2022,12017
+Others,2023,11948
+Others,2024,10606
+Others,2025,12732

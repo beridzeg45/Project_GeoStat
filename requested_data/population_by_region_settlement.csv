@@ -1,0 +1,1387 @@
+region,year,urban-rural,value
+Georgia,1994,Total,4929.9
+Georgia,1994,Urban,2652.8
+Georgia,1994,Rural,2277.1
+Georgia,1995,Total,4742.3
+Georgia,1995,Urban,2561.8
+Georgia,1995,Rural,2180.4
+Georgia,1996,Total,4573.2
+Georgia,1996,Urban,2470.8
+Georgia,1996,Rural,2102.4
+Georgia,1997,Total,4410.2
+Georgia,1997,Urban,2394.6
+Georgia,1997,Rural,2015.6
+Georgia,1998,Total,4289.6
+Georgia,1998,Urban,2331.0
+Georgia,1998,Rural,1958.6
+Georgia,1999,Total,4197.6
+Georgia,1999,Urban,2293.7
+Georgia,1999,Rural,1903.9
+Georgia,2000,Total,4116.8
+Georgia,2000,Urban,2260.1
+Georgia,2000,Rural,1856.7
+Georgia,2001,Total,4037.5
+Georgia,2001,Urban,2230.2
+Georgia,2001,Rural,1807.2
+Georgia,2002,Total,3991.3
+Georgia,2002,Urban,2247.1
+Georgia,2002,Rural,1744.2
+Georgia,2003,Total,3965.8
+Georgia,2003,Urban,2235.2
+Georgia,2003,Rural,1730.6
+Georgia,2004,Total,3937.7
+Georgia,2004,Urban,2220.1
+Georgia,2004,Rural,1717.7
+Georgia,2005,Total,3917.0
+Georgia,2005,Urban,2213.2
+Georgia,2005,Rural,1703.8
+Georgia,2006,Total,3888.0
+Georgia,2006,Urban,2196.5
+Georgia,2006,Rural,1691.4
+Georgia,2007,Total,3872.7
+Georgia,2007,Urban,2189.5
+Georgia,2007,Rural,1683.2
+Georgia,2008,Total,3847.6
+Georgia,2008,Urban,2175.3
+Georgia,2008,Rural,1672.3
+Georgia,2009,Total,3829.0
+Georgia,2009,Urban,2163.6
+Georgia,2009,Rural,1665.4
+Georgia,2010,Total,3799.8
+Georgia,2010,Urban,2145.3
+Georgia,2010,Rural,1654.5
+Georgia,2011,Total,3773.6
+Georgia,2011,Urban,2130.2
+Georgia,2011,Rural,1643.4
+Georgia,2012,Total,3739.3
+Georgia,2012,Urban,2129.3
+Georgia,2012,Rural,1610.0
+Georgia,2013,Total,3718.4
+Georgia,2013,Urban,2118.7
+Georgia,2013,Rural,1599.7
+Georgia,2014,Total,3716.9
+Georgia,2014,Urban,2121.2
+Georgia,2014,Rural,1595.7
+Georgia,2015,Total,3721.9
+Georgia,2015,Urban,2135.6
+Georgia,2015,Rural,1586.3
+Georgia,2016,Total,3734.9
+Georgia,2016,Urban,2158.8
+Georgia,2016,Rural,1576.1
+Georgia,2017,Total,3749.4
+Georgia,2017,Urban,2182.5
+Georgia,2017,Rural,1566.8
+Georgia,2018,Total,3755.9
+Georgia,2018,Urban,2201.3
+Georgia,2018,Rural,1554.7
+Georgia,2019,Total,3764.0
+Georgia,2019,Urban,2223.4
+Georgia,2019,Rural,1540.6
+Georgia,2020,Total,3770.4
+Georgia,2020,Urban,2245.1
+Georgia,2020,Rural,1525.3
+Georgia,2021,Total,3785.4
+Georgia,2021,Urban,2272.5
+Georgia,2021,Rural,1513.0
+Georgia,2022,Total,3760.5
+Georgia,2022,Urban,2272.4
+Georgia,2022,Rural,1488.0
+Georgia,2023,Total,3842.6
+Georgia,2023,Urban,2350.2
+Georgia,2023,Rural,1492.4
+Georgia,2024,Total,3894.9
+Georgia,2024,Urban,2406.8
+Georgia,2024,Rural,1488.1
+Georgia,2025,Total,3930.4
+Georgia,2025,Urban,2445.4
+Georgia,2025,Rural,1485.0
+Georgia,2026,Total,3941.1
+Georgia,2026,Urban,2472.5
+Georgia,2026,Rural,1468.6
+C. Tbilisi,1994,Total,1250.7
+C. Tbilisi,1994,Urban,1250.6
+C. Tbilisi,1994,Rural,0.1
+C. Tbilisi,1995,Total,1205.3
+C. Tbilisi,1995,Urban,1205.2
+C. Tbilisi,1995,Rural,0.1
+C. Tbilisi,1996,Total,1164.4
+C. Tbilisi,1996,Urban,1164.3
+C. Tbilisi,1996,Rural,0.1
+C. Tbilisi,1997,Total,1131.4
+C. Tbilisi,1997,Urban,1131.3
+C. Tbilisi,1997,Rural,0.1
+C. Tbilisi,1998,Total,1103.1
+C. Tbilisi,1998,Urban,1103.0
+C. Tbilisi,1998,Rural,0.1
+C. Tbilisi,1999,Total,1085.2
+C. Tbilisi,1999,Urban,1085.1
+C. Tbilisi,1999,Rural,0.1
+C. Tbilisi,2000,Total,1072.8
+C. Tbilisi,2000,Urban,1072.7
+C. Tbilisi,2000,Rural,0.1
+C. Tbilisi,2001,Total,1062.2
+C. Tbilisi,2001,Urban,1062.1
+C. Tbilisi,2001,Rural,0.1
+C. Tbilisi,2002,Total,1062.2
+C. Tbilisi,2002,Urban,1062.0
+C. Tbilisi,2002,Rural,0.1
+C. Tbilisi,2003,Total,1062.8
+C. Tbilisi,2003,Urban,1062.7
+C. Tbilisi,2003,Rural,0.1
+C. Tbilisi,2004,Total,1060.6
+C. Tbilisi,2004,Urban,1060.5
+C. Tbilisi,2004,Rural,0.1
+C. Tbilisi,2005,Total,1067.2
+C. Tbilisi,2005,Urban,1067.0
+C. Tbilisi,2005,Rural,0.1
+C. Tbilisi,2006,Total,1064.6
+C. Tbilisi,2006,Urban,1064.4
+C. Tbilisi,2006,Rural,0.1
+C. Tbilisi,2007,Total,1103.5
+C. Tbilisi,2007,Urban,1075.1
+C. Tbilisi,2007,Rural,28.3
+C. Tbilisi,2008,Total,1103.0
+C. Tbilisi,2008,Urban,1074.4
+C. Tbilisi,2008,Rural,28.5
+C. Tbilisi,2009,Total,1105.4
+C. Tbilisi,2009,Urban,1076.6
+C. Tbilisi,2009,Rural,28.8
+C. Tbilisi,2010,Total,1100.0
+C. Tbilisi,2010,Urban,1071.1
+C. Tbilisi,2010,Rural,28.9
+C. Tbilisi,2011,Total,1097.7
+C. Tbilisi,2011,Urban,1068.6
+C. Tbilisi,2011,Rural,29.1
+C. Tbilisi,2012,Total,1091.2
+C. Tbilisi,2012,Urban,1062.0
+C. Tbilisi,2012,Rural,29.2
+C. Tbilisi,2013,Total,1092.0
+C. Tbilisi,2013,Urban,1062.5
+C. Tbilisi,2013,Rural,29.5
+C. Tbilisi,2014,Total,1101.2
+C. Tbilisi,2014,Urban,1071.2
+C. Tbilisi,2014,Rural,30.0
+C. Tbilisi,2015,Total,1115.7
+C. Tbilisi,2015,Urban,1085.6
+C. Tbilisi,2015,Rural,30.1
+C. Tbilisi,2016,Total,1132.3
+C. Tbilisi,2016,Urban,1101.1
+C. Tbilisi,2016,Rural,31.3
+C. Tbilisi,2017,Total,1149.2
+C. Tbilisi,2017,Urban,1116.3
+C. Tbilisi,2017,Rural,32.9
+C. Tbilisi,2018,Total,1162.1
+C. Tbilisi,2018,Urban,1127.5
+C. Tbilisi,2018,Rural,34.6
+C. Tbilisi,2019,Total,1177.9
+C. Tbilisi,2019,Urban,1141.1
+C. Tbilisi,2019,Rural,36.8
+C. Tbilisi,2020,Total,1194.3
+C. Tbilisi,2020,Urban,1154.9
+C. Tbilisi,2020,Rural,39.3
+C. Tbilisi,2021,Total,1213.7
+C. Tbilisi,2021,Urban,1171.4
+C. Tbilisi,2021,Rural,42.3
+C. Tbilisi,2022,Total,1218.4
+C. Tbilisi,2022,Urban,1173.4
+C. Tbilisi,2022,Rural,45.0
+C. Tbilisi,2023,Total,1266.3
+C. Tbilisi,2023,Urban,1216.9
+C. Tbilisi,2023,Rural,49.3
+C. Tbilisi,2024,Total,1307.1
+C. Tbilisi,2024,Urban,1253.4
+C. Tbilisi,2024,Rural,53.7
+C. Tbilisi,2025,Total,1335.7
+C. Tbilisi,2025,Urban,1277.0
+C. Tbilisi,2025,Rural,58.7
+C. Tbilisi,2026,Total,1369.4
+C. Tbilisi,2026,Urban,1309.0
+C. Tbilisi,2026,Rural,60.3
+Abkhazia A.R.,1994,Total,2.0
+Abkhazia A.R.,1994,Urban,..
+Abkhazia A.R.,1994,Rural,2.0
+Abkhazia A.R.,1995,Total,2.0
+Abkhazia A.R.,1995,Urban,..
+Abkhazia A.R.,1995,Rural,2.0
+Abkhazia A.R.,1996,Total,2.0
+Abkhazia A.R.,1996,Urban,..
+Abkhazia A.R.,1996,Rural,2.0
+Abkhazia A.R.,1997,Total,2.0
+Abkhazia A.R.,1997,Urban,..
+Abkhazia A.R.,1997,Rural,2.0
+Abkhazia A.R.,1998,Total,2.0
+Abkhazia A.R.,1998,Urban,..
+Abkhazia A.R.,1998,Rural,2.0
+Abkhazia A.R.,1999,Total,2.0
+Abkhazia A.R.,1999,Urban,..
+Abkhazia A.R.,1999,Rural,2.0
+Abkhazia A.R.,2000,Total,2.0
+Abkhazia A.R.,2000,Urban,..
+Abkhazia A.R.,2000,Rural,2.0
+Abkhazia A.R.,2001,Total,2.0
+Abkhazia A.R.,2001,Urban,..
+Abkhazia A.R.,2001,Rural,2.0
+Abkhazia A.R.,2002,Total,1.6
+Abkhazia A.R.,2002,Urban,..
+Abkhazia A.R.,2002,Rural,1.6
+Abkhazia A.R.,2003,Total,1.6
+Abkhazia A.R.,2003,Urban,..
+Abkhazia A.R.,2003,Rural,1.6
+Abkhazia A.R.,2004,Total,1.6
+Abkhazia A.R.,2004,Urban,..
+Abkhazia A.R.,2004,Rural,1.6
+Abkhazia A.R.,2005,Total,1.6
+Abkhazia A.R.,2005,Urban,..
+Abkhazia A.R.,2005,Rural,1.6
+Abkhazia A.R.,2006,Total,1.5
+Abkhazia A.R.,2006,Urban,..
+Abkhazia A.R.,2006,Rural,1.5
+Abkhazia A.R.,2007,Total,1.5
+Abkhazia A.R.,2007,Urban,..
+Abkhazia A.R.,2007,Rural,1.5
+Abkhazia A.R.,2008,Total,1.5
+Abkhazia A.R.,2008,Urban,..
+Abkhazia A.R.,2008,Rural,1.5
+Abkhazia A.R.,2009,Total,-
+Abkhazia A.R.,2009,Urban,..
+Abkhazia A.R.,2009,Rural,-
+Abkhazia A.R.,2010,Total,-
+Abkhazia A.R.,2010,Urban,..
+Abkhazia A.R.,2010,Rural,-
+Abkhazia A.R.,2011,Total,-
+Abkhazia A.R.,2011,Urban,..
+Abkhazia A.R.,2011,Rural,-
+Abkhazia A.R.,2012,Total,-
+Abkhazia A.R.,2012,Urban,..
+Abkhazia A.R.,2012,Rural,-
+Abkhazia A.R.,2013,Total,-
+Abkhazia A.R.,2013,Urban,..
+Abkhazia A.R.,2013,Rural,-
+Abkhazia A.R.,2014,Total,-
+Abkhazia A.R.,2014,Urban,..
+Abkhazia A.R.,2014,Rural,-
+Abkhazia A.R.,2015,Total,-
+Abkhazia A.R.,2015,Urban,..
+Abkhazia A.R.,2015,Rural,-
+Abkhazia A.R.,2016,Total,-
+Abkhazia A.R.,2016,Urban,..
+Abkhazia A.R.,2016,Rural,-
+Abkhazia A.R.,2017,Total,-
+Abkhazia A.R.,2017,Urban,..
+Abkhazia A.R.,2017,Rural,-
+Abkhazia A.R.,2018,Total,-
+Abkhazia A.R.,2018,Urban,..
+Abkhazia A.R.,2018,Rural,-
+Abkhazia A.R.,2019,Total,-
+Abkhazia A.R.,2019,Urban,..
+Abkhazia A.R.,2019,Rural,-
+Abkhazia A.R.,2020,Total,-
+Abkhazia A.R.,2020,Urban,..
+Abkhazia A.R.,2020,Rural,-
+Abkhazia A.R.,2021,Total,-
+Abkhazia A.R.,2021,Urban,..
+Abkhazia A.R.,2021,Rural,-
+Abkhazia A.R.,2022,Total,-
+Abkhazia A.R.,2022,Urban,..
+Abkhazia A.R.,2022,Rural,-
+Abkhazia A.R.,2023,Total,-
+Abkhazia A.R.,2023,Urban,..
+Abkhazia A.R.,2023,Rural,-
+Abkhazia A.R.,2024,Total,-
+Abkhazia A.R.,2024,Urban,..
+Abkhazia A.R.,2024,Rural,-
+Abkhazia A.R.,2025,Total,-
+Abkhazia A.R.,2025,Urban,-
+Abkhazia A.R.,2025,Rural,-
+Abkhazia A.R.,2026,Total,-
+Abkhazia A.R.,2026,Urban,-
+Abkhazia A.R.,2026,Rural,-
+Adjara A.R.,1994,Total,423.0
+Adjara A.R.,1994,Urban,189.1
+Adjara A.R.,1994,Rural,233.9
+Adjara A.R.,1995,Total,411.0
+Adjara A.R.,1995,Urban,185.8
+Adjara A.R.,1995,Rural,225.2
+Adjara A.R.,1996,Total,391.6
+Adjara A.R.,1996,Urban,177.3
+Adjara A.R.,1996,Rural,214.3
+Adjara A.R.,1997,Total,374.0
+Adjara A.R.,1997,Urban,169.8
+Adjara A.R.,1997,Rural,204.2
+Adjara A.R.,1998,Total,366.3
+Adjara A.R.,1998,Urban,166.9
+Adjara A.R.,1998,Rural,199.4
+Adjara A.R.,1999,Total,360.0
+Adjara A.R.,1999,Urban,166.9
+Adjara A.R.,1999,Rural,193.2
+Adjara A.R.,2000,Total,353.0
+Adjara A.R.,2000,Urban,167.4
+Adjara A.R.,2000,Rural,185.5
+Adjara A.R.,2001,Total,347.4
+Adjara A.R.,2001,Urban,167.4
+Adjara A.R.,2001,Rural,180.0
+Adjara A.R.,2002,Total,342.1
+Adjara A.R.,2002,Urban,166.9
+Adjara A.R.,2002,Rural,175.2
+Adjara A.R.,2003,Total,341.0
+Adjara A.R.,2003,Urban,166.7
+Adjara A.R.,2003,Rural,174.4
+Adjara A.R.,2004,Total,340.0
+Adjara A.R.,2004,Urban,166.4
+Adjara A.R.,2004,Rural,173.6
+Adjara A.R.,2005,Total,338.6
+Adjara A.R.,2005,Urban,165.9
+Adjara A.R.,2005,Rural,172.7
+Adjara A.R.,2006,Total,336.4
+Adjara A.R.,2006,Urban,164.9
+Adjara A.R.,2006,Rural,171.5
+Adjara A.R.,2007,Total,335.1
+Adjara A.R.,2007,Urban,164.5
+Adjara A.R.,2007,Rural,170.7
+Adjara A.R.,2008,Total,333.2
+Adjara A.R.,2008,Urban,163.6
+Adjara A.R.,2008,Rural,169.5
+Adjara A.R.,2009,Total,332.4
+Adjara A.R.,2009,Urban,163.4
+Adjara A.R.,2009,Rural,169.0
+Adjara A.R.,2010,Total,332.5
+Adjara A.R.,2010,Urban,163.5
+Adjara A.R.,2010,Rural,169.0
+Adjara A.R.,2011,Total,332.2
+Adjara A.R.,2011,Urban,163.5
+Adjara A.R.,2011,Rural,168.6
+Adjara A.R.,2012,Total,331.9
+Adjara A.R.,2012,Urban,183.1
+Adjara A.R.,2012,Rural,148.8
+Adjara A.R.,2013,Total,332.5
+Adjara A.R.,2013,Urban,183.6
+Adjara A.R.,2013,Rural,148.9
+Adjara A.R.,2014,Total,333.2
+Adjara A.R.,2014,Urban,184.2
+Adjara A.R.,2014,Rural,149.0
+Adjara A.R.,2015,Total,336.6
+Adjara A.R.,2015,Urban,187.1
+Adjara A.R.,2015,Rural,149.5
+Adjara A.R.,2016,Total,341.8
+Adjara A.R.,2016,Urban,193.8
+Adjara A.R.,2016,Rural,148.0
+Adjara A.R.,2017,Total,347.2
+Adjara A.R.,2017,Urban,200.5
+Adjara A.R.,2017,Rural,146.7
+Adjara A.R.,2018,Total,352.3
+Adjara A.R.,2018,Urban,207.1
+Adjara A.R.,2018,Rural,145.3
+Adjara A.R.,2019,Total,357.6
+Adjara A.R.,2019,Urban,214.0
+Adjara A.R.,2019,Rural,143.6
+Adjara A.R.,2020,Total,363.0
+Adjara A.R.,2020,Urban,221.4
+Adjara A.R.,2020,Rural,141.6
+Adjara A.R.,2021,Total,368.0
+Adjara A.R.,2021,Urban,228.4
+Adjara A.R.,2021,Rural,139.6
+Adjara A.R.,2022,Total,371.2
+Adjara A.R.,2022,Urban,234.4
+Adjara A.R.,2022,Rural,136.8
+Adjara A.R.,2023,Total,383.1
+Adjara A.R.,2023,Urban,247.1
+Adjara A.R.,2023,Rural,136.0
+Adjara A.R.,2024,Total,394.9
+Adjara A.R.,2024,Urban,259.8
+Adjara A.R.,2024,Rural,135.2
+Adjara A.R.,2025,Total,404.1
+Adjara A.R.,2025,Urban,270.2
+Adjara A.R.,2025,Rural,133.9
+Adjara A.R.,2026,Total,413.2
+Adjara A.R.,2026,Urban,279.9
+Adjara A.R.,2026,Rural,133.3
+Guria,1994,Total,167.6
+Guria,1994,Urban,44.0
+Guria,1994,Rural,123.6
+Guria,1995,Total,160.0
+Guria,1995,Urban,41.4
+Guria,1995,Rural,118.6
+Guria,1996,Total,151.3
+Guria,1996,Urban,38.4
+Guria,1996,Rural,112.9
+Guria,1997,Total,142.9
+Guria,1997,Urban,36.1
+Guria,1997,Rural,106.8
+Guria,1998,Total,138.8
+Guria,1998,Urban,35.2
+Guria,1998,Rural,103.6
+Guria,1999,Total,135.8
+Guria,1999,Urban,36.4
+Guria,1999,Rural,99.4
+Guria,2000,Total,132.3
+Guria,2000,Urban,37.7
+Guria,2000,Rural,94.6
+Guria,2001,Total,128.9
+Guria,2001,Urban,36.7
+Guria,2001,Rural,92.2
+Guria,2002,Total,125.3
+Guria,2002,Urban,36.9
+Guria,2002,Rural,88.5
+Guria,2003,Total,124.2
+Guria,2003,Urban,36.5
+Guria,2003,Rural,87.7
+Guria,2004,Total,122.6
+Guria,2004,Urban,36.0
+Guria,2004,Rural,86.7
+Guria,2005,Total,121.1
+Guria,2005,Urban,35.4
+Guria,2005,Rural,85.7
+Guria,2006,Total,119.9
+Guria,2006,Urban,35.0
+Guria,2006,Rural,85.0
+Guria,2007,Total,119.3
+Guria,2007,Urban,34.6
+Guria,2007,Rural,84.6
+Guria,2008,Total,118.4
+Guria,2008,Urban,34.2
+Guria,2008,Rural,84.1
+Guria,2009,Total,117.7
+Guria,2009,Urban,33.9
+Guria,2009,Rural,83.8
+Guria,2010,Total,117.2
+Guria,2010,Urban,33.7
+Guria,2010,Rural,83.6
+Guria,2011,Total,116.8
+Guria,2011,Urban,33.4
+Guria,2011,Rural,83.4
+Guria,2012,Total,115.8
+Guria,2012,Urban,33.0
+Guria,2012,Rural,82.8
+Guria,2013,Total,114.9
+Guria,2013,Urban,32.6
+Guria,2013,Rural,82.3
+Guria,2014,Total,114.1
+Guria,2014,Urban,32.2
+Guria,2014,Rural,81.9
+Guria,2015,Total,113.3
+Guria,2015,Urban,32.1
+Guria,2015,Rural,81.2
+Guria,2016,Total,112.3
+Guria,2016,Urban,31.9
+Guria,2016,Rural,80.3
+Guria,2017,Total,111.3
+Guria,2017,Urban,31.9
+Guria,2017,Rural,79.5
+Guria,2018,Total,110.1
+Guria,2018,Urban,31.7
+Guria,2018,Rural,78.4
+Guria,2019,Total,108.8
+Guria,2019,Urban,31.6
+Guria,2019,Rural,77.3
+Guria,2020,Total,107.4
+Guria,2020,Urban,31.4
+Guria,2020,Rural,76.0
+Guria,2021,Total,106.1
+Guria,2021,Urban,31.4
+Guria,2021,Rural,74.8
+Guria,2022,Total,104.1
+Guria,2022,Urban,31.1
+Guria,2022,Rural,73.0
+Guria,2023,Total,103.6
+Guria,2023,Urban,31.4
+Guria,2023,Rural,72.2
+Guria,2024,Total,103.2
+Guria,2024,Urban,31.8
+Guria,2024,Rural,71.5
+Guria,2025,Total,102.3
+Guria,2025,Urban,31.6
+Guria,2025,Rural,70.7
+Guria,2026,Total,101.6
+Guria,2026,Urban,31.7
+Guria,2026,Rural,69.8
+Imereti,1994,Total,786.4
+Imereti,1994,Urban,394.7
+Imereti,1994,Rural,391.7
+Imereti,1995,Total,764.1
+Imereti,1995,Urban,381.1
+Imereti,1995,Rural,383.0
+Imereti,1996,Total,740.4
+Imereti,1996,Urban,369.4
+Imereti,1996,Rural,370.9
+Imereti,1997,Total,718.7
+Imereti,1997,Urban,361.0
+Imereti,1997,Rural,357.6
+Imereti,1998,Total,697.0
+Imereti,1998,Urban,352.1
+Imereti,1998,Rural,344.9
+Imereti,1999,Total,677.1
+Imereti,1999,Urban,332.3
+Imereti,1999,Rural,344.8
+Imereti,2000,Total,658.7
+Imereti,2000,Urban,322.8
+Imereti,2000,Rural,335.9
+Imereti,2001,Total,642.7
+Imereti,2001,Urban,317.6
+Imereti,2001,Rural,325.2
+Imereti,2002,Total,632.1
+Imereti,2002,Urban,318.0
+Imereti,2002,Rural,314.2
+Imereti,2003,Total,622.7
+Imereti,2003,Urban,312.6
+Imereti,2003,Rural,310.2
+Imereti,2004,Total,614.4
+Imereti,2004,Urban,307.7
+Imereti,2004,Rural,306.8
+Imereti,2005,Total,605.7
+Imereti,2005,Urban,302.6
+Imereti,2005,Rural,303.1
+Imereti,2006,Total,596.3
+Imereti,2006,Urban,296.9
+Imereti,2006,Rural,299.4
+Imereti,2007,Total,590.6
+Imereti,2007,Urban,293.1
+Imereti,2007,Rural,297.4
+Imereti,2008,Total,582.0
+Imereti,2008,Urban,287.9
+Imereti,2008,Rural,294.1
+Imereti,2009,Total,576.2
+Imereti,2009,Urban,284.0
+Imereti,2009,Rural,292.2
+Imereti,2010,Total,568.6
+Imereti,2010,Urban,279.3
+Imereti,2010,Rural,289.3
+Imereti,2011,Total,559.4
+Imereti,2011,Urban,273.8
+Imereti,2011,Rural,285.6
+Imereti,2012,Total,550.6
+Imereti,2012,Urban,268.6
+Imereti,2012,Rural,281.9
+Imereti,2013,Total,542.8
+Imereti,2013,Urban,264.0
+Imereti,2013,Rural,278.8
+Imereti,2014,Total,538.3
+Imereti,2014,Urban,261.1
+Imereti,2014,Rural,277.1
+Imereti,2015,Total,531.0
+Imereti,2015,Urban,258.1
+Imereti,2015,Rural,272.8
+Imereti,2016,Total,528.7
+Imereti,2016,Urban,258.7
+Imereti,2016,Rural,270.0
+Imereti,2017,Total,526.1
+Imereti,2017,Urban,259.3
+Imereti,2017,Rural,266.8
+Imereti,2018,Total,522.9
+Imereti,2018,Urban,259.8
+Imereti,2018,Rural,263.1
+Imereti,2019,Total,519.3
+Imereti,2019,Urban,261.5
+Imereti,2019,Rural,257.8
+Imereti,2020,Total,514.9
+Imereti,2020,Urban,261.6
+Imereti,2020,Rural,253.3
+Imereti,2021,Total,512.2
+Imereti,2021,Urban,262.7
+Imereti,2021,Rural,249.6
+Imereti,2022,Total,503.3
+Imereti,2022,Urban,260.0
+Imereti,2022,Rural,243.3
+Imereti,2023,Total,509.5
+Imereti,2023,Urban,267.3
+Imereti,2023,Rural,242.2
+Imereti,2024,Total,508.9
+Imereti,2024,Urban,270.2
+Imereti,2024,Rural,238.6
+Imereti,2025,Total,508.6
+Imereti,2025,Urban,272.6
+Imereti,2025,Rural,236.0
+Imereti,2026,Total,492.5
+Imereti,2026,Urban,264.0
+Imereti,2026,Rural,228.5
+Kakheti,1994,Total,456.3
+Kakheti,1994,Urban,91.1
+Kakheti,1994,Rural,365.2
+Kakheti,1995,Total,432.7
+Kakheti,1995,Urban,87.6
+Kakheti,1995,Rural,345.1
+Kakheti,1996,Total,422.7
+Kakheti,1996,Urban,86.5
+Kakheti,1996,Rural,336.1
+Kakheti,1997,Total,402.4
+Kakheti,1997,Urban,82.5
+Kakheti,1997,Rural,319.9
+Kakheti,1998,Total,389.9
+Kakheti,1998,Urban,78.7
+Kakheti,1998,Rural,311.2
+Kakheti,1999,Total,379.9
+Kakheti,1999,Urban,82.7
+Kakheti,1999,Rural,297.3
+Kakheti,2000,Total,369.8
+Kakheti,2000,Urban,84.9
+Kakheti,2000,Rural,284.9
+Kakheti,2001,Total,361.0
+Kakheti,2001,Urban,84.0
+Kakheti,2001,Rural,277.0
+Kakheti,2002,Total,352.7
+Kakheti,2002,Urban,83.3
+Kakheti,2002,Rural,269.4
+Kakheti,2003,Total,349.1
+Kakheti,2003,Urban,82.2
+Kakheti,2003,Rural,266.9
+Kakheti,2004,Total,345.9
+Kakheti,2004,Urban,81.2
+Kakheti,2004,Rural,264.7
+Kakheti,2005,Total,341.6
+Kakheti,2005,Urban,80.0
+Kakheti,2005,Rural,261.7
+Kakheti,2006,Total,339.4
+Kakheti,2006,Urban,79.2
+Kakheti,2006,Rural,260.3
+Kakheti,2007,Total,336.9
+Kakheti,2007,Urban,78.3
+Kakheti,2007,Rural,258.7
+Kakheti,2008,Total,334.5
+Kakheti,2008,Urban,77.4
+Kakheti,2008,Rural,257.1
+Kakheti,2009,Total,331.9
+Kakheti,2009,Urban,76.5
+Kakheti,2009,Rural,255.4
+Kakheti,2010,Total,329.2
+Kakheti,2010,Urban,75.6
+Kakheti,2010,Rural,253.6
+Kakheti,2011,Total,326.3
+Kakheti,2011,Urban,74.6
+Kakheti,2011,Rural,251.7
+Kakheti,2012,Total,323.4
+Kakheti,2012,Urban,73.5
+Kakheti,2012,Rural,249.8
+Kakheti,2013,Total,321.3
+Kakheti,2013,Urban,72.7
+Kakheti,2013,Rural,248.6
+Kakheti,2014,Total,320.1
+Kakheti,2014,Urban,72.1
+Kakheti,2014,Rural,248.0
+Kakheti,2015,Total,318.8
+Kakheti,2015,Urban,72.0
+Kakheti,2015,Rural,246.9
+Kakheti,2016,Total,317.0
+Kakheti,2016,Urban,71.8
+Kakheti,2016,Rural,245.2
+Kakheti,2017,Total,315.3
+Kakheti,2017,Urban,71.6
+Kakheti,2017,Rural,243.7
+Kakheti,2018,Total,313.2
+Kakheti,2018,Urban,71.3
+Kakheti,2018,Rural,241.9
+Kakheti,2019,Total,310.8
+Kakheti,2019,Urban,70.9
+Kakheti,2019,Rural,240.0
+Kakheti,2020,Total,308.3
+Kakheti,2020,Urban,70.6
+Kakheti,2020,Rural,237.7
+Kakheti,2021,Total,306.7
+Kakheti,2021,Urban,70.7
+Kakheti,2021,Rural,236.1
+Kakheti,2022,Total,301.8
+Kakheti,2022,Urban,69.7
+Kakheti,2022,Rural,232.1
+Kakheti,2023,Total,304.2
+Kakheti,2023,Urban,71.1
+Kakheti,2023,Rural,233.1
+Kakheti,2024,Total,304.2
+Kakheti,2024,Urban,71.7
+Kakheti,2024,Rural,232.5
+Kakheti,2025,Total,303.4
+Kakheti,2025,Urban,71.6
+Kakheti,2025,Rural,231.8
+Kakheti,2026,Total,300.0
+Kakheti,2026,Urban,70.7
+Kakheti,2026,Rural,229.3
+Mtskheta-Mtianeti,1994,Total,140.7
+Mtskheta-Mtianeti,1994,Urban,36.1
+Mtskheta-Mtianeti,1994,Rural,104.6
+Mtskheta-Mtianeti,1995,Total,124.9
+Mtskheta-Mtianeti,1995,Urban,31.1
+Mtskheta-Mtianeti,1995,Rural,93.8
+Mtskheta-Mtianeti,1996,Total,120.5
+Mtskheta-Mtianeti,1996,Urban,28.8
+Mtskheta-Mtianeti,1996,Rural,91.7
+Mtskheta-Mtianeti,1997,Total,117.1
+Mtskheta-Mtianeti,1997,Urban,26.5
+Mtskheta-Mtianeti,1997,Rural,90.5
+Mtskheta-Mtianeti,1998,Total,115.0
+Mtskheta-Mtianeti,1998,Urban,24.5
+Mtskheta-Mtianeti,1998,Rural,90.5
+Mtskheta-Mtianeti,1999,Total,114.5
+Mtskheta-Mtianeti,1999,Urban,28.3
+Mtskheta-Mtianeti,1999,Rural,86.2
+Mtskheta-Mtianeti,2000,Total,113.7
+Mtskheta-Mtianeti,2000,Urban,31.0
+Mtskheta-Mtianeti,2000,Rural,82.7
+Mtskheta-Mtianeti,2001,Total,110.7
+Mtskheta-Mtianeti,2001,Urban,31.5
+Mtskheta-Mtianeti,2001,Rural,79.2
+Mtskheta-Mtianeti,2002,Total,109.5
+Mtskheta-Mtianeti,2002,Urban,31.6
+Mtskheta-Mtianeti,2002,Rural,78.0
+Mtskheta-Mtianeti,2003,Total,109.2
+Mtskheta-Mtianeti,2003,Urban,31.2
+Mtskheta-Mtianeti,2003,Rural,77.9
+Mtskheta-Mtianeti,2004,Total,108.8
+Mtskheta-Mtianeti,2004,Urban,30.9
+Mtskheta-Mtianeti,2004,Rural,77.9
+Mtskheta-Mtianeti,2005,Total,108.9
+Mtskheta-Mtianeti,2005,Urban,30.7
+Mtskheta-Mtianeti,2005,Rural,78.2
+Mtskheta-Mtianeti,2006,Total,108.7
+Mtskheta-Mtianeti,2006,Urban,30.4
+Mtskheta-Mtianeti,2006,Rural,78.4
+Mtskheta-Mtianeti,2007,Total,92.4
+Mtskheta-Mtianeti,2007,Urban,24.9
+Mtskheta-Mtianeti,2007,Rural,67.5
+Mtskheta-Mtianeti,2008,Total,93.1
+Mtskheta-Mtianeti,2008,Urban,24.8
+Mtskheta-Mtianeti,2008,Rural,68.3
+Mtskheta-Mtianeti,2009,Total,92.1
+Mtskheta-Mtianeti,2009,Urban,22.0
+Mtskheta-Mtianeti,2009,Rural,70.1
+Mtskheta-Mtianeti,2010,Total,92.5
+Mtskheta-Mtianeti,2010,Urban,21.9
+Mtskheta-Mtianeti,2010,Rural,70.7
+Mtskheta-Mtianeti,2011,Total,93.0
+Mtskheta-Mtianeti,2011,Urban,21.7
+Mtskheta-Mtianeti,2011,Rural,71.3
+Mtskheta-Mtianeti,2012,Total,93.3
+Mtskheta-Mtianeti,2012,Urban,21.6
+Mtskheta-Mtianeti,2012,Rural,71.8
+Mtskheta-Mtianeti,2013,Total,93.5
+Mtskheta-Mtianeti,2013,Urban,21.4
+Mtskheta-Mtianeti,2013,Rural,72.1
+Mtskheta-Mtianeti,2014,Total,94.1
+Mtskheta-Mtianeti,2014,Urban,21.3
+Mtskheta-Mtianeti,2014,Rural,72.8
+Mtskheta-Mtianeti,2015,Total,94.1
+Mtskheta-Mtianeti,2015,Urban,21.5
+Mtskheta-Mtianeti,2015,Rural,72.6
+Mtskheta-Mtianeti,2016,Total,93.8
+Mtskheta-Mtianeti,2016,Urban,21.5
+Mtskheta-Mtianeti,2016,Rural,72.3
+Mtskheta-Mtianeti,2017,Total,93.6
+Mtskheta-Mtianeti,2017,Urban,21.5
+Mtskheta-Mtianeti,2017,Rural,72.1
+Mtskheta-Mtianeti,2018,Total,93.4
+Mtskheta-Mtianeti,2018,Urban,21.5
+Mtskheta-Mtianeti,2018,Rural,71.9
+Mtskheta-Mtianeti,2019,Total,93.1
+Mtskheta-Mtianeti,2019,Urban,21.5
+Mtskheta-Mtianeti,2019,Rural,71.6
+Mtskheta-Mtianeti,2020,Total,92.7
+Mtskheta-Mtianeti,2020,Urban,21.6
+Mtskheta-Mtianeti,2020,Rural,71.1
+Mtskheta-Mtianeti,2021,Total,92.6
+Mtskheta-Mtianeti,2021,Urban,21.7
+Mtskheta-Mtianeti,2021,Rural,70.9
+Mtskheta-Mtianeti,2022,Total,91.5
+Mtskheta-Mtianeti,2022,Urban,21.4
+Mtskheta-Mtianeti,2022,Rural,70.1
+Mtskheta-Mtianeti,2023,Total,92.7
+Mtskheta-Mtianeti,2023,Urban,22.1
+Mtskheta-Mtianeti,2023,Rural,70.6
+Mtskheta-Mtianeti,2024,Total,93.7
+Mtskheta-Mtianeti,2024,Urban,22.5
+Mtskheta-Mtianeti,2024,Rural,71.2
+Mtskheta-Mtianeti,2025,Total,93.9
+Mtskheta-Mtianeti,2025,Urban,22.4
+Mtskheta-Mtianeti,2025,Rural,71.5
+Mtskheta-Mtianeti,2026,Total,93.2
+Mtskheta-Mtianeti,2026,Urban,22.3
+Mtskheta-Mtianeti,2026,Rural,70.9
+Racha-Lechkhumi and Kvemo Svaneti,1994,Total,61.6
+Racha-Lechkhumi and Kvemo Svaneti,1994,Urban,11.6
+Racha-Lechkhumi and Kvemo Svaneti,1994,Rural,50.0
+Racha-Lechkhumi and Kvemo Svaneti,1995,Total,59.0
+Racha-Lechkhumi and Kvemo Svaneti,1995,Urban,11.0
+Racha-Lechkhumi and Kvemo Svaneti,1995,Rural,48.0
+Racha-Lechkhumi and Kvemo Svaneti,1996,Total,55.4
+Racha-Lechkhumi and Kvemo Svaneti,1996,Urban,10.4
+Racha-Lechkhumi and Kvemo Svaneti,1996,Rural,45.1
+Racha-Lechkhumi and Kvemo Svaneti,1997,Total,52.7
+Racha-Lechkhumi and Kvemo Svaneti,1997,Urban,9.2
+Racha-Lechkhumi and Kvemo Svaneti,1997,Rural,43.4
+Racha-Lechkhumi and Kvemo Svaneti,1998,Total,50.1
+Racha-Lechkhumi and Kvemo Svaneti,1998,Urban,8.4
+Racha-Lechkhumi and Kvemo Svaneti,1998,Rural,41.7
+Racha-Lechkhumi and Kvemo Svaneti,1999,Total,48.4
+Racha-Lechkhumi and Kvemo Svaneti,1999,Urban,9.0
+Racha-Lechkhumi and Kvemo Svaneti,1999,Rural,39.5
+Racha-Lechkhumi and Kvemo Svaneti,2000,Total,47.0
+Racha-Lechkhumi and Kvemo Svaneti,2000,Urban,9.6
+Racha-Lechkhumi and Kvemo Svaneti,2000,Rural,37.3
+Racha-Lechkhumi and Kvemo Svaneti,2001,Total,45.3
+Racha-Lechkhumi and Kvemo Svaneti,2001,Urban,8.8
+Racha-Lechkhumi and Kvemo Svaneti,2001,Rural,36.5
+Racha-Lechkhumi and Kvemo Svaneti,2002,Total,44.0
+Racha-Lechkhumi and Kvemo Svaneti,2002,Urban,9.4
+Racha-Lechkhumi and Kvemo Svaneti,2002,Rural,34.6
+Racha-Lechkhumi and Kvemo Svaneti,2003,Total,43.1
+Racha-Lechkhumi and Kvemo Svaneti,2003,Urban,9.2
+Racha-Lechkhumi and Kvemo Svaneti,2003,Rural,33.8
+Racha-Lechkhumi and Kvemo Svaneti,2004,Total,42.2
+Racha-Lechkhumi and Kvemo Svaneti,2004,Urban,9.1
+Racha-Lechkhumi and Kvemo Svaneti,2004,Rural,33.1
+Racha-Lechkhumi and Kvemo Svaneti,2005,Total,40.8
+Racha-Lechkhumi and Kvemo Svaneti,2005,Urban,8.8
+Racha-Lechkhumi and Kvemo Svaneti,2005,Rural,32.0
+Racha-Lechkhumi and Kvemo Svaneti,2006,Total,39.8
+Racha-Lechkhumi and Kvemo Svaneti,2006,Urban,8.6
+Racha-Lechkhumi and Kvemo Svaneti,2006,Rural,31.2
+Racha-Lechkhumi and Kvemo Svaneti,2007,Total,38.9
+Racha-Lechkhumi and Kvemo Svaneti,2007,Urban,8.4
+Racha-Lechkhumi and Kvemo Svaneti,2007,Rural,30.5
+Racha-Lechkhumi and Kvemo Svaneti,2008,Total,37.9
+Racha-Lechkhumi and Kvemo Svaneti,2008,Urban,8.2
+Racha-Lechkhumi and Kvemo Svaneti,2008,Rural,29.8
+Racha-Lechkhumi and Kvemo Svaneti,2009,Total,37.3
+Racha-Lechkhumi and Kvemo Svaneti,2009,Urban,8.0
+Racha-Lechkhumi and Kvemo Svaneti,2009,Rural,29.2
+Racha-Lechkhumi and Kvemo Svaneti,2010,Total,36.3
+Racha-Lechkhumi and Kvemo Svaneti,2010,Urban,7.8
+Racha-Lechkhumi and Kvemo Svaneti,2010,Rural,28.5
+Racha-Lechkhumi and Kvemo Svaneti,2011,Total,35.4
+Racha-Lechkhumi and Kvemo Svaneti,2011,Urban,7.7
+Racha-Lechkhumi and Kvemo Svaneti,2011,Rural,27.8
+Racha-Lechkhumi and Kvemo Svaneti,2012,Total,34.4
+Racha-Lechkhumi and Kvemo Svaneti,2012,Urban,7.4
+Racha-Lechkhumi and Kvemo Svaneti,2012,Rural,27.0
+Racha-Lechkhumi and Kvemo Svaneti,2013,Total,33.5
+Racha-Lechkhumi and Kvemo Svaneti,2013,Urban,7.3
+Racha-Lechkhumi and Kvemo Svaneti,2013,Rural,26.2
+Racha-Lechkhumi and Kvemo Svaneti,2014,Total,32.7
+Racha-Lechkhumi and Kvemo Svaneti,2014,Urban,7.1
+Racha-Lechkhumi and Kvemo Svaneti,2014,Rural,25.6
+Racha-Lechkhumi and Kvemo Svaneti,2015,Total,32.2
+Racha-Lechkhumi and Kvemo Svaneti,2015,Urban,7.1
+Racha-Lechkhumi and Kvemo Svaneti,2015,Rural,25.1
+Racha-Lechkhumi and Kvemo Svaneti,2016,Total,31.8
+Racha-Lechkhumi and Kvemo Svaneti,2016,Urban,7.1
+Racha-Lechkhumi and Kvemo Svaneti,2016,Rural,24.7
+Racha-Lechkhumi and Kvemo Svaneti,2017,Total,31.4
+Racha-Lechkhumi and Kvemo Svaneti,2017,Urban,7.1
+Racha-Lechkhumi and Kvemo Svaneti,2017,Rural,24.3
+Racha-Lechkhumi and Kvemo Svaneti,2018,Total,31.1
+Racha-Lechkhumi and Kvemo Svaneti,2018,Urban,7.0
+Racha-Lechkhumi and Kvemo Svaneti,2018,Rural,24.0
+Racha-Lechkhumi and Kvemo Svaneti,2019,Total,30.8
+Racha-Lechkhumi and Kvemo Svaneti,2019,Urban,7.0
+Racha-Lechkhumi and Kvemo Svaneti,2019,Rural,23.8
+Racha-Lechkhumi and Kvemo Svaneti,2020,Total,30.5
+Racha-Lechkhumi and Kvemo Svaneti,2020,Urban,7.0
+Racha-Lechkhumi and Kvemo Svaneti,2020,Rural,23.5
+Racha-Lechkhumi and Kvemo Svaneti,2021,Total,30.2
+Racha-Lechkhumi and Kvemo Svaneti,2021,Urban,7.0
+Racha-Lechkhumi and Kvemo Svaneti,2021,Rural,23.2
+Racha-Lechkhumi and Kvemo Svaneti,2022,Total,29.6
+Racha-Lechkhumi and Kvemo Svaneti,2022,Urban,7.0
+Racha-Lechkhumi and Kvemo Svaneti,2022,Rural,22.7
+Racha-Lechkhumi and Kvemo Svaneti,2023,Total,29.7
+Racha-Lechkhumi and Kvemo Svaneti,2023,Urban,7.1
+Racha-Lechkhumi and Kvemo Svaneti,2023,Rural,22.6
+Racha-Lechkhumi and Kvemo Svaneti,2024,Total,29.8
+Racha-Lechkhumi and Kvemo Svaneti,2024,Urban,7.2
+Racha-Lechkhumi and Kvemo Svaneti,2024,Rural,22.6
+Racha-Lechkhumi and Kvemo Svaneti,2025,Total,29.8
+Racha-Lechkhumi and Kvemo Svaneti,2025,Urban,7.2
+Racha-Lechkhumi and Kvemo Svaneti,2025,Rural,22.7
+Racha-Lechkhumi and Kvemo Svaneti,2026,Total,29.5
+Racha-Lechkhumi and Kvemo Svaneti,2026,Urban,7.2
+Racha-Lechkhumi and Kvemo Svaneti,2026,Rural,22.3
+Samegrelo-Zemo Svaneti,1994,Total,436.1
+Samegrelo-Zemo Svaneti,1994,Urban,165.5
+Samegrelo-Zemo Svaneti,1994,Rural,270.6
+Samegrelo-Zemo Svaneti,1995,Total,432.0
+Samegrelo-Zemo Svaneti,1995,Urban,165.5
+Samegrelo-Zemo Svaneti,1995,Rural,266.5
+Samegrelo-Zemo Svaneti,1996,Total,422.0
+Samegrelo-Zemo Svaneti,1996,Urban,161.4
+Samegrelo-Zemo Svaneti,1996,Rural,260.7
+Samegrelo-Zemo Svaneti,1997,Total,412.8
+Samegrelo-Zemo Svaneti,1997,Urban,158.3
+Samegrelo-Zemo Svaneti,1997,Rural,254.5
+Samegrelo-Zemo Svaneti,1998,Total,407.6
+Samegrelo-Zemo Svaneti,1998,Urban,156.8
+Samegrelo-Zemo Svaneti,1998,Rural,250.8
+Samegrelo-Zemo Svaneti,1999,Total,408.9
+Samegrelo-Zemo Svaneti,1999,Urban,170.1
+Samegrelo-Zemo Svaneti,1999,Rural,238.9
+Samegrelo-Zemo Svaneti,2000,Total,413.2
+Samegrelo-Zemo Svaneti,2000,Urban,175.8
+Samegrelo-Zemo Svaneti,2000,Rural,237.4
+Samegrelo-Zemo Svaneti,2001,Total,412.6
+Samegrelo-Zemo Svaneti,2001,Urban,176.2
+Samegrelo-Zemo Svaneti,2001,Rural,236.4
+Samegrelo-Zemo Svaneti,2002,Total,416.3
+Samegrelo-Zemo Svaneti,2002,Urban,179.8
+Samegrelo-Zemo Svaneti,2002,Rural,236.5
+Samegrelo-Zemo Svaneti,2003,Total,410.6
+Samegrelo-Zemo Svaneti,2003,Urban,176.2
+Samegrelo-Zemo Svaneti,2003,Rural,234.4
+Samegrelo-Zemo Svaneti,2004,Total,403.7
+Samegrelo-Zemo Svaneti,2004,Urban,172.0
+Samegrelo-Zemo Svaneti,2004,Rural,231.7
+Samegrelo-Zemo Svaneti,2005,Total,397.7
+Samegrelo-Zemo Svaneti,2005,Urban,168.2
+Samegrelo-Zemo Svaneti,2005,Rural,229.5
+Samegrelo-Zemo Svaneti,2006,Total,391.3
+Samegrelo-Zemo Svaneti,2006,Urban,164.3
+Samegrelo-Zemo Svaneti,2006,Rural,227.0
+Samegrelo-Zemo Svaneti,2007,Total,385.6
+Samegrelo-Zemo Svaneti,2007,Urban,160.7
+Samegrelo-Zemo Svaneti,2007,Rural,224.9
+Samegrelo-Zemo Svaneti,2008,Total,378.8
+Samegrelo-Zemo Svaneti,2008,Urban,156.6
+Samegrelo-Zemo Svaneti,2008,Rural,222.2
+Samegrelo-Zemo Svaneti,2009,Total,373.7
+Samegrelo-Zemo Svaneti,2009,Urban,152.6
+Samegrelo-Zemo Svaneti,2009,Rural,221.1
+Samegrelo-Zemo Svaneti,2010,Total,364.9
+Samegrelo-Zemo Svaneti,2010,Urban,147.8
+Samegrelo-Zemo Svaneti,2010,Rural,217.1
+Samegrelo-Zemo Svaneti,2011,Total,356.7
+Samegrelo-Zemo Svaneti,2011,Urban,143.4
+Samegrelo-Zemo Svaneti,2011,Rural,213.3
+Samegrelo-Zemo Svaneti,2012,Total,347.2
+Samegrelo-Zemo Svaneti,2012,Urban,138.5
+Samegrelo-Zemo Svaneti,2012,Rural,208.7
+Samegrelo-Zemo Svaneti,2013,Total,339.8
+Samegrelo-Zemo Svaneti,2013,Urban,134.6
+Samegrelo-Zemo Svaneti,2013,Rural,205.2
+Samegrelo-Zemo Svaneti,2014,Total,335.1
+Samegrelo-Zemo Svaneti,2014,Urban,131.8
+Samegrelo-Zemo Svaneti,2014,Rural,203.3
+Samegrelo-Zemo Svaneti,2015,Total,331.8
+Samegrelo-Zemo Svaneti,2015,Urban,130.6
+Samegrelo-Zemo Svaneti,2015,Rural,201.3
+Samegrelo-Zemo Svaneti,2016,Total,329.2
+Samegrelo-Zemo Svaneti,2016,Urban,130.1
+Samegrelo-Zemo Svaneti,2016,Rural,199.1
+Samegrelo-Zemo Svaneti,2017,Total,326.8
+Samegrelo-Zemo Svaneti,2017,Urban,129.9
+Samegrelo-Zemo Svaneti,2017,Rural,196.9
+Samegrelo-Zemo Svaneti,2018,Total,323.9
+Samegrelo-Zemo Svaneti,2018,Urban,129.7
+Samegrelo-Zemo Svaneti,2018,Rural,194.1
+Samegrelo-Zemo Svaneti,2019,Total,320.6
+Samegrelo-Zemo Svaneti,2019,Urban,129.7
+Samegrelo-Zemo Svaneti,2019,Rural,190.9
+Samegrelo-Zemo Svaneti,2020,Total,316.9
+Samegrelo-Zemo Svaneti,2020,Urban,129.7
+Samegrelo-Zemo Svaneti,2020,Rural,187.2
+Samegrelo-Zemo Svaneti,2021,Total,314.0
+Samegrelo-Zemo Svaneti,2021,Urban,130.2
+Samegrelo-Zemo Svaneti,2021,Rural,183.8
+Samegrelo-Zemo Svaneti,2022,Total,307.8
+Samegrelo-Zemo Svaneti,2022,Urban,129.2
+Samegrelo-Zemo Svaneti,2022,Rural,178.6
+Samegrelo-Zemo Svaneti,2023,Total,309.2
+Samegrelo-Zemo Svaneti,2023,Urban,132.4
+Samegrelo-Zemo Svaneti,2023,Rural,176.9
+Samegrelo-Zemo Svaneti,2024,Total,306.8
+Samegrelo-Zemo Svaneti,2024,Urban,133.3
+Samegrelo-Zemo Svaneti,2024,Rural,173.5
+Samegrelo-Zemo Svaneti,2025,Total,304.7
+Samegrelo-Zemo Svaneti,2025,Urban,134.2
+Samegrelo-Zemo Svaneti,2025,Rural,170.4
+Samegrelo-Zemo Svaneti,2026,Total,297.8
+Samegrelo-Zemo Svaneti,2026,Urban,131.9
+Samegrelo-Zemo Svaneti,2026,Rural,165.9
+Samtskhe-Javakheti,1994,Total,245.1
+Samtskhe-Javakheti,1994,Urban,82.1
+Samtskhe-Javakheti,1994,Rural,163.0
+Samtskhe-Javakheti,1995,Total,233.3
+Samtskhe-Javakheti,1995,Urban,78.7
+Samtskhe-Javakheti,1995,Rural,154.5
+Samtskhe-Javakheti,1996,Total,220.8
+Samtskhe-Javakheti,1996,Urban,74.4
+Samtskhe-Javakheti,1996,Rural,146.4
+Samtskhe-Javakheti,1997,Total,210.1
+Samtskhe-Javakheti,1997,Urban,70.6
+Samtskhe-Javakheti,1997,Rural,139.5
+Samtskhe-Javakheti,1998,Total,202.1
+Samtskhe-Javakheti,1998,Urban,67.8
+Samtskhe-Javakheti,1998,Rural,134.4
+Samtskhe-Javakheti,1999,Total,196.5
+Samtskhe-Javakheti,1999,Urban,65.5
+Samtskhe-Javakheti,1999,Rural,131.1
+Samtskhe-Javakheti,2000,Total,191.7
+Samtskhe-Javakheti,2000,Urban,63.5
+Samtskhe-Javakheti,2000,Rural,128.2
+Samtskhe-Javakheti,2001,Total,185.5
+Samtskhe-Javakheti,2001,Urban,62.9
+Samtskhe-Javakheti,2001,Rural,122.6
+Samtskhe-Javakheti,2002,Total,183.1
+Samtskhe-Javakheti,2002,Urban,64.4
+Samtskhe-Javakheti,2002,Rural,118.7
+Samtskhe-Javakheti,2003,Total,181.7
+Samtskhe-Javakheti,2003,Urban,63.9
+Samtskhe-Javakheti,2003,Rural,117.9
+Samtskhe-Javakheti,2004,Total,180.1
+Samtskhe-Javakheti,2004,Urban,63.2
+Samtskhe-Javakheti,2004,Rural,116.9
+Samtskhe-Javakheti,2005,Total,178.3
+Samtskhe-Javakheti,2005,Urban,62.5
+Samtskhe-Javakheti,2005,Rural,115.8
+Samtskhe-Javakheti,2006,Total,176.6
+Samtskhe-Javakheti,2006,Urban,61.7
+Samtskhe-Javakheti,2006,Rural,114.9
+Samtskhe-Javakheti,2007,Total,175.0
+Samtskhe-Javakheti,2007,Urban,61.0
+Samtskhe-Javakheti,2007,Rural,114.0
+Samtskhe-Javakheti,2008,Total,173.1
+Samtskhe-Javakheti,2008,Urban,60.1
+Samtskhe-Javakheti,2008,Rural,113.0
+Samtskhe-Javakheti,2009,Total,171.5
+Samtskhe-Javakheti,2009,Urban,59.3
+Samtskhe-Javakheti,2009,Rural,112.1
+Samtskhe-Javakheti,2010,Total,169.7
+Samtskhe-Javakheti,2010,Urban,58.5
+Samtskhe-Javakheti,2010,Rural,111.2
+Samtskhe-Javakheti,2011,Total,167.3
+Samtskhe-Javakheti,2011,Urban,57.5
+Samtskhe-Javakheti,2011,Rural,109.8
+Samtskhe-Javakheti,2012,Total,165.0
+Samtskhe-Javakheti,2012,Urban,56.5
+Samtskhe-Javakheti,2012,Rural,108.5
+Samtskhe-Javakheti,2013,Total,163.1
+Samtskhe-Javakheti,2013,Urban,55.7
+Samtskhe-Javakheti,2013,Rural,107.4
+Samtskhe-Javakheti,2014,Total,161.7
+Samtskhe-Javakheti,2014,Urban,55.1
+Samtskhe-Javakheti,2014,Rural,106.5
+Samtskhe-Javakheti,2015,Total,160.3
+Samtskhe-Javakheti,2015,Urban,55.1
+Samtskhe-Javakheti,2015,Rural,105.2
+Samtskhe-Javakheti,2016,Total,159.6
+Samtskhe-Javakheti,2016,Urban,55.2
+Samtskhe-Javakheti,2016,Rural,104.4
+Samtskhe-Javakheti,2017,Total,159.3
+Samtskhe-Javakheti,2017,Urban,55.5
+Samtskhe-Javakheti,2017,Rural,103.7
+Samtskhe-Javakheti,2018,Total,158.6
+Samtskhe-Javakheti,2018,Urban,55.7
+Samtskhe-Javakheti,2018,Rural,102.9
+Samtskhe-Javakheti,2019,Total,157.9
+Samtskhe-Javakheti,2019,Urban,55.4
+Samtskhe-Javakheti,2019,Rural,102.5
+Samtskhe-Javakheti,2020,Total,156.9
+Samtskhe-Javakheti,2020,Urban,55.6
+Samtskhe-Javakheti,2020,Rural,101.3
+Samtskhe-Javakheti,2021,Total,156.3
+Samtskhe-Javakheti,2021,Urban,55.8
+Samtskhe-Javakheti,2021,Rural,100.4
+Samtskhe-Javakheti,2022,Total,154.3
+Samtskhe-Javakheti,2022,Urban,55.5
+Samtskhe-Javakheti,2022,Rural,98.8
+Samtskhe-Javakheti,2023,Total,155.7
+Samtskhe-Javakheti,2023,Urban,56.9
+Samtskhe-Javakheti,2023,Rural,98.7
+Samtskhe-Javakheti,2024,Total,155.3
+Samtskhe-Javakheti,2024,Urban,58.1
+Samtskhe-Javakheti,2024,Rural,97.2
+Samtskhe-Javakheti,2025,Total,155.3
+Samtskhe-Javakheti,2025,Urban,58.4
+Samtskhe-Javakheti,2025,Rural,96.9
+Samtskhe-Javakheti,2026,Total,155.5
+Samtskhe-Javakheti,2026,Urban,58.8
+Samtskhe-Javakheti,2026,Rural,96.7
+Kvemo Kartli,1994,Total,622.0
+Kvemo Kartli,1994,Urban,259.3
+Kvemo Kartli,1994,Rural,362.7
+Kvemo Kartli,1995,Total,592.4
+Kvemo Kartli,1995,Urban,249.0
+Kvemo Kartli,1995,Rural,343.3
+Kvemo Kartli,1996,Total,565.4
+Kvemo Kartli,1996,Urban,237.8
+Kvemo Kartli,1996,Rural,327.6
+Kvemo Kartli,1997,Total,538.6
+Kvemo Kartli,1997,Urban,229.3
+Kvemo Kartli,1997,Rural,309.3
+Kvemo Kartli,1998,Total,516.3
+Kvemo Kartli,1998,Urban,219.6
+Kvemo Kartli,1998,Rural,296.8
+Kvemo Kartli,1999,Total,493.7
+Kvemo Kartli,1999,Urban,199.2
+Kvemo Kartli,1999,Rural,294.5
+Kvemo Kartli,2000,Total,472.0
+Kvemo Kartli,2000,Urban,177.6
+Kvemo Kartli,2000,Rural,294.4
+Kvemo Kartli,2001,Total,454.1
+Kvemo Kartli,2001,Urban,170.9
+Kvemo Kartli,2001,Rural,283.2
+Kvemo Kartli,2002,Total,443.1
+Kvemo Kartli,2002,Urban,183.1
+Kvemo Kartli,2002,Rural,260.0
+Kvemo Kartli,2003,Total,442.0
+Kvemo Kartli,2003,Urban,182.8
+Kvemo Kartli,2003,Rural,259.2
+Kvemo Kartli,2004,Total,441.3
+Kvemo Kartli,2004,Urban,182.4
+Kvemo Kartli,2004,Rural,258.9
+Kvemo Kartli,2005,Total,440.8
+Kvemo Kartli,2005,Urban,182.0
+Kvemo Kartli,2005,Rural,258.8
+Kvemo Kartli,2006,Total,440.1
+Kvemo Kartli,2006,Urban,181.6
+Kvemo Kartli,2006,Rural,258.5
+Kvemo Kartli,2007,Total,421.9
+Kvemo Kartli,2007,Urban,179.9
+Kvemo Kartli,2007,Rural,242.1
+Kvemo Kartli,2008,Total,421.2
+Kvemo Kartli,2008,Urban,179.5
+Kvemo Kartli,2008,Rural,241.8
+Kvemo Kartli,2009,Total,424.0
+Kvemo Kartli,2009,Urban,180.5
+Kvemo Kartli,2009,Rural,243.4
+Kvemo Kartli,2010,Total,422.8
+Kvemo Kartli,2010,Urban,179.9
+Kvemo Kartli,2010,Rural,242.9
+Kvemo Kartli,2011,Total,422.8
+Kvemo Kartli,2011,Urban,179.9
+Kvemo Kartli,2011,Rural,242.9
+Kvemo Kartli,2012,Total,421.5
+Kvemo Kartli,2012,Urban,179.3
+Kvemo Kartli,2012,Rural,242.3
+Kvemo Kartli,2013,Total,421.0
+Kvemo Kartli,2013,Urban,179.0
+Kvemo Kartli,2013,Rural,242.0
+Kvemo Kartli,2014,Total,422.5
+Kvemo Kartli,2014,Urban,179.6
+Kvemo Kartli,2014,Rural,242.9
+Kvemo Kartli,2015,Total,425.2
+Kvemo Kartli,2015,Urban,181.5
+Kvemo Kartli,2015,Rural,243.7
+Kvemo Kartli,2016,Total,426.7
+Kvemo Kartli,2016,Urban,183.1
+Kvemo Kartli,2016,Rural,243.6
+Kvemo Kartli,2017,Total,428.2
+Kvemo Kartli,2017,Urban,184.5
+Kvemo Kartli,2017,Rural,243.7
+Kvemo Kartli,2018,Total,429.2
+Kvemo Kartli,2018,Urban,185.7
+Kvemo Kartli,2018,Rural,243.5
+Kvemo Kartli,2019,Total,429.6
+Kvemo Kartli,2019,Urban,186.7
+Kvemo Kartli,2019,Rural,242.9
+Kvemo Kartli,2020,Total,430.0
+Kvemo Kartli,2020,Urban,187.5
+Kvemo Kartli,2020,Rural,242.5
+Kvemo Kartli,2021,Total,431.5
+Kvemo Kartli,2021,Urban,189.1
+Kvemo Kartli,2021,Rural,242.3
+Kvemo Kartli,2022,Total,428.0
+Kvemo Kartli,2022,Urban,187.7
+Kvemo Kartli,2022,Rural,240.3
+Kvemo Kartli,2023,Total,436.8
+Kvemo Kartli,2023,Urban,193.2
+Kvemo Kartli,2023,Rural,243.6
+Kvemo Kartli,2024,Total,438.9
+Kvemo Kartli,2024,Urban,193.9
+Kvemo Kartli,2024,Rural,245.0
+Kvemo Kartli,2025,Total,441.4
+Kvemo Kartli,2025,Urban,194.4
+Kvemo Kartli,2025,Rural,247.0
+Kvemo Kartli,2026,Total,440.1
+Kvemo Kartli,2026,Urban,192.8
+Kvemo Kartli,2026,Rural,247.3
+Shida Kartli,1994,Total,338.4
+Shida Kartli,1994,Urban,128.7
+Shida Kartli,1994,Rural,209.7
+Shida Kartli,1995,Total,325.8
+Shida Kartli,1995,Urban,125.4
+Shida Kartli,1995,Rural,200.4
+Shida Kartli,1996,Total,316.8
+Shida Kartli,1996,Urban,122.1
+Shida Kartli,1996,Rural,194.6
+Shida Kartli,1997,Total,307.6
+Shida Kartli,1997,Urban,119.8
+Shida Kartli,1997,Rural,187.8
+Shida Kartli,1998,Total,301.3
+Shida Kartli,1998,Urban,118.0
+Shida Kartli,1998,Rural,183.3
+Shida Kartli,1999,Total,295.4
+Shida Kartli,1999,Urban,118.2
+Shida Kartli,1999,Rural,177.2
+Shida Kartli,2000,Total,290.6
+Shida Kartli,2000,Urban,117.1
+Shida Kartli,2000,Rural,173.5
+Shida Kartli,2001,Total,285.0
+Shida Kartli,2001,Urban,112.2
+Shida Kartli,2001,Rural,172.8
+Shida Kartli,2002,Total,279.1
+Shida Kartli,2002,Urban,111.8
+Shida Kartli,2002,Rural,167.4
+Shida Kartli,2003,Total,277.6
+Shida Kartli,2003,Urban,111.2
+Shida Kartli,2003,Rural,166.4
+Shida Kartli,2004,Total,276.5
+Shida Kartli,2004,Urban,110.8
+Shida Kartli,2004,Rural,165.7
+Shida Kartli,2005,Total,274.7
+Shida Kartli,2005,Urban,110.1
+Shida Kartli,2005,Rural,164.6
+Shida Kartli,2006,Total,273.2
+Shida Kartli,2006,Urban,109.5
+Shida Kartli,2006,Rural,163.7
+Shida Kartli,2007,Total,272.1
+Shida Kartli,2007,Urban,109.0
+Shida Kartli,2007,Rural,163.1
+Shida Kartli,2008,Total,270.9
+Shida Kartli,2008,Urban,108.4
+Shida Kartli,2008,Rural,162.4
+Shida Kartli,2009,Total,266.8
+Shida Kartli,2009,Urban,106.7
+Shida Kartli,2009,Rural,160.1
+Shida Kartli,2010,Total,266.0
+Shida Kartli,2010,Urban,106.3
+Shida Kartli,2010,Rural,159.8
+Shida Kartli,2011,Total,266.0
+Shida Kartli,2011,Urban,106.2
+Shida Kartli,2011,Rural,159.8
+Shida Kartli,2012,Total,265.0
+Shida Kartli,2012,Urban,105.7
+Shida Kartli,2012,Rural,159.2
+Shida Kartli,2013,Total,264.1
+Shida Kartli,2013,Urban,105.4
+Shida Kartli,2013,Rural,158.7
+Shida Kartli,2014,Total,263.8
+Shida Kartli,2014,Urban,105.4
+Shida Kartli,2014,Rural,158.5
+Shida Kartli,2015,Total,262.9
+Shida Kartli,2015,Urban,104.9
+Shida Kartli,2015,Rural,158.0
+Shida Kartli,2016,Total,261.7
+Shida Kartli,2016,Urban,104.5
+Shida Kartli,2016,Rural,157.2
+Shida Kartli,2017,Total,260.9
+Shida Kartli,2017,Urban,104.5
+Shida Kartli,2017,Rural,156.4
+Shida Kartli,2018,Total,259.3
+Shida Kartli,2018,Urban,104.2
+Shida Kartli,2018,Rural,155.0
+Shida Kartli,2019,Total,257.5
+Shida Kartli,2019,Urban,104.0
+Shida Kartli,2019,Rural,153.6
+Shida Kartli,2020,Total,255.6
+Shida Kartli,2020,Urban,103.8
+Shida Kartli,2020,Rural,151.8
+Shida Kartli,2021,Total,254.1
+Shida Kartli,2021,Urban,104.0
+Shida Kartli,2021,Rural,150.1
+Shida Kartli,2022,Total,250.5
+Shida Kartli,2022,Urban,103.1
+Shida Kartli,2022,Rural,147.3
+Shida Kartli,2023,Total,251.8
+Shida Kartli,2023,Urban,104.7
+Shida Kartli,2023,Rural,147.1
+Shida Kartli,2024,Total,252.0
+Shida Kartli,2024,Urban,104.9
+Shida Kartli,2024,Rural,147.0
+Shida Kartli,2025,Total,251.3
+Shida Kartli,2025,Urban,105.7
+Shida Kartli,2025,Rural,145.6
+Shida Kartli,2026,Total,248.4
+Shida Kartli,2026,Urban,104.2
+Shida Kartli,2026,Rural,144.2
+- Occupied territories,1994,Total,..
+- Occupied territories,1994,Urban,..
+- Occupied territories,1994,Rural,..
+- Occupied territories,1995,Total,..
+- Occupied territories,1995,Urban,..
+- Occupied territories,1995,Rural,..
+- Occupied territories,1996,Total,..
+- Occupied territories,1996,Urban,..
+- Occupied territories,1996,Rural,..
+- Occupied territories,1997,Total,..
+- Occupied territories,1997,Urban,..
+- Occupied territories,1997,Rural,..
+- Occupied territories,1998,Total,..
+- Occupied territories,1998,Urban,..
+- Occupied territories,1998,Rural,..
+- Occupied territories,1999,Total,..
+- Occupied territories,1999,Urban,..
+- Occupied territories,1999,Rural,..
+- Occupied territories,2000,Total,..
+- Occupied territories,2000,Urban,..
+- Occupied territories,2000,Rural,..
+- Occupied territories,2001,Total,..
+- Occupied territories,2001,Urban,..
+- Occupied territories,2001,Rural,..
+- Occupied territories,2002,Total,..
+- Occupied territories,2002,Urban,..
+- Occupied territories,2002,Rural,..
+- Occupied territories,2003,Total,..
+- Occupied territories,2003,Urban,..
+- Occupied territories,2003,Rural,..
+- Occupied territories,2004,Total,..
+- Occupied territories,2004,Urban,..
+- Occupied territories,2004,Rural,..
+- Occupied territories,2005,Total,..
+- Occupied territories,2005,Urban,..
+- Occupied territories,2005,Rural,..
+- Occupied territories,2006,Total,..
+- Occupied territories,2006,Urban,..
+- Occupied territories,2006,Rural,..
+- Occupied territories,2007,Total,..
+- Occupied territories,2007,Urban,..
+- Occupied territories,2007,Rural,..
+- Occupied territories,2008,Total,..
+- Occupied territories,2008,Urban,..
+- Occupied territories,2008,Rural,..
+- Occupied territories,2009,Total,..
+- Occupied territories,2009,Urban,..
+- Occupied territories,2009,Rural,..
+- Occupied territories,2010,Total,..
+- Occupied territories,2010,Urban,..
+- Occupied territories,2010,Rural,..
+- Occupied territories,2011,Total,..
+- Occupied territories,2011,Urban,..
+- Occupied territories,2011,Rural,..
+- Occupied territories,2012,Total,..
+- Occupied territories,2012,Urban,..
+- Occupied territories,2012,Rural,..
+- Occupied territories,2013,Total,..
+- Occupied territories,2013,Urban,..
+- Occupied territories,2013,Rural,..
+- Occupied territories,2014,Total,..
+- Occupied territories,2014,Urban,..
+- Occupied territories,2014,Rural,..
+- Occupied territories,2015,Total,..
+- Occupied territories,2015,Urban,..
+- Occupied territories,2015,Rural,..
+- Occupied territories,2016,Total,..
+- Occupied territories,2016,Urban,..
+- Occupied territories,2016,Rural,..
+- Occupied territories,2017,Total,..
+- Occupied territories,2017,Urban,..
+- Occupied territories,2017,Rural,..
+- Occupied territories,2018,Total,..
+- Occupied territories,2018,Urban,..
+- Occupied territories,2018,Rural,..
+- Occupied territories,2019,Total,..
+- Occupied territories,2019,Urban,..
+- Occupied territories,2019,Rural,..
+- Occupied territories,2020,Total,..
+- Occupied territories,2020,Urban,..
+- Occupied territories,2020,Rural,..
+- Occupied territories,2021,Total,..
+- Occupied territories,2021,Urban,..
+- Occupied territories,2021,Rural,..
+- Occupied territories,2022,Total,..
+- Occupied territories,2022,Urban,..
+- Occupied territories,2022,Rural,..
+- Occupied territories,2023,Total,..
+- Occupied territories,2023,Urban,..
+- Occupied territories,2023,Rural,..
+- Occupied territories,2024,Total,..
+- Occupied territories,2024,Urban,..
+- Occupied territories,2024,Rural,..
+- Occupied territories,2025,Total,..
+- Occupied territories,2025,Urban,..
+- Occupied territories,2025,Rural,..
+- Occupied territories,2026,Total,..
+- Occupied territories,2026,Urban,..
+- Occupied territories,2026,Rural,..

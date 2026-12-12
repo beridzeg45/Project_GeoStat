@@ -1,0 +1,401 @@
+Category,Year,value
+Wheat flour,2006,97.8
+Wheat flour,2007,116.0
+Wheat flour,2008,127.7
+Wheat flour,2009,91.3
+Wheat flour,2010,101.9
+Wheat flour,2011,118.8
+Wheat flour,2012,93.0
+Wheat flour,2013,104.6
+Wheat flour,2014,99.7
+Wheat flour,2015,105.2
+Wheat flour,2016,99.7
+Wheat flour,2017,102.6
+Wheat flour,2018,102.8
+Wheat flour,2019,113.2
+Wheat flour,2020,115.3
+Wheat flour,2021,117.6
+Wheat flour,2022,130.1
+Wheat flour,2023,98.2
+Wheat flour,2024,98.5
+Wheat flour,2025,105.3
+Bread,2006,100.9
+Bread,2007,114.8
+Bread,2008,123.5
+Bread,2009,94.8
+Bread,2010,106.1
+Bread,2011,112.4
+Bread,2012,96.0
+Bread,2013,100.8
+Bread,2014,98.8
+Bread,2015,100.9
+Bread,2016,101.0
+Bread,2017,100.7
+Bread,2018,102.7
+Bread,2019,112.8
+Bread,2020,102.9
+Bread,2021,110.3
+Bread,2022,126.0
+Bread,2023,99.8
+Bread,2024,96.2
+Bread,2025,112.5
+Bread and cereals,2006,102.0
+Bread and cereals,2007,115.2
+Bread and cereals,2008,121.3
+Bread and cereals,2009,94.8
+Bread and cereals,2010,107.4
+Bread and cereals,2011,115.2
+Bread and cereals,2012,94.1
+Bread and cereals,2013,100.4
+Bread and cereals,2014,99.7
+Bread and cereals,2015,103.1
+Bread and cereals,2016,101.3
+Bread and cereals,2017,101.2
+Bread and cereals,2018,101.8
+Bread and cereals,2019,110.9
+Bread and cereals,2020,107.9
+Bread and cereals,2021,111.7
+Bread and cereals,2022,127.4
+Bread and cereals,2023,101.1
+Bread and cereals,2024,95.9
+Bread and cereals,2025,108.4
+Beef,2006,118.1
+Beef,2007,100.6
+Beef,2008,109.0
+Beef,2009,101.3
+Beef,2010,104.7
+Beef,2011,134.4
+Beef,2012,106.7
+Beef,2013,96.4
+Beef,2014,101.2
+Beef,2015,99.7
+Beef,2016,99.8
+Beef,2017,112.6
+Beef,2018,105.7
+Beef,2019,112.8
+Beef,2020,110.5
+Beef,2021,101.1
+Beef,2022,105.5
+Beef,2023,114.9
+Beef,2024,105.1
+Beef,2025,105.1
+Fresh fish,2006,113.6
+Fresh fish,2007,106.4
+Fresh fish,2008,105.3
+Fresh fish,2009,99.7
+Fresh fish,2010,92.1
+Fresh fish,2011,111.2
+Fresh fish,2012,103.7
+Fresh fish,2013,90.6
+Fresh fish,2014,111.6
+Fresh fish,2015,97.2
+Fresh fish,2016,102.9
+Fresh fish,2017,107.9
+Fresh fish,2018,102.4
+Fresh fish,2019,101.8
+Fresh fish,2020,108.1
+Fresh fish,2021,108.3
+Fresh fish,2022,120.1
+Fresh fish,2023,108.4
+Fresh fish,2024,99.3
+Fresh fish,2025,105.9
+Frozen fish,2006,114.2
+Frozen fish,2007,110.4
+Frozen fish,2008,99.9
+Frozen fish,2009,93.8
+Frozen fish,2010,103.3
+Frozen fish,2011,108.1
+Frozen fish,2012,104.5
+Frozen fish,2013,94.0
+Frozen fish,2014,98.9
+Frozen fish,2015,103.9
+Frozen fish,2016,106.6
+Frozen fish,2017,102.4
+Frozen fish,2018,103.8
+Frozen fish,2019,117.2
+Frozen fish,2020,110.5
+Frozen fish,2021,108.7
+Frozen fish,2022,112.0
+Frozen fish,2023,99.7
+Frozen fish,2024,99.4
+Frozen fish,2025,113.3
+Tinned fish,2006,98.9
+Tinned fish,2007,103.1
+Tinned fish,2008,100.6
+Tinned fish,2009,108.7
+Tinned fish,2010,95.2
+Tinned fish,2011,89.0
+Tinned fish,2012,98.2
+Tinned fish,2013,101.9
+Tinned fish,2014,106.2
+Tinned fish,2015,109.3
+Tinned fish,2016,105.1
+Tinned fish,2017,107.5
+Tinned fish,2018,104.9
+Tinned fish,2019,107.8
+Tinned fish,2020,121.5
+Tinned fish,2021,115.8
+Tinned fish,2022,114.9
+Tinned fish,2023,104.8
+Tinned fish,2024,95.6
+Tinned fish,2025,100.1
+Milk and milk products,2006,114.1
+Milk and milk products,2007,113.6
+Milk and milk products,2008,109.0
+Milk and milk products,2009,93.8
+Milk and milk products,2010,108.4
+Milk and milk products,2011,118.0
+Milk and milk products,2012,102.5
+Milk and milk products,2013,99.3
+Milk and milk products,2014,107.9
+Milk and milk products,2015,99.6
+Milk and milk products,2016,99.0
+Milk and milk products,2017,109.1
+Milk and milk products,2018,101.5
+Milk and milk products,2019,108.5
+Milk and milk products,2020,116.1
+Milk and milk products,2021,109.0
+Milk and milk products,2022,119.6
+Milk and milk products,2023,104.6
+Milk and milk products,2024,97.2
+Milk and milk products,2025,106.9
+Cheese,2006,115.6
+Cheese,2007,114.2
+Cheese,2008,110.1
+Cheese,2009,86.7
+Cheese,2010,112.0
+Cheese,2011,116.0
+Cheese,2012,102.6
+Cheese,2013,98.3
+Cheese,2014,109.9
+Cheese,2015,97.9
+Cheese,2016,97.1
+Cheese,2017,110.8
+Cheese,2018,101.9
+Cheese,2019,113.0
+Cheese,2020,121.9
+Cheese,2021,109.5
+Cheese,2022,120.2
+Cheese,2023,104.0
+Cheese,2024,99.0
+Cheese,2025,107.4
+Egg,2006,145.2
+Egg,2007,86.7
+Egg,2008,108.6
+Egg,2009,96.4
+Egg,2010,103.6
+Egg,2011,105.5
+Egg,2012,97.4
+Egg,2013,99.6
+Egg,2014,96.6
+Egg,2015,103.8
+Egg,2016,100.2
+Egg,2017,105.8
+Egg,2018,103.4
+Egg,2019,102.8
+Egg,2020,105.8
+Egg,2021,126.3
+Egg,2022,111.1
+Egg,2023,106.4
+Egg,2024,98.5
+Egg,2025,103.2
+Butter and fats,2006,101.5
+Butter and fats,2007,115.0
+Butter and fats,2008,127.8
+Butter and fats,2009,83.4
+Butter and fats,2010,109.2
+Butter and fats,2011,121.5
+Butter and fats,2012,96.6
+Butter and fats,2013,96.7
+Butter and fats,2014,95.9
+Butter and fats,2015,109.2
+Butter and fats,2016,104.1
+Butter and fats,2017,106.3
+Butter and fats,2018,103.6
+Butter and fats,2019,101.4
+Butter and fats,2020,113.8
+Butter and fats,2021,136.8
+Butter and fats,2022,116.7
+Butter and fats,2023,83.8
+Butter and fats,2024,92.7
+Butter and fats,2025,115.8
+Butter and spread,2006,96.6
+Butter and spread,2007,102.0
+Butter and spread,2008,104.5
+Butter and spread,2009,100.6
+Butter and spread,2010,104.6
+Butter and spread,2011,117.0
+Butter and spread,2012,99.0
+Butter and spread,2013,98.1
+Butter and spread,2014,100.9
+Butter and spread,2015,104.5
+Butter and spread,2016,107.2
+Butter and spread,2017,109.5
+Butter and spread,2018,110.2
+Butter and spread,2019,102.7
+Butter and spread,2020,110.1
+Butter and spread,2021,112.4
+Butter and spread,2022,114.5
+Butter and spread,2023,105.9
+Butter and spread,2024,100.2
+Butter and spread,2025,109.0
+Sunflower oil,2006,104.4
+Sunflower oil,2007,119.7
+Sunflower oil,2008,146.1
+Sunflower oil,2009,73.5
+Sunflower oil,2010,111.6
+Sunflower oil,2011,124.5
+Sunflower oil,2012,94.3
+Sunflower oil,2013,95.1
+Sunflower oil,2014,91.3
+Sunflower oil,2015,110.5
+Sunflower oil,2016,105.1
+Sunflower oil,2017,101.4
+Sunflower oil,2018,100.4
+Sunflower oil,2019,101.4
+Sunflower oil,2020,116.8
+Sunflower oil,2021,166.1
+Sunflower oil,2022,116.4
+Sunflower oil,2023,68.7
+Sunflower oil,2024,86.5
+Sunflower oil,2025,120.5
+Fruit and vegetables,2006,120.8
+Fruit and vegetables,2007,123.1
+Fruit and vegetables,2008,99.8
+Fruit and vegetables,2009,107.2
+Fruit and vegetables,2010,124.5
+Fruit and vegetables,2011,113.3
+Fruit and vegetables,2012,85.8
+Fruit and vegetables,2013,102.8
+Fruit and vegetables,2014,124.7
+Fruit and vegetables,2015,108.1
+Fruit and vegetables,2016,96.4
+Fruit and vegetables,2017,113.0
+Fruit and vegetables,2018,102.5
+Fruit and vegetables,2019,109.4
+Fruit and vegetables,2020,110.9
+Fruit and vegetables,2021,104.0
+Fruit and vegetables,2022,118.3
+Fruit and vegetables,2023,109.2
+Fruit and vegetables,2024,104.4
+Fruit and vegetables,2025,113.3
+Potato,2006,135.6
+Potato,2007,115.9
+Potato,2008,95.3
+Potato,2009,109.2
+Potato,2010,135.2
+Potato,2011,135.1
+Potato,2012,72.5
+Potato,2013,104.0
+Potato,2014,145.0
+Potato,2015,85.6
+Potato,2016,83.7
+Potato,2017,111.7
+Potato,2018,106.9
+Potato,2019,117.8
+Potato,2020,101.3
+Potato,2021,99.9
+Potato,2022,123.5
+Potato,2023,106.1
+Potato,2024,79.7
+Potato,2025,116.7
+"Sugar, coffee, tea",2006,121.4
+"Sugar, coffee, tea",2007,95.0
+"Sugar, coffee, tea",2008,98.7
+"Sugar, coffee, tea",2009,118.0
+"Sugar, coffee, tea",2010,123.9
+"Sugar, coffee, tea",2011,114.9
+"Sugar, coffee, tea",2012,89.4
+"Sugar, coffee, tea",2013,91.6
+"Sugar, coffee, tea",2014,100.5
+"Sugar, coffee, tea",2015,103.8
+"Sugar, coffee, tea",2016,111.0
+"Sugar, coffee, tea",2017,107.4
+"Sugar, coffee, tea",2018,93.1
+"Sugar, coffee, tea",2019,106.1
+"Sugar, coffee, tea",2020,111.2
+"Sugar, coffee, tea",2021,116.2
+"Sugar, coffee, tea",2022,119.2
+"Sugar, coffee, tea",2023,99.5
+"Sugar, coffee, tea",2024,103.2
+"Sugar, coffee, tea",2025,107.4
+Soft drinks,2006,103.8
+Soft drinks,2007,100.9
+Soft drinks,2008,104.6
+Soft drinks,2009,106.0
+Soft drinks,2010,105.1
+Soft drinks,2011,111.1
+Soft drinks,2012,103.9
+Soft drinks,2013,99.3
+Soft drinks,2014,100.5
+Soft drinks,2015,103.7
+Soft drinks,2016,104.6
+Soft drinks,2017,104.4
+Soft drinks,2018,101.6
+Soft drinks,2019,104.5
+Soft drinks,2020,108.8
+Soft drinks,2021,109.0
+Soft drinks,2022,120.6
+Soft drinks,2023,106.1
+Soft drinks,2024,104.7
+Soft drinks,2025,109.8
+Strong drinks,2006,105.0
+Strong drinks,2007,109.9
+Strong drinks,2008,109.4
+Strong drinks,2009,103.1
+Strong drinks,2010,110.9
+Strong drinks,2011,115.9
+Strong drinks,2012,102.6
+Strong drinks,2013,102.7
+Strong drinks,2014,101.2
+Strong drinks,2015,110.8
+Strong drinks,2016,107.0
+Strong drinks,2017,101.8
+Strong drinks,2018,101.5
+Strong drinks,2019,102.2
+Strong drinks,2020,104.7
+Strong drinks,2021,106.5
+Strong drinks,2022,108.2
+Strong drinks,2023,107.5
+Strong drinks,2024,105.9
+Strong drinks,2025,103.9
+Outdoor meals and drinks,2006,106.0
+Outdoor meals and drinks,2007,106.7
+Outdoor meals and drinks,2008,107.3
+Outdoor meals and drinks,2009,110.1
+Outdoor meals and drinks,2010,105.4
+Outdoor meals and drinks,2011,107.8
+Outdoor meals and drinks,2012,105.4
+Outdoor meals and drinks,2013,102.8
+Outdoor meals and drinks,2014,103.6
+Outdoor meals and drinks,2015,104.2
+Outdoor meals and drinks,2016,105.7
+Outdoor meals and drinks,2017,103.4
+Outdoor meals and drinks,2018,103.9
+Outdoor meals and drinks,2019,105.1
+Outdoor meals and drinks,2020,107.9
+Outdoor meals and drinks,2021,110.4
+Outdoor meals and drinks,2022,114.5
+Outdoor meals and drinks,2023,110.0
+Outdoor meals and drinks,2024,107.0
+Outdoor meals and drinks,2025,107.1
+Tobacco products,2006,104.7
+Tobacco products,2007,90.0
+Tobacco products,2008,99.4
+Tobacco products,2009,99.9
+Tobacco products,2010,107.5
+Tobacco products,2011,106.0
+Tobacco products,2012,100.3
+Tobacco products,2013,105.5
+Tobacco products,2014,108.5
+Tobacco products,2015,111.0
+Tobacco products,2016,118.5
+Tobacco products,2017,136.1
+Tobacco products,2018,110.2
+Tobacco products,2019,133.6
+Tobacco products,2020,108.4
+Tobacco products,2021,107.8
+Tobacco products,2022,106.6
+Tobacco products,2023,105.2
+Tobacco products,2024,102.8
+Tobacco products,2025,104.9

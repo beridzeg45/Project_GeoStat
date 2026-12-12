@@ -1,0 +1,361 @@
+Economic Activity,Years,Sex,value
+Total,2020,Total,1241.8
+Total,2020,Women,546.9
+Total,2020,Men,695.0
+Total,2021,Total,1217.4
+Total,2021,Women,536.4
+Total,2021,Men,681.0
+Total,2022,Total,1283.7
+Total,2022,Women,568.9
+Total,2022,Men,714.8
+Total,2023,Total,1334.6
+Total,2023,Women,597.8
+Total,2023,Men,736.8
+Total,2024,Total,1402.5
+Total,2024,Women,636.7
+Total,2024,Men,765.8
+Total,2025,Total,1389.7
+Total,2025,Women,619.5
+Total,2025,Men,770.2
+"Agriculture, forestry and fishing",2020,Total,246.3
+"Agriculture, forestry and fishing",2020,Women,90.3
+"Agriculture, forestry and fishing",2020,Men,156.0
+"Agriculture, forestry and fishing",2021,Total,230.3
+"Agriculture, forestry and fishing",2021,Women,80.7
+"Agriculture, forestry and fishing",2021,Men,149.6
+"Agriculture, forestry and fishing",2022,Total,229.2
+"Agriculture, forestry and fishing",2022,Women,84.1
+"Agriculture, forestry and fishing",2022,Men,145.1
+"Agriculture, forestry and fishing",2023,Total,220.7
+"Agriculture, forestry and fishing",2023,Women,84.3
+"Agriculture, forestry and fishing",2023,Men,136.4
+"Agriculture, forestry and fishing",2024,Total,225.0
+"Agriculture, forestry and fishing",2024,Women,84.8
+"Agriculture, forestry and fishing",2024,Men,140.3
+"Agriculture, forestry and fishing",2025,Total,218.3
+"Agriculture, forestry and fishing",2025,Women,79.8
+"Agriculture, forestry and fishing",2025,Men,138.5
+Industry,2020,Total,141.3
+Industry,2020,Women,42.8
+Industry,2020,Men,98.5
+Industry,2021,Total,137.2
+Industry,2021,Women,42.1
+Industry,2021,Men,95.1
+Industry,2022,Total,152.4
+Industry,2022,Women,50.6
+Industry,2022,Men,101.8
+Industry,2023,Total,163.1
+Industry,2023,Women,56.0
+Industry,2023,Men,107.1
+Industry,2024,Total,180.3
+Industry,2024,Women,62.8
+Industry,2024,Men,117.5
+Industry,2025,Total,183.9
+Industry,2025,Women,61.8
+Industry,2025,Men,122.1
+Construction,2020,Total,85.2
+Construction,2020,Women,3.4
+Construction,2020,Men,81.9
+Construction,2021,Total,94.4
+Construction,2021,Women,2.7
+Construction,2021,Men,91.7
+Construction,2022,Total,108.6
+Construction,2022,Women,4.2
+Construction,2022,Men,104.4
+Construction,2023,Total,117.9
+Construction,2023,Women,5.3
+Construction,2023,Men,112.6
+Construction,2024,Total,124.3
+Construction,2024,Women,5.1
+Construction,2024,Men,119.2
+Construction,2025,Total,122.6
+Construction,2025,Women,6.0
+Construction,2025,Men,116.6
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2020,Total,188.0
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2020,Women,93.7
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2020,Men,94.3
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2021,Total,180.7
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2021,Women,89.9
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2021,Men,90.8
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2022,Total,192.7
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2022,Women,93.2
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2022,Men,99.5
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2023,Total,206.4
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2023,Women,100.1
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2023,Men,106.3
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2024,Total,225.6
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2024,Women,107.3
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2024,Men,118.3
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2025,Total,212.5
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2025,Women,103.9
+Wholesale and retail trade; repair of motor vehicles and motorcycles,2025,Men,108.7
+Transportation and storage,2020,Total,79.1
+Transportation and storage,2020,Women,7.9
+Transportation and storage,2020,Men,71.2
+Transportation and storage,2021,Total,76.4
+Transportation and storage,2021,Women,8.2
+Transportation and storage,2021,Men,68.2
+Transportation and storage,2022,Total,80.5
+Transportation and storage,2022,Women,10.1
+Transportation and storage,2022,Men,70.5
+Transportation and storage,2023,Total,85.7
+Transportation and storage,2023,Women,10.0
+Transportation and storage,2023,Men,75.8
+Transportation and storage,2024,Total,85.4
+Transportation and storage,2024,Women,9.7
+Transportation and storage,2024,Men,75.7
+Transportation and storage,2025,Total,89.7
+Transportation and storage,2025,Women,9.1
+Transportation and storage,2025,Men,80.6
+Accommodation and food service activities,2020,Total,36.0
+Accommodation and food service activities,2020,Women,21.5
+Accommodation and food service activities,2020,Men,14.5
+Accommodation and food service activities,2021,Total,33.4
+Accommodation and food service activities,2021,Women,19.9
+Accommodation and food service activities,2021,Men,13.5
+Accommodation and food service activities,2022,Total,42.6
+Accommodation and food service activities,2022,Women,24.7
+Accommodation and food service activities,2022,Men,17.9
+Accommodation and food service activities,2023,Total,50.5
+Accommodation and food service activities,2023,Women,30.6
+Accommodation and food service activities,2023,Men,19.9
+Accommodation and food service activities,2024,Total,61.5
+Accommodation and food service activities,2024,Women,39.3
+Accommodation and food service activities,2024,Men,22.2
+Accommodation and food service activities,2025,Total,59.7
+Accommodation and food service activities,2025,Women,35.7
+Accommodation and food service activities,2025,Men,24.0
+Information and communication,2020,Total,19.7
+Information and communication,2020,Women,9.4
+Information and communication,2020,Men,10.3
+Information and communication,2021,Total,18.1
+Information and communication,2021,Women,7.3
+Information and communication,2021,Men,10.8
+Information and communication,2022,Total,15.3
+Information and communication,2022,Women,5.8
+Information and communication,2022,Men,9.5
+Information and communication,2023,Total,20.9
+Information and communication,2023,Women,8.8
+Information and communication,2023,Men,12.1
+Information and communication,2024,Total,15.9
+Information and communication,2024,Women,6.7
+Information and communication,2024,Men,9.2
+Information and communication,2025,Total,15.1
+Information and communication,2025,Women,6.2
+Information and communication,2025,Men,8.9
+Financial and insurance activities,2020,Total,29.9
+Financial and insurance activities,2020,Women,19.0
+Financial and insurance activities,2020,Men,10.9
+Financial and insurance activities,2021,Total,29.5
+Financial and insurance activities,2021,Women,18.5
+Financial and insurance activities,2021,Men,11.0
+Financial and insurance activities,2022,Total,29.4
+Financial and insurance activities,2022,Women,19.1
+Financial and insurance activities,2022,Men,10.3
+Financial and insurance activities,2023,Total,30.8
+Financial and insurance activities,2023,Women,18.8
+Financial and insurance activities,2023,Men,12.0
+Financial and insurance activities,2024,Total,35.8
+Financial and insurance activities,2024,Women,21.6
+Financial and insurance activities,2024,Men,14.2
+Financial and insurance activities,2025,Total,33.7
+Financial and insurance activities,2025,Women,18.4
+Financial and insurance activities,2025,Men,15.3
+Real estate activities,2020,Total,3.2
+Real estate activities,2020,Women,0.8
+Real estate activities,2020,Men,2.5
+Real estate activities,2021,Total,5.2
+Real estate activities,2021,Women,2.6
+Real estate activities,2021,Men,2.6
+Real estate activities,2022,Total,3.4
+Real estate activities,2022,Women,1.0
+Real estate activities,2022,Men,2.3
+Real estate activities,2023,Total,3.7
+Real estate activities,2023,Women,0.6
+Real estate activities,2023,Men,3.1
+Real estate activities,2024,Total,3.8
+Real estate activities,2024,Women,1.2
+Real estate activities,2024,Men,2.6
+Real estate activities,2025,Total,5.1
+Real estate activities,2025,Women,2.7
+Real estate activities,2025,Men,2.4
+"Professional, scientific and technical activities",2020,Total,19.2
+"Professional, scientific and technical activities",2020,Women,8.8
+"Professional, scientific and technical activities",2020,Men,10.3
+"Professional, scientific and technical activities",2021,Total,21.5
+"Professional, scientific and technical activities",2021,Women,12.4
+"Professional, scientific and technical activities",2021,Men,9.0
+"Professional, scientific and technical activities",2022,Total,22.6
+"Professional, scientific and technical activities",2022,Women,12.4
+"Professional, scientific and technical activities",2022,Men,10.2
+"Professional, scientific and technical activities",2023,Total,22.6
+"Professional, scientific and technical activities",2023,Women,10.6
+"Professional, scientific and technical activities",2023,Men,12.0
+"Professional, scientific and technical activities",2024,Total,26.8
+"Professional, scientific and technical activities",2024,Women,12.8
+"Professional, scientific and technical activities",2024,Men,14.0
+"Professional, scientific and technical activities",2025,Total,25.9
+"Professional, scientific and technical activities",2025,Women,11.7
+"Professional, scientific and technical activities",2025,Men,14.1
+Administrative and support service activities,2020,Total,19.6
+Administrative and support service activities,2020,Women,7.6
+Administrative and support service activities,2020,Men,11.9
+Administrative and support service activities,2021,Total,19.4
+Administrative and support service activities,2021,Women,6.4
+Administrative and support service activities,2021,Men,13.0
+Administrative and support service activities,2022,Total,23.0
+Administrative and support service activities,2022,Women,9.8
+Administrative and support service activities,2022,Men,13.2
+Administrative and support service activities,2023,Total,24.2
+Administrative and support service activities,2023,Women,9.9
+Administrative and support service activities,2023,Men,14.2
+Administrative and support service activities,2024,Total,24.6
+Administrative and support service activities,2024,Women,9.1
+Administrative and support service activities,2024,Men,15.5
+Administrative and support service activities,2025,Total,24.5
+Administrative and support service activities,2025,Women,8.2
+Administrative and support service activities,2025,Men,16.3
+Public administration and defence; compulsory social security,2020,Total,94.5
+Public administration and defence; compulsory social security,2020,Women,28.7
+Public administration and defence; compulsory social security,2020,Men,65.8
+Public administration and defence; compulsory social security,2021,Total,92.4
+Public administration and defence; compulsory social security,2021,Women,31.2
+Public administration and defence; compulsory social security,2021,Men,61.2
+Public administration and defence; compulsory social security,2022,Total,91.6
+Public administration and defence; compulsory social security,2022,Women,29.5
+Public administration and defence; compulsory social security,2022,Men,62.1
+Public administration and defence; compulsory social security,2023,Total,92.2
+Public administration and defence; compulsory social security,2023,Women,29.2
+Public administration and defence; compulsory social security,2023,Men,63.0
+Public administration and defence; compulsory social security,2024,Total,87.4
+Public administration and defence; compulsory social security,2024,Women,28.0
+Public administration and defence; compulsory social security,2024,Men,59.4
+Public administration and defence; compulsory social security,2025,Total,87.0
+Public administration and defence; compulsory social security,2025,Women,27.5
+Public administration and defence; compulsory social security,2025,Men,59.5
+Education,2020,Total,145.8
+Education,2020,Women,117.1
+Education,2020,Men,28.7
+Education,2021,Total,145.9
+Education,2021,Women,118.8
+Education,2021,Men,27.0
+Education,2022,Total,149.9
+Education,2022,Women,121.5
+Education,2022,Men,28.5
+Education,2023,Total,153.8
+Education,2023,Women,128.9
+Education,2023,Men,24.9
+Education,2024,Total,164.8
+Education,2024,Women,141.8
+Education,2024,Men,22.9
+Education,2025,Total,168.1
+Education,2025,Women,143.9
+Education,2025,Men,24.2
+Human health and social work activities,2020,Total,62.0
+Human health and social work activities,2020,Women,49.8
+Human health and social work activities,2020,Men,12.1
+Human health and social work activities,2021,Total,66.3
+Human health and social work activities,2021,Women,55.1
+Human health and social work activities,2021,Men,11.3
+Human health and social work activities,2022,Total,69.9
+Human health and social work activities,2022,Women,56.8
+Human health and social work activities,2022,Men,13.0
+Human health and social work activities,2023,Total,70.6
+Human health and social work activities,2023,Women,56.5
+Human health and social work activities,2023,Men,14.1
+Human health and social work activities,2024,Total,60.6
+Human health and social work activities,2024,Women,51.4
+Human health and social work activities,2024,Men,9.2
+Human health and social work activities,2025,Total,58.8
+Human health and social work activities,2025,Women,49.6
+Human health and social work activities,2025,Men,9.2
+"Arts, entertainment and recreation",2020,Total,30.0
+"Arts, entertainment and recreation",2020,Women,16.4
+"Arts, entertainment and recreation",2020,Men,13.6
+"Arts, entertainment and recreation",2021,Total,28.7
+"Arts, entertainment and recreation",2021,Women,15.4
+"Arts, entertainment and recreation",2021,Men,13.3
+"Arts, entertainment and recreation",2022,Total,31.3
+"Arts, entertainment and recreation",2022,Women,15.8
+"Arts, entertainment and recreation",2022,Men,15.5
+"Arts, entertainment and recreation",2023,Total,30.4
+"Arts, entertainment and recreation",2023,Women,15.9
+"Arts, entertainment and recreation",2023,Men,14.6
+"Arts, entertainment and recreation",2024,Total,32.4
+"Arts, entertainment and recreation",2024,Women,17.6
+"Arts, entertainment and recreation",2024,Men,14.8
+"Arts, entertainment and recreation",2025,Total,35.9
+"Arts, entertainment and recreation",2025,Women,18.0
+"Arts, entertainment and recreation",2025,Men,17.9
+Other service activities,2020,Total,25.0
+Other service activities,2020,Women,14.5
+Other service activities,2020,Men,10.5
+Other service activities,2021,Total,22.1
+Other service activities,2021,Women,11.8
+Other service activities,2021,Men,10.4
+Other service activities,2022,Total,22.4
+Other service activities,2022,Women,12.9
+Other service activities,2022,Men,9.5
+Other service activities,2023,Total,21.7
+Other service activities,2023,Women,14.6
+Other service activities,2023,Men,7.1
+Other service activities,2024,Total,28.6
+Other service activities,2024,Women,19.1
+Other service activities,2024,Men,9.5
+Other service activities,2025,Total,30.3
+Other service activities,2025,Women,19.5
+Other service activities,2025,Men,10.8
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2020,Total,15.0
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2020,Women,14.8
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2020,Men,0.3
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2021,Total,12.9
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2021,Women,12.7
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2021,Men,0.3
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2022,Total,17.0
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2022,Women,16.9
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2022,Men,0.1
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2023,Total,17.2
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2023,Women,17.0
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2023,Men,0.2
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2024,Total,17.7
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2024,Women,17.1
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2024,Men,0.6
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2025,Total,16.3
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2025,Women,16.1
+Activities of households as employers; Undifferentiated goods&services-producing activities of households for own use,2025,Men,0.2
+Activities of extra-territorial organisations and bodies,2020,Total,2.0
+Activities of extra-territorial organisations and bodies,2020,Women,0.5
+Activities of extra-territorial organisations and bodies,2020,Men,1.5
+Activities of extra-territorial organisations and bodies,2021,Total,2.7
+Activities of extra-territorial organisations and bodies,2021,Women,0.8
+Activities of extra-territorial organisations and bodies,2021,Men,1.9
+Activities of extra-territorial organisations and bodies,2022,Total,1.5
+Activities of extra-territorial organisations and bodies,2022,Women,0.3
+Activities of extra-territorial organisations and bodies,2022,Men,1.1
+Activities of extra-territorial organisations and bodies,2023,Total,2.3
+Activities of extra-territorial organisations and bodies,2023,Women,0.8
+Activities of extra-territorial organisations and bodies,2023,Men,1.5
+Activities of extra-territorial organisations and bodies,2024,Total,1.9
+Activities of extra-territorial organisations and bodies,2024,Women,1.4
+Activities of extra-territorial organisations and bodies,2024,Men,0.5
+Activities of extra-territorial organisations and bodies,2025,Total,2.2
+Activities of extra-territorial organisations and bodies,2025,Women,1.1
+Activities of extra-territorial organisations and bodies,2025,Men,1.1
+Not identified,2020,Total,-
+Not identified,2020,Women,-
+Not identified,2020,Men,-
+Not identified,2021,Total,0.3
+Not identified,2021,Women,-
+Not identified,2021,Men,0.3
+Not identified,2022,Total,0.3
+Not identified,2022,Women,-
+Not identified,2022,Men,0.3
+Not identified,2023,Total,-
+Not identified,2023,Women,-
+Not identified,2023,Men,-
+Not identified,2024,Total,0.0
+Not identified,2024,Women,-
+Not identified,2024,Men,0.0
+Not identified,2025,Total,0.0
+Not identified,2025,Women,0.0
+Not identified,2025,Men,-
