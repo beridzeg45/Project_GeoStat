@@ -1,0 +1,505 @@
+Region,Years,Gender,value
+Georgia,2008,Women,21309
+Georgia,2008,Men,174864
+Georgia,2009,Women,17669
+Georgia,2009,Men,139322
+Georgia,2010,Women,21666
+Georgia,2010,Men,167327
+Georgia,2011,Women,...
+Georgia,2011,Men,...
+Georgia,2012,Women,...
+Georgia,2012,Men,...
+Georgia,2013,Women,100621
+Georgia,2013,Men,700726
+Georgia,2014,Women,117698
+Georgia,2014,Men,764479
+Georgia,2015,Women,134883
+Georgia,2015,Men,821194
+Georgia,2016,Women,154994
+Georgia,2016,Men,875537
+Georgia,2017,Women,168474
+Georgia,2017,Men,910370
+Georgia,2018,Women,180956
+Georgia,2018,Men,944555
+Georgia,2019,Women,190599
+Georgia,2019,Men,980313
+Georgia,2020,Women,206728
+Georgia,2020,Men,1030535
+Georgia,2021,Women,225967
+Georgia,2021,Men,1089734
+Georgia,2022,Women,241845
+Georgia,2022,Men,1151248
+Georgia,2023,Women,266402
+Georgia,2023,Men,1237319
+Georgia,2024,Women,292670
+Georgia,2024,Men,1321643
+Georgia,2025,Women,324031
+Georgia,2025,Men,1413366
+Abkhazia AR,2008,Women,638
+Abkhazia AR,2008,Men,4967
+Abkhazia AR,2009,Women,718
+Abkhazia AR,2009,Men,4344
+Abkhazia AR,2010,Women,874
+Abkhazia AR,2010,Men,5172
+Abkhazia AR,2011,Women,2079
+Abkhazia AR,2011,Men,14833
+Abkhazia AR,2012,Women,2532
+Abkhazia AR,2012,Men,16277
+Abkhazia AR,2013,Women,2798
+Abkhazia AR,2013,Men,16845
+Abkhazia AR,2014,Women,3034
+Abkhazia AR,2014,Men,17150
+Abkhazia AR,2015,Women,2879
+Abkhazia AR,2015,Men,14797
+Abkhazia AR,2016,Women,2985
+Abkhazia AR,2016,Men,14712
+Abkhazia AR,2017,Women,2915
+Abkhazia AR,2017,Men,14282
+Abkhazia AR,2018,Women,2760
+Abkhazia AR,2018,Men,13447
+Abkhazia AR,2019,Women,2329
+Abkhazia AR,2019,Men,11772
+Abkhazia AR,2020,Women,2114
+Abkhazia AR,2020,Men,11115
+Abkhazia AR,2021,Women,1817
+Abkhazia AR,2021,Men,9766
+Abkhazia AR,2022,Women,1689
+Abkhazia AR,2022,Men,9446
+Abkhazia AR,2023,Women,1766
+Abkhazia AR,2023,Men,9880
+Abkhazia AR,2024,Women,1782
+Abkhazia AR,2024,Men,10048
+Abkhazia AR,2025,Women,1804
+Abkhazia AR,2025,Men,10093
+Adjara AR,2008,Women,1281
+Adjara AR,2008,Men,11985
+Adjara AR,2009,Women,1131
+Adjara AR,2009,Men,9547
+Adjara AR,2010,Women,1626
+Adjara AR,2010,Men,13096
+Adjara AR,2011,Women,5016
+Adjara AR,2011,Men,47243
+Adjara AR,2012,Women,5829
+Adjara AR,2012,Men,50972
+Adjara AR,2013,Women,6792
+Adjara AR,2013,Men,55859
+Adjara AR,2014,Women,8197
+Adjara AR,2014,Men,61706
+Adjara AR,2015,Women,9586
+Adjara AR,2015,Men,67288
+Adjara AR,2016,Women,11494
+Adjara AR,2016,Men,73663
+Adjara AR,2017,Women,12764
+Adjara AR,2017,Men,77685
+Adjara AR,2018,Women,13901
+Adjara AR,2018,Men,80751
+Adjara AR,2019,Women,14815
+Adjara AR,2019,Men,83533
+Adjara AR,2020,Women,16181
+Adjara AR,2020,Men,87199
+Adjara AR,2021,Women,17860
+Adjara AR,2021,Men,91235
+Adjara AR,2022,Women,19781
+Adjara AR,2022,Men,97768
+Adjara AR,2023,Women,20364
+Adjara AR,2023,Men,103972
+Adjara AR,2024,Women,19597
+Adjara AR,2024,Men,103130
+Adjara AR,2025,Women,18668
+Adjara AR,2025,Men,101282
+Guria,2008,Women,209
+Guria,2008,Men,2641
+Guria,2009,Women,206
+Guria,2009,Men,2378
+Guria,2010,Women,272
+Guria,2010,Men,3040
+Guria,2011,Women,1236
+Guria,2011,Men,13396
+Guria,2012,Women,1429
+Guria,2012,Men,15246
+Guria,2013,Women,1653
+Guria,2013,Men,17016
+Guria,2014,Women,2026
+Guria,2014,Men,19336
+Guria,2015,Women,2423
+Guria,2015,Men,21147
+Guria,2016,Women,2868
+Guria,2016,Men,23445
+Guria,2017,Women,3260
+Guria,2017,Men,24883
+Guria,2018,Women,3571
+Guria,2018,Men,25989
+Guria,2019,Women,3800
+Guria,2019,Men,27265
+Guria,2020,Women,4118
+Guria,2020,Men,28726
+Guria,2021,Women,4585
+Guria,2021,Men,30672
+Guria,2022,Women,4991
+Guria,2022,Men,32469
+Guria,2023,Women,4948
+Guria,2023,Men,33912
+Guria,2024,Women,4898
+Guria,2024,Men,34620
+Guria,2025,Women,4833
+Guria,2025,Men,34880
+Tbilisi,2008,Women,12939
+Tbilisi,2008,Men,71134
+Tbilisi,2009,Women,10155
+Tbilisi,2009,Men,52763
+Tbilisi,2010,Women,11762
+Tbilisi,2010,Men,60001
+Tbilisi,2011,Women,43468
+Tbilisi,2011,Men,196386
+Tbilisi,2012,Women,47428
+Tbilisi,2012,Men,202874
+Tbilisi,2013,Women,52786
+Tbilisi,2013,Men,215347
+Tbilisi,2014,Women,60478
+Tbilisi,2014,Men,230837
+Tbilisi,2015,Women,68585
+Tbilisi,2015,Men,247520
+Tbilisi,2016,Women,77177
+Tbilisi,2016,Men,261122
+Tbilisi,2017,Women,82166
+Tbilisi,2017,Men,266960
+Tbilisi,2018,Women,86347
+Tbilisi,2018,Men,272804
+Tbilisi,2019,Women,89178
+Tbilisi,2019,Men,278194
+Tbilisi,2020,Women,95292
+Tbilisi,2020,Men,290187
+Tbilisi,2021,Women,102220
+Tbilisi,2021,Men,301919
+Tbilisi,2022,Women,107819
+Tbilisi,2022,Men,315211
+Tbilisi,2023,Women,131641
+Tbilisi,2023,Men,362095
+Tbilisi,2024,Women,161378
+Tbilisi,2024,Men,441992
+Tbilisi,2025,Women,196731
+Tbilisi,2025,Men,538479
+Imereti,2008,Women,1639
+Imereti,2008,Men,22020
+Imereti,2009,Women,1494
+Imereti,2009,Men,18737
+Imereti,2010,Women,2098
+Imereti,2010,Men,22973
+Imereti,2011,Women,8426
+Imereti,2011,Men,83681
+Imereti,2012,Women,9596
+Imereti,2012,Men,91227
+Imereti,2013,Women,10997
+Imereti,2013,Men,99620
+Imereti,2014,Women,13103
+Imereti,2014,Men,109480
+Imereti,2015,Women,15266
+Imereti,2015,Men,117753
+Imereti,2016,Women,18116
+Imereti,2016,Men,125912
+Imereti,2017,Women,20068
+Imereti,2017,Men,131556
+Imereti,2018,Women,22050
+Imereti,2018,Men,137032
+Imereti,2019,Women,23692
+Imereti,2019,Men,143081
+Imereti,2020,Women,26361
+Imereti,2020,Men,152295
+Imereti,2021,Women,29576
+Imereti,2021,Men,162538
+Imereti,2022,Women,31661
+Imereti,2022,Men,170686
+Imereti,2023,Women,31713
+Imereti,2023,Men,177713
+Imereti,2024,Women,30905
+Imereti,2024,Men,177881
+Imereti,2025,Women,29902
+Imereti,2025,Men,175847
+Kakheti,2008,Women,760
+Kakheti,2008,Men,13400
+Kakheti,2009,Women,680
+Kakheti,2009,Men,11545
+Kakheti,2010,Women,911
+Kakheti,2010,Men,14710
+Kakheti,2011,Women,3131
+Kakheti,2011,Men,49809
+Kakheti,2012,Women,3662
+Kakheti,2012,Men,57443
+Kakheti,2013,Women,4503
+Kakheti,2013,Men,66859
+Kakheti,2014,Women,5663
+Kakheti,2014,Men,74325
+Kakheti,2015,Women,6844
+Kakheti,2015,Men,80733
+Kakheti,2016,Women,8313
+Kakheti,2016,Men,85955
+Kakheti,2017,Women,9445
+Kakheti,2017,Men,90667
+Kakheti,2018,Women,10820
+Kakheti,2018,Men,96831
+Kakheti,2019,Women,11823
+Kakheti,2019,Men,103534
+Kakheti,2020,Women,13146
+Kakheti,2020,Men,110110
+Kakheti,2021,Women,14839
+Kakheti,2021,Men,118332
+Kakheti,2022,Women,16170
+Kakheti,2022,Men,125641
+Kakheti,2023,Women,16202
+Kakheti,2023,Men,131094
+Kakheti,2024,Women,15849
+Kakheti,2024,Men,132694
+Kakheti,2025,Women,15598
+Kakheti,2025,Men,133454
+Mtskheta-Mtianeti,2008,Women,355
+Mtskheta-Mtianeti,2008,Men,4646
+Mtskheta-Mtianeti,2009,Women,336
+Mtskheta-Mtianeti,2009,Men,3882
+Mtskheta-Mtianeti,2010,Women,350
+Mtskheta-Mtianeti,2010,Men,4370
+Mtskheta-Mtianeti,2011,Women,1512
+Mtskheta-Mtianeti,2011,Men,17570
+Mtskheta-Mtianeti,2012,Women,1729
+Mtskheta-Mtianeti,2012,Men,19199
+Mtskheta-Mtianeti,2013,Women,1969
+Mtskheta-Mtianeti,2013,Men,20750
+Mtskheta-Mtianeti,2014,Women,2331
+Mtskheta-Mtianeti,2014,Men,22560
+Mtskheta-Mtianeti,2015,Women,2679
+Mtskheta-Mtianeti,2015,Men,24238
+Mtskheta-Mtianeti,2016,Women,3150
+Mtskheta-Mtianeti,2016,Men,26058
+Mtskheta-Mtianeti,2017,Women,3448
+Mtskheta-Mtianeti,2017,Men,27423
+Mtskheta-Mtianeti,2018,Women,3787
+Mtskheta-Mtianeti,2018,Men,28797
+Mtskheta-Mtianeti,2019,Women,4071
+Mtskheta-Mtianeti,2019,Men,29932
+Mtskheta-Mtianeti,2020,Women,4508
+Mtskheta-Mtianeti,2020,Men,31350
+Mtskheta-Mtianeti,2021,Women,4987
+Mtskheta-Mtianeti,2021,Men,33363
+Mtskheta-Mtianeti,2022,Women,5371
+Mtskheta-Mtianeti,2022,Men,35366
+Mtskheta-Mtianeti,2023,Women,5424
+Mtskheta-Mtianeti,2023,Men,37135
+Mtskheta-Mtianeti,2024,Women,5331
+Mtskheta-Mtianeti,2024,Men,37795
+Mtskheta-Mtianeti,2025,Women,5188
+Mtskheta-Mtianeti,2025,Men,37803
+Racha-Lechkhumi and Kvemo Svaneti,2008,Women,50
+Racha-Lechkhumi and Kvemo Svaneti,2008,Men,677
+Racha-Lechkhumi and Kvemo Svaneti,2009,Women,32
+Racha-Lechkhumi and Kvemo Svaneti,2009,Men,658
+Racha-Lechkhumi and Kvemo Svaneti,2010,Women,65
+Racha-Lechkhumi and Kvemo Svaneti,2010,Men,904
+Racha-Lechkhumi and Kvemo Svaneti,2011,Women,201
+Racha-Lechkhumi and Kvemo Svaneti,2011,Men,2626
+Racha-Lechkhumi and Kvemo Svaneti,2012,Women,241
+Racha-Lechkhumi and Kvemo Svaneti,2012,Men,3020
+Racha-Lechkhumi and Kvemo Svaneti,2013,Women,289
+Racha-Lechkhumi and Kvemo Svaneti,2013,Men,3642
+Racha-Lechkhumi and Kvemo Svaneti,2014,Women,364
+Racha-Lechkhumi and Kvemo Svaneti,2014,Men,4154
+Racha-Lechkhumi and Kvemo Svaneti,2015,Women,494
+Racha-Lechkhumi and Kvemo Svaneti,2015,Men,4883
+Racha-Lechkhumi and Kvemo Svaneti,2016,Women,587
+Racha-Lechkhumi and Kvemo Svaneti,2016,Men,5396
+Racha-Lechkhumi and Kvemo Svaneti,2017,Women,676
+Racha-Lechkhumi and Kvemo Svaneti,2017,Men,5806
+Racha-Lechkhumi and Kvemo Svaneti,2018,Women,757
+Racha-Lechkhumi and Kvemo Svaneti,2018,Men,6185
+Racha-Lechkhumi and Kvemo Svaneti,2019,Women,843
+Racha-Lechkhumi and Kvemo Svaneti,2019,Men,6708
+Racha-Lechkhumi and Kvemo Svaneti,2020,Women,945
+Racha-Lechkhumi and Kvemo Svaneti,2020,Men,7354
+Racha-Lechkhumi and Kvemo Svaneti,2021,Women,1139
+Racha-Lechkhumi and Kvemo Svaneti,2021,Men,8259
+Racha-Lechkhumi and Kvemo Svaneti,2022,Women,1247
+Racha-Lechkhumi and Kvemo Svaneti,2022,Men,8827
+Racha-Lechkhumi and Kvemo Svaneti,2023,Women,1210
+Racha-Lechkhumi and Kvemo Svaneti,2023,Men,9225
+Racha-Lechkhumi and Kvemo Svaneti,2024,Women,1197
+Racha-Lechkhumi and Kvemo Svaneti,2024,Men,9400
+Racha-Lechkhumi and Kvemo Svaneti,2025,Women,1153
+Racha-Lechkhumi and Kvemo Svaneti,2025,Men,9517
+Samegrelo-Zemo Svaneti,2008,Women,822
+Samegrelo-Zemo Svaneti,2008,Men,8219
+Samegrelo-Zemo Svaneti,2009,Women,748
+Samegrelo-Zemo Svaneti,2009,Men,7074
+Samegrelo-Zemo Svaneti,2010,Women,925
+Samegrelo-Zemo Svaneti,2010,Men,8741
+Samegrelo-Zemo Svaneti,2011,Women,3579
+Samegrelo-Zemo Svaneti,2011,Men,35665
+Samegrelo-Zemo Svaneti,2012,Women,4186
+Samegrelo-Zemo Svaneti,2012,Men,41163
+Samegrelo-Zemo Svaneti,2013,Women,4859
+Samegrelo-Zemo Svaneti,2013,Men,45932
+Samegrelo-Zemo Svaneti,2014,Women,5856
+Samegrelo-Zemo Svaneti,2014,Men,51618
+Samegrelo-Zemo Svaneti,2015,Women,6974
+Samegrelo-Zemo Svaneti,2015,Men,57518
+Samegrelo-Zemo Svaneti,2016,Women,8295
+Samegrelo-Zemo Svaneti,2016,Men,62369
+Samegrelo-Zemo Svaneti,2017,Women,9305
+Samegrelo-Zemo Svaneti,2017,Men,64992
+Samegrelo-Zemo Svaneti,2018,Women,10240
+Samegrelo-Zemo Svaneti,2018,Men,67351
+Samegrelo-Zemo Svaneti,2019,Women,11296
+Samegrelo-Zemo Svaneti,2019,Men,71209
+Samegrelo-Zemo Svaneti,2020,Women,12696
+Samegrelo-Zemo Svaneti,2020,Men,76156
+Samegrelo-Zemo Svaneti,2021,Women,14452
+Samegrelo-Zemo Svaneti,2021,Men,82274
+Samegrelo-Zemo Svaneti,2022,Women,15743
+Samegrelo-Zemo Svaneti,2022,Men,86933
+Samegrelo-Zemo Svaneti,2023,Women,15715
+Samegrelo-Zemo Svaneti,2023,Men,90399
+Samegrelo-Zemo Svaneti,2024,Women,15313
+Samegrelo-Zemo Svaneti,2024,Men,91033
+Samegrelo-Zemo Svaneti,2025,Women,14905
+Samegrelo-Zemo Svaneti,2025,Men,91037
+Samtskhe-Javakheti,2008,Women,560
+Samtskhe-Javakheti,2008,Men,6322
+Samtskhe-Javakheti,2009,Women,391
+Samtskhe-Javakheti,2009,Men,4272
+Samtskhe-Javakheti,2010,Women,480
+Samtskhe-Javakheti,2010,Men,5462
+Samtskhe-Javakheti,2011,Women,2661
+Samtskhe-Javakheti,2011,Men,29507
+Samtskhe-Javakheti,2012,Women,2921
+Samtskhe-Javakheti,2012,Men,32264
+Samtskhe-Javakheti,2013,Women,3281
+Samtskhe-Javakheti,2013,Men,35119
+Samtskhe-Javakheti,2014,Women,3712
+Samtskhe-Javakheti,2014,Men,37696
+Samtskhe-Javakheti,2015,Women,4089
+Samtskhe-Javakheti,2015,Men,40140
+Samtskhe-Javakheti,2016,Women,4534
+Samtskhe-Javakheti,2016,Men,42695
+Samtskhe-Javakheti,2017,Women,4937
+Samtskhe-Javakheti,2017,Men,44971
+Samtskhe-Javakheti,2018,Women,5262
+Samtskhe-Javakheti,2018,Men,46971
+Samtskhe-Javakheti,2019,Women,5584
+Samtskhe-Javakheti,2019,Men,48881
+Samtskhe-Javakheti,2020,Women,5952
+Samtskhe-Javakheti,2020,Men,50818
+Samtskhe-Javakheti,2021,Women,6448
+Samtskhe-Javakheti,2021,Men,53470
+Samtskhe-Javakheti,2022,Women,7023
+Samtskhe-Javakheti,2022,Men,56550
+Samtskhe-Javakheti,2023,Women,6926
+Samtskhe-Javakheti,2023,Men,58405
+Samtskhe-Javakheti,2024,Women,6748
+Samtskhe-Javakheti,2024,Men,59002
+Samtskhe-Javakheti,2025,Women,6621
+Samtskhe-Javakheti,2025,Men,59389
+Kvemo kartli,2008,Women,1408
+Kvemo kartli,2008,Men,17049
+Kvemo kartli,2009,Women,1149
+Kvemo kartli,2009,Men,15379
+Kvemo kartli,2010,Women,1555
+Kvemo kartli,2010,Men,18930
+Kvemo kartli,2011,Women,5068
+Kvemo kartli,2011,Men,65862
+Kvemo kartli,2012,Women,5729
+Kvemo kartli,2012,Men,72325
+Kvemo kartli,2013,Women,6621
+Kvemo kartli,2013,Men,79484
+Kvemo kartli,2014,Women,7885
+Kvemo kartli,2014,Men,86654
+Kvemo kartli,2015,Women,8920
+Kvemo kartli,2015,Men,91371
+Kvemo kartli,2016,Women,10273
+Kvemo kartli,2016,Men,96077
+Kvemo kartli,2017,Women,11415
+Kvemo kartli,2017,Men,100592
+Kvemo kartli,2018,Women,12747
+Kvemo kartli,2018,Men,106277
+Kvemo kartli,2019,Women,13719
+Kvemo kartli,2019,Men,110709
+Kvemo kartli,2020,Women,14826
+Kvemo kartli,2020,Men,115120
+Kvemo kartli,2021,Women,16370
+Kvemo kartli,2021,Men,122778
+Kvemo kartli,2022,Women,17705
+Kvemo kartli,2022,Men,132217
+Kvemo kartli,2023,Women,17669
+Kvemo kartli,2023,Men,138497
+Kvemo kartli,2024,Women,17197
+Kvemo kartli,2024,Men,139078
+Kvemo kartli,2025,Women,16627
+Kvemo kartli,2025,Men,138017
+Shida kartli,2008,Women,648
+Shida kartli,2008,Men,11804
+Shida kartli,2009,Women,629
+Shida kartli,2009,Men,8743
+Shida kartli,2010,Women,748
+Shida kartli,2010,Men,9928
+Shida kartli,2011,Women,2771
+Shida kartli,2011,Men,35954
+Shida kartli,2012,Women,3296
+Shida kartli,2012,Men,39335
+Shida kartli,2013,Women,3899
+Shida kartli,2013,Men,43561
+Shida kartli,2014,Women,4880
+Shida kartli,2014,Men,48268
+Shida kartli,2015,Women,5804
+Shida kartli,2015,Men,52073
+Shida kartli,2016,Women,6852
+Shida kartli,2016,Men,56308
+Shida kartli,2017,Women,7709
+Shida kartli,2017,Men,58714
+Shida kartli,2018,Women,8335
+Shida kartli,2018,Men,60305
+Shida kartli,2019,Women,9095
+Shida kartli,2019,Men,63739
+Shida kartli,2020,Women,10213
+Shida kartli,2020,Men,68243
+Shida kartli,2021,Women,11436
+Shida kartli,2021,Men,73545
+Shida kartli,2022,Women,12440
+Shida kartli,2022,Men,78746
+Shida kartli,2023,Women,12577
+Shida kartli,2023,Men,83406
+Shida kartli,2024,Women,12246
+Shida kartli,2024,Men,83397
+Shida kartli,2025,Women,11783
+Shida kartli,2025,Men,82054
+Not stated,2008,Women,-
+Not stated,2008,Men,-
+Not stated,2009,Women,-
+Not stated,2009,Men,-
+Not stated,2010,Women,-
+Not stated,2010,Men,-
+Not stated,2011,Women,25149
+Not stated,2011,Men,...
+Not stated,2012,Women,26078
+Not stated,2012,Men,...
+Not stated,2013,Women,174
+Not stated,2013,Men,692
+Not stated,2014,Women,169
+Not stated,2014,Men,695
+Not stated,2015,Women,340
+Not stated,2015,Men,1733
+Not stated,2016,Women,350
+Not stated,2016,Men,1825
+Not stated,2017,Women,366
+Not stated,2017,Men,1839
+Not stated,2018,Women,379
+Not stated,2018,Men,1815
+Not stated,2019,Women,354
+Not stated,2019,Men,1756
+Not stated,2020,Women,376
+Not stated,2020,Men,1862
+Not stated,2021,Women,238
+Not stated,2021,Men,1583
+Not stated,2022,Women,205
+Not stated,2022,Men,1388
+Not stated,2023,Women,247
+Not stated,2023,Men,1586
+Not stated,2024,Women,229
+Not stated,2024,Men,1573
+Not stated,2025,Women,218
+Not stated,2025,Men,1514

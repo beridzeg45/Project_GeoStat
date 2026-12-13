@@ -1,0 +1,145 @@
+Type of household,Year,Gender,value
+Single member of household - widow,2014,Women,19
+Single member of household - widow,2014,Men,2
+Single member of household - widow,2015,Women,20
+Single member of household - widow,2015,Men,2
+Single member of household - widow,2016,Women,19
+Single member of household - widow,2016,Men,2
+Single member of household - widow,2017,Women,18
+Single member of household - widow,2017,Men,1
+Single member of household - widow,2018,Women,19
+Single member of household - widow,2018,Men,2
+Single member of household - widow,2019,Women,19
+Single member of household - widow,2019,Men,2
+Single member of household - widow,2020,Women,18
+Single member of household - widow,2020,Men,2
+Single member of household - widow,2021,Women,19
+Single member of household - widow,2021,Men,2
+Single member of household - widow,2022,Women,19
+Single member of household - widow,2022,Men,3
+Single member of household - widow,2023,Women,20
+Single member of household - widow,2023,Men,2
+Single member of household - widow,2024,Women,20
+Single member of household - widow,2024,Men,2
+Single member of household - widow,2025,Women,22
+Single member of household - widow,2025,Men,2
+Single member of household - other,2014,Women,8
+Single member of household - other,2014,Men,4
+Single member of household - other,2015,Women,9
+Single member of household - other,2015,Men,4
+Single member of household - other,2016,Women,10
+Single member of household - other,2016,Men,5
+Single member of household - other,2017,Women,10
+Single member of household - other,2017,Men,4
+Single member of household - other,2018,Women,9
+Single member of household - other,2018,Men,5
+Single member of household - other,2019,Women,9
+Single member of household - other,2019,Men,5
+Single member of household - other,2020,Women,10
+Single member of household - other,2020,Men,5
+Single member of household - other,2021,Women,12
+Single member of household - other,2021,Men,6
+Single member of household - other,2022,Women,11
+Single member of household - other,2022,Men,7
+Single member of household - other,2023,Women,11
+Single member of household - other,2023,Men,7
+Single member of household - other,2024,Women,12
+Single member of household - other,2024,Men,7
+Single member of household - other,2025,Women,12
+Single member of household - other,2025,Men,8
+Couples with children under age 18,2014,Women,1
+Couples with children under age 18,2014,Men,16
+Couples with children under age 18,2015,Women,1
+Couples with children under age 18,2015,Men,16
+Couples with children under age 18,2016,Women,1
+Couples with children under age 18,2016,Men,17
+Couples with children under age 18,2017,Women,2
+Couples with children under age 18,2017,Men,19
+Couples with children under age 18,2018,Women,2
+Couples with children under age 18,2018,Men,16
+Couples with children under age 18,2019,Women,2
+Couples with children under age 18,2019,Men,15
+Couples with children under age 18,2020,Women,3
+Couples with children under age 18,2020,Men,13
+Couples with children under age 18,2021,Women,3
+Couples with children under age 18,2021,Men,14
+Couples with children under age 18,2022,Women,2
+Couples with children under age 18,2022,Men,14
+Couples with children under age 18,2023,Women,1
+Couples with children under age 18,2023,Men,14
+Couples with children under age 18,2024,Women,1
+Couples with children under age 18,2024,Men,12
+Couples with children under age 18,2025,Women,2
+Couples with children under age 18,2025,Men,13
+Couples without children (registered/not registered),2014,Women,1
+Couples without children (registered/not registered),2014,Men,17
+Couples without children (registered/not registered),2015,Women,2
+Couples without children (registered/not registered),2015,Men,16
+Couples without children (registered/not registered),2016,Women,1
+Couples without children (registered/not registered),2016,Men,16
+Couples without children (registered/not registered),2017,Women,1
+Couples without children (registered/not registered),2017,Men,17
+Couples without children (registered/not registered),2018,Women,2
+Couples without children (registered/not registered),2018,Men,18
+Couples without children (registered/not registered),2019,Women,2
+Couples without children (registered/not registered),2019,Men,18
+Couples without children (registered/not registered),2020,Women,2
+Couples without children (registered/not registered),2020,Men,19
+Couples without children (registered/not registered),2021,Women,3
+Couples without children (registered/not registered),2021,Men,18
+Couples without children (registered/not registered),2022,Women,4
+Couples without children (registered/not registered),2022,Men,18
+Couples without children (registered/not registered),2023,Women,3
+Couples without children (registered/not registered),2023,Men,19
+Couples without children (registered/not registered),2024,Women,2
+Couples without children (registered/not registered),2024,Men,19
+Couples without children (registered/not registered),2025,Women,2
+Couples without children (registered/not registered),2025,Men,20
+Households with multiple generations (at least three),2014,Women,31
+Households with multiple generations (at least three),2014,Men,29
+Households with multiple generations (at least three),2015,Women,28
+Households with multiple generations (at least three),2015,Men,29
+Households with multiple generations (at least three),2016,Women,29
+Households with multiple generations (at least three),2016,Men,27
+Households with multiple generations (at least three),2017,Women,28
+Households with multiple generations (at least three),2017,Men,27
+Households with multiple generations (at least three),2018,Women,29
+Households with multiple generations (at least three),2018,Men,28
+Households with multiple generations (at least three),2019,Women,29
+Households with multiple generations (at least three),2019,Men,29
+Households with multiple generations (at least three),2020,Women,27
+Households with multiple generations (at least three),2020,Men,27
+Households with multiple generations (at least three),2021,Women,25
+Households with multiple generations (at least three),2021,Men,25
+Households with multiple generations (at least three),2022,Women,27
+Households with multiple generations (at least three),2022,Men,25
+Households with multiple generations (at least three),2023,Women,26
+Households with multiple generations (at least three),2023,Men,25
+Households with multiple generations (at least three),2024,Women,24
+Households with multiple generations (at least three),2024,Men,24
+Households with multiple generations (at least three),2025,Women,26
+Households with multiple generations (at least three),2025,Men,24
+Other,2014,Women,39
+Other,2014,Men,33
+Other,2015,Women,41
+Other,2015,Men,33
+Other,2016,Women,41
+Other,2016,Men,33
+Other,2017,Women,40
+Other,2017,Men,31
+Other,2018,Women,39
+Other,2018,Men,31
+Other,2019,Women,38
+Other,2019,Men,31
+Other,2020,Women,39
+Other,2020,Men,33
+Other,2021,Women,39
+Other,2021,Men,34
+Other,2022,Women,37
+Other,2022,Men,33
+Other,2023,Women,39
+Other,2023,Men,34
+Other,2024,Women,40
+Other,2024,Men,35
+Other,2025,Women,37
+Other,2025,Men,32
