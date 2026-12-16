@@ -150,133 +150,181 @@
   "note": ""
  },
  {
-  "file": "26_gdp_per_capita_growth_and_prices.json",
+  "file": "26_mobile_ownership_by_age.json",
+  "section": "ICT",
+  "title": "Mobile phone ownership by age",
+  "note": ""
+ },
+ {
+  "file": "27_internet_usage_by_age.json",
+  "section": "ICT",
+  "title": "Internet usage by age",
+  "note": ""
+ },
+ {
+  "file": "28_gdp_per_capita_growth_and_prices.json",
   "section": "Economy",
   "title": "GDP per capita, growth and prices",
   "note": ""
  },
  {
-  "file": "27_growth_unemployment_and_inflation.json",
+  "file": "29_growth_unemployment_and_inflation.json",
   "section": "Economy",
   "title": "Growth, unemployment and inflation",
   "note": ""
  },
  {
-  "file": "28_gdp_structure.json",
+  "file": "30_gdp_structure.json",
   "section": "Economy",
   "title": "GDP Structure",
   "note": ""
  },
  {
-  "file": "29_inflation_by_product_group.json",
+  "file": "31_inflation_by_product_group.json",
   "section": "Prices",
   "title": "Inflation by product group",
   "note": ""
  },
  {
-  "file": "30_food_cpi.json",
+  "file": "32_food_cpi.json",
   "section": "Prices",
   "title": "Food CPI",
   "note": ""
  },
  {
-  "file": "31_inflation_by_product_group_average_vs_volatility.json",
+  "file": "33_inflation_by_product_group_average_vs_volatility.json",
   "section": "Prices",
   "title": "Inflation by product group: average vs volatility",
   "note": ""
  },
  {
-  "file": "32_residential_property_prices.json",
+  "file": "34_residential_property_prices.json",
   "section": "Prices",
   "title": "Residential property prices",
   "note": ""
  },
  {
-  "file": "33_foreign_trade_and_the_role_of_food.json",
+  "file": "35_foreign_trade_and_the_role_of_food.json",
   "section": "Trade",
   "title": "Foreign trade and the role of food",
   "note": ""
  },
  {
-  "file": "34_crops_production.json",
+  "file": "36_crops_production.json",
   "section": "Trade",
   "title": "Crops Production",
   "note": ""
  },
  {
-  "file": "35_energy_production_imports_exports.json",
+  "file": "37_total_fdi_trend.json",
+  "section": "Trade",
+  "title": "Total FDI over time",
+  "note": ""
+ },
+ {
+  "file": "38_fdi_by_country_map.json",
+  "section": "Trade",
+  "title": "FDI by country (map)",
+  "note": ""
+ },
+ {
+  "file": "39_top10_fdi_countries.json",
+  "section": "Trade",
+  "title": "Top 10 FDI countries by year",
+  "note": ""
+ },
+ {
+  "file": "40_fdi_by_sector.json",
+  "section": "Trade",
+  "title": "FDI by sector",
+  "note": ""
+ },
+ {
+  "file": "41_fdi_by_region.json",
+  "section": "Trade",
+  "title": "FDI by region",
+  "note": ""
+ },
+ {
+  "file": "42_fdi_by_enterprise_age.json",
+  "section": "Trade",
+  "title": "FDI by enterprise age",
+  "note": ""
+ },
+ {
+  "file": "43_energy_production_imports_exports.json",
   "section": "Energy",
   "title": "Production, imports and exports",
   "note": ""
  },
  {
-  "file": "36_primary_energy_supply.json",
+  "file": "44_primary_energy_supply.json",
   "section": "Energy",
   "title": "Primary energy supply by source",
   "note": ""
  },
  {
-  "file": "37_renewable_energy_sources.json",
+  "file": "45_renewable_energy_sources.json",
   "section": "Energy",
   "title": "Renewable energy sources",
   "note": ""
  },
  {
-  "file": "38_final_energy_consumption.json",
+  "file": "46_final_energy_consumption.json",
   "section": "Energy",
   "title": "Final energy consumption by sector",
   "note": ""
  },
  {
-  "file": "39_passenger_cars.json",
+  "file": "47_passenger_cars.json",
   "section": "Transport",
   "title": "Passenger cars",
   "note": ""
  },
  {
-  "file": "40_passenger_cars_by_age.json",
+  "file": "48_passenger_cars_by_age.json",
   "section": "Transport",
   "title": "Passenger cars by age",
   "note": ""
  },
  {
-  "file": "41_passenger_cars_per_1000_people.json",
+  "file": "49_passenger_cars_per_1000_people.json",
   "section": "Transport",
   "title": "Cars per 1,000 people",
   "note": ""
  },
  {
-  "file": "42_population_vs_passenger_cars.json",
+  "file": "50_population_vs_passenger_cars.json",
   "section": "Transport",
   "title": "Population vs passenger cars",
   "note": ""
  },
  {
-  "file": "43_vehicle_owners_by_sex.json",
+  "file": "51_vehicle_owners_by_sex.json",
   "section": "Transport",
   "title": "Vehicle owners by sex",
   "note": ""
  },
  {
-  "file": "44_prison_population.json",
+  "file": "52_prison_population.json",
   "section": "Crime and justice",
   "title": "Prison population",
   "note": ""
  },
  {
-  "file": "45_convicts_by_age_group.json",
+  "file": "53_convicts_by_age_group.json",
   "section": "Crime and justice",
   "title": "Convicts by age group",
   "note": ""
  },
  {
-  "file": "46_convicts_by_type_of_crime.json",
+  "file": "54_convicts_by_type_of_crime.json",
   "section": "Crime and justice",
   "title": "Convicts by type of crime",
   "note": ""
  },
  {
-  "file": "47_recorded_crimes.json",
+  "file": "55_recorded_crimes.json",
   "section": "Crime and justice",
   "title": "Recorded crimes",
   "note": ""

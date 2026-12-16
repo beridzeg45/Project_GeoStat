@@ -81,7 +81,7 @@ Total,2025,IV,2466.2
 Total,2025,Annual,2165.2
 Total,2026,I,2363.8
 Total,2026,II,2389.3
-Total,2026,III,..
+Total,2026,III,2475.8
 Total,2026,IV,..
 Total,2026,Annual,..
 Tbilisi,2010,I,722.3
@@ -166,7 +166,7 @@ Tbilisi,2025,IV,2829.8
 Tbilisi,2025,Annual,2565.0
 Tbilisi,2026,I,2779.6
 Tbilisi,2026,II,2758.5
-Tbilisi,2026,III,..
+Tbilisi,2026,III,2843.6
 Tbilisi,2026,IV,..
 Tbilisi,2026,Annual,..
 Adjara A.R.,2010,I,400.5
@@ -251,7 +251,7 @@ Adjara A.R.,2025,IV,2108.0
 Adjara A.R.,2025,Annual,1789.1
 Adjara A.R.,2026,I,1889.4
 Adjara A.R.,2026,II,2082.8
-Adjara A.R.,2026,III,..
+Adjara A.R.,2026,III,2256.1
 Adjara A.R.,2026,IV,..
 Adjara A.R.,2026,Annual,..
 Guria,2010,I,290.3
@@ -336,7 +336,7 @@ Guria,2025,IV,1516.5
 Guria,2025,Annual,1276.4
 Guria,2026,I,1458.7
 Guria,2026,II,1616.7
-Guria,2026,III,..
+Guria,2026,III,1542.6
 Guria,2026,IV,..
 Guria,2026,Annual,..
 Imereti,2010,I,330.0
@@ -421,7 +421,7 @@ Imereti,2025,IV,1606.2
 Imereti,2025,Annual,1340.0
 Imereti,2026,I,1471.4
 Imereti,2026,II,1592.3
-Imereti,2026,III,..
+Imereti,2026,III,1626.0
 Imereti,2026,IV,..
 Imereti,2026,Annual,..
 Kakheti,2010,I,318.3
@@ -506,7 +506,7 @@ Kakheti,2025,IV,1657.4
 Kakheti,2025,Annual,1384.2
 Kakheti,2026,I,1418.5
 Kakheti,2026,II,1506.3
-Kakheti,2026,III,..
+Kakheti,2026,III,1576.1
 Kakheti,2026,IV,..
 Kakheti,2026,Annual,..
 Mtskheta-Mtianeti,2010,I,399.6
@@ -591,7 +591,7 @@ Mtskheta-Mtianeti,2025,IV,2402.5
 Mtskheta-Mtianeti,2025,Annual,1974.8
 Mtskheta-Mtianeti,2026,I,2188.8
 Mtskheta-Mtianeti,2026,II,2279.8
-Mtskheta-Mtianeti,2026,III,..
+Mtskheta-Mtianeti,2026,III,2363.4
 Mtskheta-Mtianeti,2026,IV,..
 Mtskheta-Mtianeti,2026,Annual,..
 Racha-Lechkhumi and Kvemo Svaneti,2010,I,292.4
@@ -676,7 +676,7 @@ Racha-Lechkhumi and Kvemo Svaneti,2025,IV,1258.7
 Racha-Lechkhumi and Kvemo Svaneti,2025,Annual,1138.5
 Racha-Lechkhumi and Kvemo Svaneti,2026,I,1223.3
 Racha-Lechkhumi and Kvemo Svaneti,2026,II,1235.4
-Racha-Lechkhumi and Kvemo Svaneti,2026,III,..
+Racha-Lechkhumi and Kvemo Svaneti,2026,III,1378.5
 Racha-Lechkhumi and Kvemo Svaneti,2026,IV,..
 Racha-Lechkhumi and Kvemo Svaneti,2026,Annual,..
 Samegrelo-Zemo Svaneti,2010,I,381.9
@@ -761,7 +761,7 @@ Samegrelo-Zemo Svaneti,2025,IV,1644.8
 Samegrelo-Zemo Svaneti,2025,Annual,1439.4
 Samegrelo-Zemo Svaneti,2026,I,1587.9
 Samegrelo-Zemo Svaneti,2026,II,1653.5
-Samegrelo-Zemo Svaneti,2026,III,..
+Samegrelo-Zemo Svaneti,2026,III,1659.2
 Samegrelo-Zemo Svaneti,2026,IV,..
 Samegrelo-Zemo Svaneti,2026,Annual,..
 Samtskhe-Javakheti,2010,I,339.4
@@ -846,7 +846,7 @@ Samtskhe-Javakheti,2025,IV,1634.8
 Samtskhe-Javakheti,2025,Annual,1343.9
 Samtskhe-Javakheti,2026,I,1520.8
 Samtskhe-Javakheti,2026,II,1473.6
-Samtskhe-Javakheti,2026,III,..
+Samtskhe-Javakheti,2026,III,1567.8
 Samtskhe-Javakheti,2026,IV,..
 Samtskhe-Javakheti,2026,Annual,..
 Kvemo Kartli,2010,I,432.7
@@ -931,7 +931,7 @@ Kvemo Kartli,2025,IV,2218.6
 Kvemo Kartli,2025,Annual,1800.3
 Kvemo Kartli,2026,I,2011.4
 Kvemo Kartli,2026,II,2067.0
-Kvemo Kartli,2026,III,..
+Kvemo Kartli,2026,III,2127.0
 Kvemo Kartli,2026,IV,..
 Kvemo Kartli,2026,Annual,..
 Shida Kartli,2010,I,317.9
@@ -1016,6 +1016,6 @@ Shida Kartli,2025,IV,1603.6
 Shida Kartli,2025,Annual,1318.4
 Shida Kartli,2026,I,1538.9
 Shida Kartli,2026,II,1592.1
-Shida Kartli,2026,III,..
+Shida Kartli,2026,III,1636.5
 Shida Kartli,2026,IV,..
 Shida Kartli,2026,Annual,..

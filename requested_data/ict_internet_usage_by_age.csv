@@ -1,0 +1,183 @@
+Age,Year,Gender,value
+6-12,2014,Women,59
+6-12,2014,Men,65
+6-12,2015,Women,60
+6-12,2015,Men,59
+6-12,"June, 2016",Women,71
+6-12,"June, 2016",Men,74
+6-12,"June, 2017",Women,77
+6-12,"June, 2017",Men,73
+6-12,"July, 2018",Women,77
+6-12,"July, 2018",Men,78
+6-12,"July, 2019",Women,85
+6-12,"July, 2019",Men,88
+6-12,"July, 2020",Women,91
+6-12,"July, 2020",Men,92
+6-12,"July, 2021",Women,90
+6-12,"July, 2021",Men,94
+6-12,"July, 2022",Women,94
+6-12,"July, 2022",Men,95
+6-12,"July, 2023",Women,94
+6-12,"July, 2023",Men,93
+6-12,"June, 2024",Women,97
+6-12,"June, 2024",Men,98
+6-12,"June, 2025",Women,97
+6-12,"June, 2025",Men,99
+6-12,"June, 2026",Women,97
+6-12,"June, 2026",Men,97
+13-17,2014,Women,77
+13-17,2014,Men,75
+13-17,2015,Women,79
+13-17,2015,Men,80
+13-17,"June, 2016",Women,87
+13-17,"June, 2016",Men,89
+13-17,"June, 2017",Women,88
+13-17,"June, 2017",Men,88
+13-17,"July, 2018",Women,93
+13-17,"July, 2018",Men,93
+13-17,"July, 2019",Women,96
+13-17,"July, 2019",Men,95
+13-17,"July, 2020",Women,96
+13-17,"July, 2020",Men,97
+13-17,"July, 2021",Women,98
+13-17,"July, 2021",Men,97
+13-17,"July, 2022",Women,100
+13-17,"July, 2022",Men,99
+13-17,"July, 2023",Women,99
+13-17,"July, 2023",Men,98
+13-17,"June, 2024",Women,100
+13-17,"June, 2024",Men,99
+13-17,"June, 2025",Women,100
+13-17,"June, 2025",Men,99
+13-17,"June, 2026",Women,99
+13-17,"June, 2026",Men,99
+18-29,2014,Women,77
+18-29,2014,Men,78
+18-29,2015,Women,79
+18-29,2015,Men,81
+18-29,"June, 2016",Women,91
+18-29,"June, 2016",Men,89
+18-29,"June, 2017",Women,91
+18-29,"June, 2017",Men,90
+18-29,"July, 2018",Women,94
+18-29,"July, 2018",Men,94
+18-29,"July, 2019",Women,97
+18-29,"July, 2019",Men,96
+18-29,"July, 2020",Women,98
+18-29,"July, 2020",Men,98
+18-29,"July, 2021",Women,98
+18-29,"July, 2021",Men,98
+18-29,"July, 2022",Women,99
+18-29,"July, 2022",Men,98
+18-29,"July, 2023",Women,99
+18-29,"July, 2023",Men,99
+18-29,"June, 2024",Women,99
+18-29,"June, 2024",Men,99
+18-29,"June, 2025",Women,99
+18-29,"June, 2025",Men,99
+18-29,"June, 2026",Women,100
+18-29,"June, 2026",Men,100
+30-50,2014,Women,65
+30-50,2014,Men,61
+30-50,2015,Women,62
+30-50,2015,Men,61
+30-50,"June, 2016",Women,72
+30-50,"June, 2016",Men,69
+30-50,"June, 2017",Women,77
+30-50,"June, 2017",Men,74
+30-50,"July, 2018",Women,84
+30-50,"July, 2018",Men,82
+30-50,"July, 2019",Women,89
+30-50,"July, 2019",Men,86
+30-50,"July, 2020",Women,93
+30-50,"July, 2020",Men,89
+30-50,"July, 2021",Women,94
+30-50,"July, 2021",Men,93
+30-50,"July, 2022",Women,95
+30-50,"July, 2022",Men,93
+30-50,"July, 2023",Women,97
+30-50,"July, 2023",Men,95
+30-50,"June, 2024",Women,98
+30-50,"June, 2024",Men,96
+30-50,"June, 2025",Women,99
+30-50,"June, 2025",Men,97
+30-50,"June, 2026",Women,99
+30-50,"June, 2026",Men,99
+51-64,2014,Women,35
+51-64,2014,Men,37
+51-64,2015,Women,32
+51-64,2015,Men,33
+51-64,"June, 2016",Women,39
+51-64,"June, 2016",Men,35
+51-64,"June, 2017",Women,42
+51-64,"June, 2017",Men,38
+51-64,"July, 2018",Women,50
+51-64,"July, 2018",Men,43
+51-64,"July, 2019",Women,61
+51-64,"July, 2019",Men,54
+51-64,"July, 2020",Women,69
+51-64,"July, 2020",Men,59
+51-64,"July, 2021",Women,77
+51-64,"July, 2021",Men,65
+51-64,"July, 2022",Women,79
+51-64,"July, 2022",Men,69
+51-64,"July, 2023",Women,87
+51-64,"July, 2023",Men,78
+51-64,"June, 2024",Women,90
+51-64,"June, 2024",Men,83
+51-64,"June, 2025",Women,95
+51-64,"June, 2025",Men,87
+51-64,"June, 2026",Women,95
+51-64,"June, 2026",Men,90
+65+,2014,Women,13
+65+,2014,Men,15
+65+,2015,Women,8
+65+,2015,Men,9
+65+,"June, 2016",Women,10
+65+,"June, 2016",Men,11
+65+,"June, 2017",Women,12
+65+,"June, 2017",Men,13
+65+,"July, 2018",Women,16
+65+,"July, 2018",Men,16
+65+,"July, 2019",Women,21
+65+,"July, 2019",Men,21
+65+,"July, 2020",Women,25
+65+,"July, 2020",Men,26
+65+,"July, 2021",Women,34
+65+,"July, 2021",Men,30
+65+,"July, 2022",Women,37
+65+,"July, 2022",Men,32
+65+,"July, 2023",Women,47
+65+,"July, 2023",Men,40
+65+,"June, 2024",Women,54
+65+,"June, 2024",Men,45
+65+,"June, 2025",Women,61
+65+,"June, 2025",Men,54
+65+,"June, 2026",Women,68
+65+,"June, 2026",Men,62
+total,2014,Women,50
+total,2014,Men,54
+total,2015,Women,48
+total,2015,Men,53
+total,"June, 2016",Women,58
+total,"June, 2016",Men,61
+total,"June, 2017",Women,60
+total,"June, 2017",Men,63
+total,"July, 2018",Women,64
+total,"July, 2018",Men,67
+total,"July, 2019",Women,70
+total,"July, 2019",Men,73
+total,"July, 2020",Women,74
+total,"July, 2020",Men,76
+total,"July, 2021",Women,78
+total,"July, 2021",Men,79
+total,"July, 2022",Women,80
+total,"July, 2022",Men,81
+total,"July, 2023",Women,84
+total,"July, 2023",Men,84
+total,"June, 2024",Women,86
+total,"June, 2024",Men,85
+total,"June, 2025",Women,89
+total,"June, 2025",Men,88
+total,"June, 2026",Women,90
+total,"June, 2026",Men,90
