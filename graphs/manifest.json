@@ -192,6 +192,12 @@
   "note": ""
  },
  {
+  "file": "32b_price_vs_wage.json",
+  "section": "Prices",
+  "title": "Food prices vs wages",
+  "note": ""
+ },
+ {
   "file": "33_inflation_by_product_group_average_vs_volatility.json",
   "section": "Prices",
   "title": "Inflation by product group: average vs volatility",
@@ -201,6 +207,12 @@
   "file": "34_residential_property_prices.json",
   "section": "Prices",
   "title": "Residential property prices",
+  "note": ""
+ },
+ {
+  "file": "34b_housing_price_vs_wage.json",
+  "section": "Prices",
+  "title": "Housing prices (Tbilisi) vs wages",
   "note": ""
  },
  {
