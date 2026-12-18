@@ -180,9 +180,15 @@
   "note": ""
  },
  {
-  "file": "31_inflation_by_product_group.json",
+  "file": "31_cpi_index_by_product_group.json",
   "section": "Prices",
-  "title": "Inflation by product group",
+  "title": "CPI by product group (first year = 100)",
+  "note": ""
+ },
+ {
+  "file": "31b_price_vs_wage_by_product_group.json",
+  "section": "Prices",
+  "title": "Prices by product group vs wages",
   "note": ""
  },
  {
